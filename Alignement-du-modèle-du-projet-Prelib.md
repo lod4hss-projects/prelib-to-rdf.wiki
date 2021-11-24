@@ -1,5 +1,3 @@
-test édition
-
 <div class="section content">
 
 <div class="page-header" style="border-color: #ff0000">
