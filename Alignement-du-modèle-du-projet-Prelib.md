@@ -113,6 +113,8 @@ wikidata, ark\_bnf, idref, isni, viaf*
   
 
 <div class="alignment">
+**crm:E74 Group** 
+
 
 | Original            | Alignment                                                            | Notes                                                                                                     |
 | ------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
@@ -127,7 +129,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | isni                |                                                                      |                                                                                                           |
 | viaf                |                                                                      |                                                                                                           |
 
-**crm:E74 Group** 
+
 
 </div>
 
