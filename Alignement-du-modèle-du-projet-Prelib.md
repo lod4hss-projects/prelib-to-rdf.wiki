@@ -110,10 +110,10 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 800 rows
 
-  
+**crm:E74 Group**   
 
 <div class="alignment">
-**crm:E74 Group** 
+
 
 
 | Original            | Alignment                                                            | Notes                                                                                                     |
