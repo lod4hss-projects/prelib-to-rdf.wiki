@@ -213,6 +213,8 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 2,647 rows
 
+**Alignement proposé** : [frbroo:F3 Manifestation Product Type](https://ontome.net/class/219)
+
 </div>
 
 <div class="db-table">
@@ -416,8 +418,6 @@ mois\_debut\_detention, mois\_fin\_detention*
 *id, edition\_id, oeuvre\_id*
 
 2,675 rows
-
-**Alignement proposé** : [frbroo:F3 Manifestation Product Type](https://ontome.net/class/219)
 
 </div>
 
