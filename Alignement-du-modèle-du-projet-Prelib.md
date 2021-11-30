@@ -407,8 +407,6 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 2,791 rows
 
-**Alignement proposé** : [sdh-type:C6 Expression Type](https://ontome.net/class/454)
-
 </div>
 
 <div class="db-table">
@@ -661,6 +659,8 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 *id, intitule, commentaire*
 
 32 rows
+
+**Alignement proposé** : [sdh-type:C6 Expression Type](https://ontome.net/class/454)
 
 </div>
 
