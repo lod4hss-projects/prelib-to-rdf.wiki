@@ -370,6 +370,15 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 4,303 rows
 
+**Alignement proposé** : [crm:E56 Language](https://ontome.net/class/54)
+
+| Original            | Alignment                                                            | Notes                                                                                                     |
+| ------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| id                  |                                                                      |      
+|langue_id            |crm:E56 Language                                                      |
+|oeuvre_id            |frbroo:F2 Expression                                                  | En tant que crm:E33 Linguistic Object
+|                     |crm:E33 crm:P72 has language crm:E56                                  |
+
 </div>
 
 <div class="db-table">
