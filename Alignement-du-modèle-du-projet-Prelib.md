@@ -357,6 +357,9 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 4,157 rows
 
+**Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)
+**Question** : pour lier la langue à l'expression, les recommandations du FRBR sont d'instancier les objets à la fois à F2 Expression et à E33 Linguistic Object, ces deux classes étant des E73 Information Object.
+
 </div>
 
 <div class="db-table">
