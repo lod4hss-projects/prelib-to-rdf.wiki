@@ -233,6 +233,8 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 19 rows
 
+**Remarque** : raccourci d'une personne ayant reçu un prix pour une œuvre.
+
 </div>
 
 <div class="db-table">
@@ -242,6 +244,18 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 *id, oeuvre\_id, personne\_id*
 
 458 rows
+
+**Remarque** : on considére qu'il s'agit d'une dédicace imprimée.
+
+**Alignement proposé** : [sdh-int:C2 Expression portion](https://ontome.net/class/74)
+
+[**en cours**]
+| Original            | Alignement                                                           | Notes |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      ||
+|oeuvre_id            |frbroo:F2 Expression                                                  ||
+|personne_id          |crm:E21 Person                                                        ||
+|                     |                             ||
 
 </div>
 
