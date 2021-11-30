@@ -357,7 +357,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 4,157 rows
 
-**Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)
+**Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)<br>
 **Question** : pour lier la langue à l'expression, les recommandations du FRBR sont d'instancier les objets à la fois à F2 Expression et à E33 Linguistic Object, ces deux classes étant des E73 Information Object.
 
 </div>
@@ -372,12 +372,14 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Alignement proposé** : [crm:E56 Language](https://ontome.net/class/54)
 
-| Original            | Alignment                                                            | Notes                                                                                                     |
-| ------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| id                  |                                                                      |      
-|langue_id            |crm:E56 Language                                                      |
-|oeuvre_id            |frbroo:F2 Expression                                                  | En tant que crm:E33 Linguistic Object
-|                     |crm:E33 crm:P72 has language crm:E56                                  |
+| Original            | Alignement                                                           | Notes |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      ||
+|langue_id            |crm:E56 Language                                                      ||
+|oeuvre_id            |frbroo:F2 Expression                                                  | En tant que crm:E33 Linguistic Object |
+|                     |crm:E33 crm:P72 has language crm:E56                                  ||
+
+**Question** : Quelle différence avec la table prelib_oeuvrelangue ?
 
 </div>
 
@@ -389,6 +391,8 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 2,791 rows
 
+**Alignement proposé** : [sdh-type:C6 Expression Type](https://ontome.net/class/454)
+
 </div>
 
 <div class="db-table">
@@ -398,6 +402,8 @@ mois\_debut\_detention, mois\_fin\_detention*
 *id, edition\_id, oeuvre\_id*
 
 2,675 rows
+
+**Alignement proposé** : [frbroo:F3 Manifestation Product Type](https://ontome.net/class/219)
 
 </div>
 
@@ -409,6 +415,8 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 4,367 rows
 
+**Question** : Quelle différence avec la table prelib_oeuvre_langue ?
+
 </div>
 
 <div class="db-table">
@@ -419,6 +427,18 @@ mois\_debut\_detention, mois\_fin\_detention*
 type\_relation\_oeuvres\_id*
 
 283 rows
+
+**Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)<br>
+
+| Original                   | Alignement                            | Notes |
+| -------------------------- | ------------------------------------- | ------------------------ |
+| id                         |                                       ||
+|oeuvre_inspiree_id          |frbroo:F2 Expression                   ||
+|oeuvre_originale_id         |frbroo:F2 Expression                   || 
+|type_relation [traduction]  |F2 crm:P73 has translation F2          | F2 en tant que crm:E33 Linguistic Object |
+|type_relation [adaptation]  |pas de propriété directe pour relier deux F2. On pourrait imaginer une sous propriété de frbroo:R2 is derivative of ||
+|type_relation [réédition]   ||**Problème conceptuel** : la réédition est celle de l'édition (prelib_edition) et non celle de l'expression (prelib_oeuvre)|
+|type_relation [réponse, critique] |F2 crm:P67 refers to F2          | Pour le type, la recommandation est d'utiliser une propriété de propriété. Sinon on pourrait imaginer des sous-propriétés.||
 
 </div>
 
