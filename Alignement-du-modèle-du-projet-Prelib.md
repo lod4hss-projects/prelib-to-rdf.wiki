@@ -155,6 +155,8 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 46 rows
 
+**Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
+
 </div>
 
 <div class="db-table">
