@@ -386,7 +386,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 4,303 rows
 
-**Alignement proposé** : [crm:E56 Language](https://ontome.net/class/54)
+**Alignement proposé** : [crm:P72 has language](https://ontome.net/property/63/)
 
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
