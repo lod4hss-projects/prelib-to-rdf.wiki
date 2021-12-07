@@ -94,7 +94,7 @@ Alignement proposé: [sdh:C17 Construction](https://ontome.net/class/441)
     revue entendue au sens de collection de livraisons (ou numéros)
     – frbr:F18 Serial Work
   - **Question**: faut-il entendre cette collaboration comme une
-    appartenance, avec un rôle, ou comme une activité (phase) ?
+    appartenance, avec un rôle, ou comme une activité (phase) ? **Réponse**: Quand on affiche [le contenu de la table avec une facette sur les fonctions](https://crbc-dataset.huma-num.fr/prelib/prelib_collaborerevue?_facet=fonction_id), on obtient 72% de *contributeurs* (auquel on aurait pas rajouter *écrivain*, *traducteur*, *illustrateur*, *rédacteur*). Dans ce cas, c'est plus une activité. Idéalement, la saisie de cette "collaboration" aurait dû passer par la saisie des œuvres publiées par la personne dans la revue puis des saisies dans prelib_paraitdans pour lier les œuvres aux revues. Pour les 28% de cas restant, c'est un peu au cas par cas. 
   - [sdh-so:C1 Social Quality of an Actor](https://ontome.net/class/213)
     ?
   - [sdh-so:C13 Social Actor Embodiment](https://ontome.net/class/697) ?
