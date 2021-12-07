@@ -41,6 +41,8 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 
 39 rows
 
+**Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
+
 </div>
 
 <div class="db-table">
@@ -51,7 +53,7 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 
 469 rows
 
-Alignement proposé: [sdh:C11 Appellation in a
+**Alignement proposé** : [sdh:C11 Appellation in a
 Language](https://ontome.net/class/365)
 
 </div>
@@ -64,7 +66,7 @@ Language](https://ontome.net/class/365)
 
 3,425 rows
 
-Alignement proposé: [sdh:C11 Appellation in a
+**Alignement proposé** : [sdh:C11 Appellation in a
 Language](https://ontome.net/class/365)
 
 </div>
@@ -78,7 +80,7 @@ ville\_id*
 
 15 rows
 
-Alignement proposé: [sdh:C17 Construction](https://ontome.net/class/441)
+**Alignement proposé** : [sdh:C17 Construction](https://ontome.net/class/441)
 
 </div>
 
@@ -143,7 +145,8 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 7 rows
 
-**Question**: pas clair le sens au vu des données
+**Question** : pas clair le sens au vu des données.
+**Question VA** : est-ce que cela correspond à prelib_ecritoeuvre pour les groupes ? les "œuvres" écrites par un collectif ?
 
 </div>
 
@@ -181,6 +184,17 @@ Thing](https://ontome.net/class/212)
 *id, date\_ecriture, fonction\_id, oeuvre\_id, personne\_id*
 
 4,851 rows
+
+**Alignement proposé** : [frbroo:F28 Expression Creation](https://ontome.net/class/244)
+
+| Original            | Alignement                                                           | Notes |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      ||
+|date_ecriture        |F28 crm:P4 has time span crm:E52 Time-Span                            ||
+|fonction_id          |                                                                      |Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon.|
+|oeuvre_id            |F28 crm:E33 crm:P72 has language crm:E56                              ||
+|personne_id          |F28 crm:P14 carried out by crm:E39 Actor                              ||
+
 
 </div>
 
