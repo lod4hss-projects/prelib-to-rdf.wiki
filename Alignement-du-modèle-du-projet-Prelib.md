@@ -192,7 +192,7 @@ Thing](https://ontome.net/class/212)
 | id                  |                                                                      ||
 |date_ecriture        |F28 crm:P4 has time span crm:E52 Time-Span                            ||
 |fonction_id          |                                                                      |Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon.|
-|oeuvre_id            |F28 crm:P72 has language crm:E56                                      ||
+|oeuvre_id            |F28 frbroo:R17 created frbroo:F2 Expression                           ||
 |personne_id          |F28 crm:P14 carried out by crm:E39 Actor                              ||
 
 
