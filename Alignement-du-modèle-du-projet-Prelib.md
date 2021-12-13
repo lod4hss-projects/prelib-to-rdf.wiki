@@ -176,6 +176,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 Thing](https://ontome.net/class/212)
 
 **Question**:il faudra créer les lieux
+**Réponse**: OK, c'est noté
 
 </div>
 
@@ -391,6 +392,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)<br>
 **Question** : pour lier la langue à l'expression, les recommandations du FRBR sont d'instancier les objets à la fois à F2 Expression et à E33 Linguistic Object, ces deux classes étant des E73 Information Object.
+**remarque JBP**: FRBRoo a été remplacé par [LRMoo](https://www.cidoc-crm.org/frbroo/fm_releases) depuis fevrier 2020.
 
 </div>
 
@@ -412,6 +414,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 |                     |crm:E33 crm:P72 has language crm:E56                                  ||
 
 **Question** : Quelle différence avec la table prelib_oeuvrelangue ?
+**Réponse**: Il y a dû avoir un problème à l'export de la base car la table prelib_oeuvre_langue n'existe pas.
 
 </div>
 
@@ -444,6 +447,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 4,367 rows
 
 **Question** : Quelle différence avec la table prelib_oeuvre_langue ?
+**Réponse**: Il y a dû avoir un problème à l'export de la base car la table prelib_oeuvre_langue n'existe pas.
 
 </div>
 
