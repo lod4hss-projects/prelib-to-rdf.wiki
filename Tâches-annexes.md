@@ -14,11 +14,17 @@ Ajout sur PRELIB du PPN Wikidata
 ≠ 081900988 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 670	
 Ajout sur PRELIB du PPN Wikidata  
 ≠ 151302855 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 681	  
-≠ 084005858 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 686	  
-≠ 132787490 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 774	  
-≠ 026972468 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 803	  
-≠ 067051545 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 838	  
-≠ 175337950 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 842	  
+Ajout sur PRELIB du PPN Wikidata
+≠ 084005858 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 686	
+Ajout sur PRELIB du PPN Wikidata  
+≠ 132787490 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 774	
+Ajout sur PRELIB du PPN Wikidata  
+≠ 026972468 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 803	
+Ajout sur PRELIB du PPN Wikidata    
+≠ 067051545 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 838	 
+Ajout sur PRELIB du PPN Wikidata 
+≠ 175337950 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 842	
+Ajout sur PRELIB du PPN Wikidata   
 ≠ 026870452 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 885	  
 ≠ 120155826 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 1068	  
 ≠ 13638918X (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 1173	  
