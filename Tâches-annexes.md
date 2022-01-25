@@ -25,11 +25,16 @@ Ajout sur PRELIB du PPN Wikidata
 Ajout sur PRELIB du PPN Wikidata 
 ≠ 175337950 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 842	
 Ajout sur PRELIB du PPN Wikidata   
-≠ 026870452 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 885	  
-≠ 120155826 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 1068	  
-≠ 13638918X (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 1173	  
+≠ 026870452 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 885	 
+Ajout sur PRELIB du PPN Wikidata   
+≠ 120155826 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 1068	 
+Jules Falher ou Le Falher, voir https://portailcrbc.univ-brest.fr/cgi-bin/koha/opac-detail.pl?biblionumber=20764
+≠ 13638918X (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 1173	
+Ajout sur PRELIB du PPN Wikidata  
 ≠ 032561830 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 1179	  
-≠ 028825276 (P269 sur Wikidata) vs. 026688964 (idref sur PRELIB) for PRELIB ID 1221	  
+Ajout sur PRELIB du PPN Wikidata
+≠ 028825276 (P269 sur Wikidata) vs. 026688964 (idref sur PRELIB) for PRELIB ID 1221	
+Les deux notices sont liées. Retenu le PPN de Wikidata.  
 ≠ 17257255X (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 1272	  
 ≠ 197935052 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 1371	  
 ≠ 170965090 (P269 sur Wikidata) vs. None (idref sur PRELIB) for PRELIB ID 1392	  
