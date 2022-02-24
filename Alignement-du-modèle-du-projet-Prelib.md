@@ -533,35 +533,36 @@ ville\_naissance\_id*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| sexe                                 |           |       |
-| nom\_usuel                           |           |       |
-| nom\_etat\_civil                     |           |       |
-| prenom\_etat\_civil                  |           |       |
-| particule\_noblesse                  |           |       |
-| jour\_naissance                      |           |       |
-| mois\_naissance                      |           |       |
-| annee\_naissance                     |           |       |
-| jour\_deces                          |           |       |
-| mois\_deces                          |           |       |
-| annee\_deces                         |           |       |
-| langue\_maternelle\_1                |           |       |
-| langue\_maternelle\_2                |           |       |
-| langue\_maternelle\_3                |           |       |
-| wikidata, idref                      |           |       |
-| ark\_bnf                             |           |       |
-| isni                                 |           |       |
-| viaf                                 |           |       |
-| aire\_geographique\_deces\_id        |           |       |
-| aire\_geographique\_naissance\_id    |           |       |
-| confession\_religieuse\_id           |           |       |
-| departement\_deces\_id               |           |       |
-| departement\_naissance\_id           |           |       |
-| langue\_usuelle\_1\_id               |           |       |
-| langue\_usuelle\_2\_id               |           |       |
-| langue\_usuelle\_3\_id               |           |       |
-| pays\_deces\_id, pays\_naissance\_id |           |       |
-| ville\_deces\_id                     |           |       |
-| ville\_naissance\_id                 |           |       |
+| sexe                                 |  crm:E21 sdh-so:P23 has gender sdh-so:C11          |       |
+| nom\_usuel                           |  crm:E21 crm:P1 is identified by crm:E41 Appellation crm:P2 has type crm:E55 Type "Nom usuel"    |    ou utilisation de sdh:C11 Appellation in a Language / sdh:C39 Person Appellation in a Language Type si besoin de la langue et de la temporalité   |
+| nom\_etat\_civil                     |  crm:E21 crm:P1 is identified by crm:E41 Appellation crm:P2 has type crm:E55 Type "Nom État civil"       | ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type      |
+| prenom\_etat\_civil                  |  crm:E21 crm:P1 is identified by crm:E41 Appellation crm:P2 has type crm:E55 Type "Prénom État civil"        |  ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type     |
+| particule\_noblesse                  |           |   utile ? la particule signifie-t-elle systématiquement une appartenance à la noblesse ?    |
+| jour\_naissance                      |  crm:E21 crm:P98 was born crm:E67 Birth crm:P4 has time span "jour/mois/année"  |  Date à concaténer et à traiter d'une façon globale. Création d'une entité temporelle naissance (E67)    |
+| mois\_naissance                      |     ''    |   ''  |
+| annee\_naissance                     |     ''    |   ''  |
+| jour\_deces                          |  crm:E21 crm:P100 died in crm:E69 Death crm:P4 has time span "jour/mois/année"      | Date à concaténer et à traiter d'une façon globale. Création d'une entité temporelle décès (E69)       |
+| mois\_deces                          |    ''     |   ''  |
+| annee\_deces                         |    ''     |   ''  |
+| langue\_maternelle\_1                |           |  la langue n'est pas indiquée, est-ce utile ?     |
+| langue\_maternelle\_2                |           |   ''  |
+| langue\_maternelle\_3                |           |   ''  |
+| wikidata, idref                      |   crm:E21 crm-sup:P20 same as URI crm:E42 Identifier        |  Ici E42 Identifier doit être une URI, ex : https://www.idref.fr/184324335     |
+| ark\_bnf                             |     crm:E21 crm-sup:P20 same as URI crm:E42 Identifier       | Ici E42 Identifier doit être une URI, ex : ark:/12148/cb44448962h   |
+| isni                                 |    ''     |   ''  |
+| viaf                                 |    ''     |   ''  |
+| aire\_geographique\_deces\_id        | crm:E69 Death sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Aire géographique"         |       |
+| aire\_geographique\_naissance\_id    | crm:E67 Birth sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Aire géographique"          |       |
+| confession\_religieuse\_id           | crm:E21 sdh-so:P36 has religious identity sdh-so:C13 Religious Identity         |       |
+| departement\_deces\_id               | crm:E69 Death sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Département"          |       |
+| departement\_naissance\_id           | crm:E67 Birth sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Département"          |       |
+| langue\_usuelle\_1\_id               |           |  Entity Quality / Skill ?     |
+| langue\_usuelle\_2\_id               |           |   ''  |
+| langue\_usuelle\_3\_id               |           |   ''  |
+| pays\_deces\_id     | crm:E69 Death sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Pays"          |       |
+| pays\_naissance\_id | crm:E67 Birth sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Pays"          |       |
+| ville\_deces\_id                     | crm:E69 Death sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Ville"          |       |
+| ville\_naissance\_id                 | crm:E67 Birth sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Ville"          |       |
 
 **crm:E21 Person** 
 
