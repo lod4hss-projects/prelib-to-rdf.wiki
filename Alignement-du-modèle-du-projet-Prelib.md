@@ -616,8 +616,14 @@ Alignement proposé : [sdh-so:C8 Occupation (Temporal Entity)](https://ontome.ne
 | annee\_debut                         | | harmoniser avec date\_debut |
 | annee\_fin                           | | harmoniser avec date\_fin |
 | ordre                                | | ?? |
-| batiment\_id                         | sdh-so:C8 sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Bâtiment" |
-| en cours de rédaction |||
+| batiment\_id                         | sdh-so:C8 crm:P8 took place on or within crmba:B1 Built Work [id prelib_batiment] | |
+| departement\_id                      | sdh-so:C8 sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Département" [id prelib_departement] ||
+| pays\_id                             | sdh-so:C8 sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Pays" [id prelib_pays] | |
+| personne\_id                         | sdh-so:C8 sdh-so:P4 is occupation of crm:E21 Person [id prelib_personne] | |
+| ville\_id                            | sdh-so:C8 sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Ville" [id prelib_ville] | |
+| aire\_geographique\_id               | sdh-so:C8 sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Aire géographique" [id prelib_airegeographique] | |
+| groupe\_id                           |  | table correspondante non trouvée |
+| type\_groupe\_id                     | | typologie de l'établissement employeur ? | |
 
 
 
