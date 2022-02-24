@@ -538,10 +538,10 @@ ville\_naissance\_id*
 | nom\_etat\_civil                     |  crm:E21 crm:P1 is identified by crm:E41 Appellation crm:P2 has type crm:E55 Type "Nom État civil"       | ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type      |
 | prenom\_etat\_civil                  |  crm:E21 crm:P1 is identified by crm:E41 Appellation crm:P2 has type crm:E55 Type "Prénom État civil"        |  ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type     |
 | particule\_noblesse                  |           |   utile ? la particule signifie-t-elle systématiquement une appartenance à la noblesse ?    |
-| jour\_naissance                      |  crm:E21 crm:P98 was born crm:E67 Birth crm:P4 has time span "jour/mois/année"  |  Date à concaténer et à traiter d'une façon globale. Création d'une entité temporelle naissance (E67)    |
+| jour\_naissance                      |  crm:E21 crm:P98 was born crm:E67 Birth crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within "jour/mois/année"  |  Date à concaténer et à traiter d'une façon globale. Création d'une entité temporelle naissance (E67)    |
 | mois\_naissance                      |     ''    |   ''  |
 | annee\_naissance                     |     ''    |   ''  |
-| jour\_deces                          |  crm:E21 crm:P100 died in crm:E69 Death crm:P4 has time span "jour/mois/année"      | Date à concaténer et à traiter d'une façon globale. Création d'une entité temporelle décès (E69)       |
+| jour\_deces                          |  crm:E21 crm:P100 died in crm:E69 Death crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within "jour/mois/année"      | Date à concaténer et à traiter d'une façon globale. Création d'une entité temporelle décès (E69)       |
 | mois\_deces                          |    ''     |   ''  |
 | annee\_deces                         |    ''     |   ''  |
 | langue\_maternelle\_1                |           |  la langue n'est pas indiquée, est-ce utile ?     |
@@ -600,6 +600,28 @@ pays\_id, personne\_id, ville\_id, aire\_geographique\_id, groupe\_id,
 type\_groupe\_id*
 
 2,701 rows
+
+<div class="alignment">
+
+Alignement proposé : [sdh-so:C8 Occupation (Temporal Entity)](https://ontome.net/class/637)
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| intitule                             | sdh-so:C8 sdh-so:P5 is about sdh-so:C7 Occupation | "intitule" et "qualite_id" sont soit tous les deux renseignés, soit l'un, soit l'autre. Il faudrait corriger les données : qualite_id deviendrait l'occupation (vocabulaire contrôlé) et intitule deviendrait l'occupation selon la source. |
+| qualite_id                           | sdh-so:C8 sdh-so:P5 is about sdh-so:C7 Occupation | |
+| employeur                            | sdh-so:C8 sdh-so:P7 on behalf of crm:E39 Actor | |
+| date\_debut                          | sdh-so:C8 crm:P4 has time-span crm:E52 Time-Span crm:P82a begin of the begin crm:E61 Time Primitive | |
+| date\_fin                            | sdh-so:C8 crm:P4 has time-span crm:E52 Time-Span crm:P82b end of the end crm:E61 Time Primitive | |
+| annee\_debut                         | | harmoniser avec date\_debut |
+| annee\_fin                           | | harmoniser avec date\_fin |
+| ordre                                | | ?? |
+| batiment\_id                         | sdh-so:C8 sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Bâtiment" |
+| en cours de rédaction |||
+
+
+
+</div>
 
 </div>
 
