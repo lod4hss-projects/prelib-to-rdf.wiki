@@ -289,8 +289,8 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 | sudoc                                | frbroo:F3 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.sudoc.fr/227828879 |
 | isbn\_10                             | frbroo:F3 crm:P48 has preferred identifier crm:E42 Identifier crm:P2 has type "ISBN 10" | |
 | isbn\_13                             | frbroo:F3 crm:P48 has preferred identifier crm:E42 Identifier crm:P2 has type "ISBN 13" | |
-| wikidata                             | crm:E21 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q7891907 | |
-| ark\_bnf                             | crm:E21 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : ark:/12148/cb342970464                 | |
+| wikidata                             | frbroo:F3 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q7891907 | |
+| ark\_bnf                             | frbroo:F3 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : ark:/12148/cb342970464                 | |
 
 </div>
 
