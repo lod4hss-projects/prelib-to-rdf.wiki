@@ -103,7 +103,7 @@ ville\_id*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh:C17 crm:P1 is identified by crm:E41 Appellation crm:P2 has type crm:E55 Type "Nom usuel" | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| nom                                  | sdh:C17 crm:P1 is identified by crm:E41 Appellation | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
 | wikidata                             | sdh:C17 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q2371597 |
 | aire\_geographique\_id               | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to sdh:C13 Geographical Place [id prelib_airegeographique] sdh:P20 has geographical place type "Aire géographique" | |
 | departement\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to sdh:C13 Geographical Place [id prelib_departement] sdh:P20 has geographical place type "Département" | |
@@ -190,6 +190,16 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 **Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
 
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| nom                                  | sdh:C13 crm:P1 is identified by crm:E41 Appellation | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| wikidata                             | sdh:C13 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q3349    |
+
+</div>
+
 </div>
 
 <div class="db-table">
@@ -205,6 +215,14 @@ Thing](https://ontome.net/class/212)
 
 **Question**:il faudra créer les lieux
 **Réponse**: OK, c'est noté
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+
+</div>
 
 </div>
 
@@ -259,6 +277,22 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 2,647 rows
 
 **Alignement proposé** : [frbroo:F3 Manifestation Product Type](https://ontome.net/class/219)
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| titre                                | frbroo:F3 crm:P102 has title crm:E35 Title | |
+| annee\_publication                   | frbroo:F3 sdh-int:P2 was created by sdh-int:C1 Expression Publication Event crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within "annee\_publication" | |
+| annee\_publication                   | frbroo:F3 sdh-int:P2 was created by sdh-int:C1 Expression Publication Event crm:P4 has time span crm:E52 Time-Span crm:P3 has note "annee\_publication | Séparer les notes telles que "?" "s.d." d'intervalles de temps telles "entre 1800 et 1810" qui peuvent être renseignées en utilisant les propriétés d'Allen (P82). Dans la mesure du possible, il est préférable de postuler une date de publication même au siècle près. |
+| sudoc                                | frbroo:F3 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.sudoc.fr/227828879 |
+| isbn\_10                             | frbroo:F3 crm:P48 has preferred identifier crm:E42 Identifier crm:P2 has type "ISBN 10" | |
+| isbn\_13                             | frbroo:F3 crm:P48 has preferred identifier crm:E42 Identifier crm:P2 has type "ISBN 13" | |
+| wikidata                             | crm:E21 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q7891907 | |
+| ark\_bnf                             | crm:E21 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : ark:/12148/cb342970464                 | |
+
+</div>
 
 </div>
 
