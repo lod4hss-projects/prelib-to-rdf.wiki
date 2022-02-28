@@ -48,6 +48,17 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 - **Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
 - **Remarque JBP**: A vrai dire, les aires géographiques ne sont plus vraiment utilisées. Elles servaient notamment pour apporter des informations complémentaires à la ville de naissance et de décès des individus, les villes d'établissement des collectifs, mais ces informations peuvent être récupérées depuis Wikidata (département, région, pays dans lesquels la ville est située).**
 
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| nom                                  | sdh:C13 crm:P1 is identified by crm:E41 Appellation | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| wikidata                             | sdh:C13 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q1777764 |
+
+</div>
+
 </div>
 
 <div class="db-table">
@@ -86,6 +97,18 @@ ville\_id*
 15 rows
 
 **Alignement proposé** : [sdh:C17 Construction](https://ontome.net/class/441)
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| nom                                  | sdh:C17 crm:P1 is identified by crm:E41 Appellation crm:P2 has type crm:E55 Type "Nom usuel" | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| wikidata                             | sdh:C17 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q2371597 |
+| aire\_geographique\_id               | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to sdh:C13 Geographical Place [id prelib_airegeographique] sdh:P20 has geographical place type "Aire géographique" | |
+| departement\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to sdh:C13 Geographical Place [id prelib_departement] sdh:P20 has geographical place type "Département" | |
+| pays\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to sdh:C13 Geographical Place [id prelib_pays] sdh:P20 has geographical place type "Pays" | |
+| ville\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to sdh:C13 Geographical Place [id prelib_ville] sdh:P20 has geographical place type "Ville" | |
 
 </div>
 
