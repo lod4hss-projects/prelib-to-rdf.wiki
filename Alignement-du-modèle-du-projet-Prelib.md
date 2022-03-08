@@ -213,6 +213,8 @@ wikidata, ark\_bnf, idref, isni, viaf*
 **Alignement proposé**: [sdh:C15 Geographical Location of a Physical
 Thing](https://ontome.net/class/212)
 
+_Voir avec faitundeplacement_
+
 **Question**:il faudra créer les lieux
 **Réponse**: OK, c'est noté
 
@@ -221,6 +223,7 @@ Thing](https://ontome.net/class/212)
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
+| destination                          |           |       |
 
 </div>
 
@@ -369,6 +372,21 @@ ville\_id, departement\_id, pays\_id, aire\_geographique\_id*
 *id, deplacement\_id, personne\_id*
 
 108 rows
+
+**Alignement proposé**: [sdh:C15 Geographical Location of a Physical
+Thing](https://ontome.net/class/212)
+
+**Proposition VA** : fusionner faitundeplacement et deplacement
+
+<div class="alignment">
+
+| Original            | Alignement                                                           | Notes |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      ||
+| deplacement\_id     | | Permet de faire les liens avec les champs de la table deplacement |
+| personne\_id        | sdh:C15 sdh:P17 is location of crm:E18 Physical Thing [id prelib_personne] | |
+
+</div>
 
 </div>
 
