@@ -141,26 +141,22 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 800 rows
 
-**crm:E74 Group**   
+- **Alignement proposé** : [crm:E74 Group](https://ontome.net/class/68)
 
 <div class="alignment">
-
-
 
 | Original            | Alignment                                                            | Notes                                                                                                     |
 | ------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
 | id                  |                                                                      |                                                                                                           |
-| nom                 | rdfs:label                                                           |                                                                                                           |
-| annee\_creation     | crm:E66 Formation → crm:P95 has formed (was formed by)               |                                                                                                           |
-| annee\_dissolution  | crm:E68 Dissolution → crm:P99 dissolved (was dissolved by)           |                                                                                                           |
-| type\_collectif\_id | crm-sup:P7 has group type (is group type of) → crm-sup:C9 Group type | Cf. le vocabulaire dans [OntoME-Opentheso](https://ontomeopentheso.mom.fr) \> SDHSS Generic \> Group Type |
-| wikidata            | owl:sameAs                                                           |                                                                                                           |
-| ark\_bnf            |                                                                      |                                                                                                           |
-| idref               |                                                                      |                                                                                                           |
-| isni                |                                                                      |                                                                                                           |
-| viaf                |                                                                      |                                                                                                           |
-
-
+| nom                 | rdfs:label ou crm:E74 crm:P1 is identified by crm:E41 Appellation    | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| annee\_creation     | crm:E74 crm:P95 was formed by crm:E66 Formation crm:P4 has time span crm:E52 Time Span ||
+| annee\_dissolution  | crm:E74 crm:P99 was dissolved by crm:E68 Dissolution crm:P4 has time span crm:E52 Time Span ||
+| type\_collectif\_id | crm:E74 crm-sup:P7 has group type (is group type of) crm-sup:C9 Group Type | Cf. le vocabulaire dans [OntoME-Opentheso](https://ontomeopentheso.mom.fr) \> SDHSS Generic \> Group Type |
+| wikidata            | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q2992762 |
+| ark\_bnf            | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI crm:E42 Identifier | ex : ark:/12148/cb121723471 |
+| idref               | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI crm:E42 Identifier | ex : https://www.idref.fr/027322491 |
+| isni                | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI crm:E42 Identifier | ex : ISN:0000000121752525 |
+| viaf                | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI crm:E42 Identifier | ex : https://viaf.org/viaf/143987753/ |
 
 </div>
 
