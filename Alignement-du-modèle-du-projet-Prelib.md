@@ -588,6 +588,21 @@ iso3166\_alpha\_4*
 
 36 rows
 
+- **Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| nom                                  | sdh:C13 crm:P1 is identified by crm:E41 Appellation | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| wikidata                             | sdh:C13 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q39 |
+| iso3166\_alpha\_2                    | sdh:C13 crm:P48 has preferred identifier crm:E42 Identifier | |
+| iso3166\_alpha\_3                    | sdh:C13 crm:P48 has preferred identifier crm:E42 Identifier | |
+| iso3166\_alpha\_4                    | sdh:C13 crm:P48 has preferred identifier crm:E42 Identifier | |
+
+</div>
+
 </div>
 
 <div class="db-table">
