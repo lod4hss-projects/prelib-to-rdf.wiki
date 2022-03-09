@@ -72,6 +72,8 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 **Alignement proposé** : [sdh:C11 Appellation in a
 Language](https://ontome.net/class/365)
 
+**Question VA** : À quoi correspond le champ "forme" ?
+
 </div>
 
 <div class="db-table">
@@ -84,6 +86,8 @@ Language](https://ontome.net/class/365)
 
 **Alignement proposé** : [sdh:C11 Appellation in a
 Language](https://ontome.net/class/365)
+
+**Question VA** : Idem, à quoi correspond le champ "forme" ?
 
 </div>
 
@@ -219,7 +223,11 @@ _Voir avec faitundeplacement_
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| destination                          |           |       |
+| destination                          | sdh:C15 sdh:P15 is relative to sdh:C13 Geographical Place          | créer les lieux dans une table dédiée ou existante      |
+| mois\_debut                          | sdh:C15 crm:P4 has time span crm:E52 Time-Span crm:P82a begin of the begin crm:E61 Time Primitive | Date à concaténer et à traiter d'une façon globale. |
+| annee\_debut                         | ' ' | ' ' |
+| mois\_fin                            | sdh:C15 crm:P4 has time span crm:E52 Time-Span crm:P82b end of the end crm:E61 Time Primitive | Date à concaténer et à traiter d'une façon globale. |
+| annee\_fin                           | ' ' | ' ' |
 
 </div>
 
