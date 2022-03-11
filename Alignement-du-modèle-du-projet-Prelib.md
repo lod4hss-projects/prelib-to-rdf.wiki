@@ -695,9 +695,9 @@ type\_groupe\_id*
 
 2,701 rows
 
-<div class="alignment">
+**Alignement proposé** : [sdh-so:C8 Occupation (Temporal Entity)](https://ontome.net/class/637)
 
-Alignement proposé : [sdh-so:C8 Occupation (Temporal Entity)](https://ontome.net/class/637)
+<div class="alignment">
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -778,6 +778,35 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 260 rows
 
+**Alignement proposé** : [frbroo:F18 Serial Work](https://ontome.net/class/676)
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| titre                                | frbroo:F18 crm:P102 has title **crm:E35 Title** | |
+| titre\_alt\_1                        | frbroo:F18 crm:P102 has title **crm:E35 Title** crm:P2 has type "Titre alternatif" | |
+| titre\_alt\_2                        | '' | |
+| titre\_alt\_3                        | '' | |
+| titre\_alt\_4                        | '' | |
+| titre\_alt\_5                        | '' | |
+| sous\_titre_1                        | frbroo:F18 crm:P102 has title **crm:E35 Title** crm:P2 has type "Sous-titre" | |
+| sous\_titre_2                        | '' | |
+| sous\_titre_3                        | '' | |
+| slogan\_1                            | frbroo:F18 crm:P3 has note **crm:E62 String** | Comme il n'y a que peu d'info dans la base, je propose d'utiliser cette propriété générique pour éviter d'utiliser une modélisation plus complexe |
+| slogan\_2                            | '' | '' |
+| slogan\_3                            | '' | '' |
+| issn                                 | frbroo:F18 crm:P48 has preferred identifier **crm:E42 Identifier** | |
+| issn\_numerique                      | frbroo:F18 crm:P48 has preferred identifier **crm:E42 Identifier** | Théoriquement, la revue papier et la revue numérique sont deux objets différents. |
+| wikidata                             | frbroo:F18 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q2829371 |
+| sudoc                                | frbroo:F18 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.sudoc.fr/039224929 |
+| ark\_bnf                             | frbroo:F18 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://catalogue.bnf.fr/ark:/12148/cb34348825r |
+| oclc                                 | frbroo:F18 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : http://www.worldcat.org/search?q=no%3A1064506366 |
+| annee\_debut                         | frbroo:F18 pressoo:Y17 was launched through pressoo:Z6 Starting of Publication crm:P4 has time-span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | |
+| annee\_fin                           | frbroo:F18 pressoo:Y18 was ended through pressoo:Z7 Ending of Publication crm:P4 has time-span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | |
+
+</div>
 </div>
 
 <div class="db-table">
