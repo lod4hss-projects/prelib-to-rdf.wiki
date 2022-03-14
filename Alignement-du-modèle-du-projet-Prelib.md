@@ -288,7 +288,9 @@ _Voir avec prelib_faitundeplacement_
 
 2,406 rows
 
-**Alignement proposé** : [sdh-int:C1 Expression Publication Event | Manifestation Product Type](https://ontome.net/class/219)
+**Alignement proposé** : [sdh-int:C1 Expression Publication Event](https://ontome.net/class/676)
+
+**Remarque VA** : C1 Expression Publication Event est une entité temporelle cf. prelib_edition:annee\_publication.
 
 <div class="alignment">
 
@@ -296,8 +298,9 @@ _Voir avec prelib_faitundeplacement_
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
 | edition\_id                          | sdh-int:C1 sdh-int:P2 created manifestation **frbroo:F3 Manifestation Product Type** | |
-| collectif\_id                        | sdh-int:C1 crm:P14 carried out by **crm:E74 Group** | "The publisher or printer (person or group) are associated using the inherited crm:P14 carried out by property. If one wishes to express more precise roles for the editors, one can use the sdh-so:C15 Participation class providing specific social qualities or roles to the actors." |
+| collectif\_id                        | sdh-int:C1 crm:P14 carried out by **crm:E74 Group** | "The publisher or printer (person or group) are associated using the inherited crm:P14 carried out by property. If one wishes to express more precise roles for the editors, one can use the sdh-so:C15 Participation class providing specific social qualities or roles to the actors." | |
 
+</div>
 </div>
 
 <div class="db-table">
@@ -308,6 +311,22 @@ _Voir avec prelib_faitundeplacement_
 
 29 rows
 
+**Alignement proposé** : [frbroo:F30 Publication Event](https://ontome.net/class/246)
+
+**Remarque VA** : F30 est considéré ici comme étant l'entité temporelle durant laquelle une revue est publiée. Comme il est possible qu'une revue soit éditée par plusieurs éditeurs successifs, il est important d'intégrer les bornes temporelles cf. prelib_revue. Si ces bornes sont différentes des années de début et des années de fin (Z6 is a F3), prévoir d'ajouter une temporalité spécifique.
+
+_Voir aussi prelib_editoeuvre_
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| revue\_id                            | frbroo:F30 frbroo:R23 created a realisation of **frbroo:F28 Serial Work** | |
+| collectif\_id                        | frbroo:F30 crm:P14 carried out by **crm:E74 Group** | |
+
+
+</div>
 </div>
 
 <div class="db-table">
