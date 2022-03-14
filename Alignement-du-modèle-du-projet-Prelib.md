@@ -65,7 +65,7 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
 | nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
-| wikidata                             | sdh:C13 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q1777764 |
+| wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q1777764 |
 
 </div>
 
@@ -117,12 +117,12 @@ ville\_id*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh:C17 crm:P1 is identified by crm:E41 Appellation | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
-| wikidata                             | sdh:C17 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q2371597 |
-| aire\_geographique\_id               | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to sdh:C13 Geographical Place [id prelib_airegeographique] sdh:P20 has geographical place type "Aire géographique" | |
-| departement\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to sdh:C13 Geographical Place [id prelib_departement] sdh:P20 has geographical place type "Département" | |
-| pays\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to sdh:C13 Geographical Place [id prelib_pays] sdh:P20 has geographical place type "Pays" | |
-| ville\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to sdh:C13 Geographical Place [id prelib_ville] sdh:P20 has geographical place type "Ville" | |
+| nom                                  | sdh:C17 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| wikidata                             | sdh:C17 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q2371597 |
+| aire\_geographique\_id               | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to **sdh:C13 Geographical Place** [id prelib_airegeographique] sdh:P20 has geographical place type "Aire géographique" | |
+| departement\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to **sdh:C13 Geographical Place** [id prelib_departement] sdh:P20 has geographical place type "Département" | |
+| pays\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to **sdh:C13 Geographical Place** [id prelib_pays] sdh:P20 has geographical place type "Pays" | |
+| ville\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to **sdh:C13 Geographical Place** [id prelib_ville] sdh:P20 has geographical place type "Ville" | |
 
 </div>
 
@@ -162,15 +162,15 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | Original            | Alignment                                                            | Notes                                                                                                     |
 | ------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
 | id                  |                                                                      |                                                                                                           |
-| nom                 | rdfs:label ou crm:E74 crm:P1 is identified by crm:E41 Appellation    | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
-| annee\_creation     | crm:E74 crm:P95 was formed by crm:E66 Formation crm:P4 has time span crm:E52 Time Span ||
-| annee\_dissolution  | crm:E74 crm:P99 was dissolved by crm:E68 Dissolution crm:P4 has time span crm:E52 Time Span ||
-| type\_collectif\_id | crm:E74 crm-sup:P7 has group type (is group type of) crm-sup:C9 Group Type | Cf. le vocabulaire dans [OntoME-Opentheso](https://ontomeopentheso.mom.fr) \> SDHSS Generic \> Group Type |
-| wikidata            | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q2992762 |
-| ark\_bnf            | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI crm:E42 Identifier | ex : ark:/12148/cb121723471 |
-| idref               | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI crm:E42 Identifier | ex : https://www.idref.fr/027322491 |
-| isni                | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI crm:E42 Identifier | ex : ISN:0000000121752525 |
-| viaf                | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI crm:E42 Identifier | ex : https://viaf.org/viaf/143987753/ |
+| nom                 | rdfs:label ou crm:E74 crm:P1 is identified by **crm:E41 Appellation**    | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| annee\_creation     | crm:E74 crm:P95 was formed by crm:E66 Formation crm:P4 has time span crm:E52 Time Span crm:P82 at some time within **crm:E61 Time Primitive** ||
+| annee\_dissolution  | crm:E74 crm:P99 was dissolved by crm:E68 Dissolution crm:P4 has time span crm:E52 Time Span crm:P82 at some time within **crm:E61 Time Primitive** ||
+| type\_collectif\_id | crm:E74 crm-sup:P7 has group type (is group type of) **crm-sup:C9 Group Type** | Cf. le vocabulaire dans [OntoME-Opentheso](https://ontomeopentheso.mom.fr) \> SDHSS Generic \> Group Type |
+| wikidata            | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q2992762 |
+| ark\_bnf            | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI **crm:E42 Identifier** | ex : ark:/12148/cb121723471 |
+| idref               | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI **crm:E42 Identifier** | ex : https://www.idref.fr/027322491 |
+| isni                | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI **crm:E42 Identifier** | ex : ISN:0000000121752525 |
+| viaf                | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI **crm:E42 Identifier** | ex : https://viaf.org/viaf/143987753/ |
 
 </div>
 
@@ -205,8 +205,8 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh:C13 crm:P1 is identified by crm:E41 Appellation | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
-| wikidata                             | sdh:C13 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q3349    |
+| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q3349    |
 
 </div>
 
@@ -233,10 +233,10 @@ _Voir avec faitundeplacement_
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| destination                          | sdh:C15 sdh:P15 is relative to sdh:C13 Geographical Place          | créer les lieux dans une table dédiée ou existante      |
-| mois\_debut                          | sdh:C15 crm:P4 has time span crm:E52 Time-Span crm:P82a begin of the begin crm:E61 Time Primitive | Date à concaténer et à traiter d'une façon globale. |
+| destination                          | sdh:C15 sdh:P15 is relative to **sdh:C13 Geographical Place**          | créer les lieux dans une table dédiée ou existante      |
+| mois\_debut                          | sdh:C15 crm:P4 has time span crm:E52 Time-Span crm:P82a begin of the begin **crm:E61 Time Primitive** | Date à concaténer et à traiter d'une façon globale. |
 | annee\_debut                         | ' ' | ' ' |
-| mois\_fin                            | sdh:C15 crm:P4 has time span crm:E52 Time-Span crm:P82b end of the end crm:E61 Time Primitive | Date à concaténer et à traiter d'une façon globale. |
+| mois\_fin                            | sdh:C15 crm:P4 has time span crm:E52 Time-Span crm:P82b end of the end **crm:E61 Time Primitive** | Date à concaténer et à traiter d'une façon globale. |
 | annee\_fin                           | ' ' | ' ' |
 
 </div>
@@ -256,10 +256,10 @@ _Voir avec faitundeplacement_
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      ||
-|date_ecriture        |F28 crm:P4 has time span crm:E52 Time-Span                            ||
+|date_ecriture        | F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** ||
 |fonction_id          |                                                                      |Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon.|
-|oeuvre_id            |F28 frbroo:R17 created frbroo:F2 Expression                           ||
-|personne_id          |F28 crm:P14 carried out by crm:E39 Actor                              ||
+|oeuvre_id            | F28 frbroo:R17 created **frbroo:F2 Expression**                      ||
+|personne_id          | F28 crm:P14 carried out by **crm:E39 Actor**                         ||
 
 
 </div>
@@ -300,14 +300,14 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| titre                                | frbroo:F3 crm:P102 has title crm:E35 Title | |
-| annee\_publication                   | frbroo:F3 sdh-int:P2 was created by sdh-int:C1 Expression Publication Event crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within "annee\_publication" | |
-| annee\_publication                   | frbroo:F3 sdh-int:P2 was created by sdh-int:C1 Expression Publication Event crm:P4 has time span crm:E52 Time-Span crm:P3 has note "annee\_publication | Séparer les notes telles que "?" "s.d." d'intervalles de temps telles "entre 1800 et 1810" qui peuvent être renseignées en utilisant les propriétés d'Allen (P82). Dans la mesure du possible, il est préférable de postuler une date de publication même au siècle près. |
-| sudoc                                | frbroo:F3 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.sudoc.fr/227828879 |
-| isbn\_10                             | frbroo:F3 crm:P48 has preferred identifier crm:E42 Identifier crm:P2 has type "ISBN 10" | |
-| isbn\_13                             | frbroo:F3 crm:P48 has preferred identifier crm:E42 Identifier crm:P2 has type "ISBN 13" | |
-| wikidata                             | frbroo:F3 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q7891907 | |
-| ark\_bnf                             | frbroo:F3 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : ark:/12148/cb342970464                 | |
+| titre                                | frbroo:F3 crm:P102 has title **crm:E35 Title** | |
+| annee\_publication                   | frbroo:F3 sdh-int:P2 was created by sdh-int:C1 Expression Publication Event crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | |
+| annee\_publication                   | frbroo:F3 sdh-int:P2 was created by sdh-int:C1 Expression Publication Event crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | Séparer les notes telles que "?" "s.d." d'intervalles de temps telles "entre 1800 et 1810" qui peuvent être renseignées en utilisant les propriétés d'Allen (P82). Dans la mesure du possible, il est préférable de postuler une date de publication même au siècle près. |
+| sudoc                                | frbroo:F3 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.sudoc.fr/227828879 |
+| isbn\_10                             | frbroo:F3 crm:P48 has preferred identifier **crm:E42 Identifier** crm:P2 has type "ISBN 10" | |
+| isbn\_13                             | frbroo:F3 crm:P48 has preferred identifier **crm:E42 Identifier** crm:P2 has type "ISBN 13" | |
+| wikidata                             | frbroo:F3 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q7891907 | |
+| ark\_bnf                             | frbroo:F3 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : ark:/12148/cb342970464                 | |
 
 </div>
 
@@ -351,8 +351,8 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      ||
-|oeuvre_id            |frbroo:F2 Expression                                                  ||
-|personne_id          |crm:E21 Person                                                        ||
+|oeuvre_id            | frbroo:F2 Expression                                                 ||
+|personne_id          | crm:E21 Person                                                       ||
 |                     |                             ||
 
 </div>
@@ -398,7 +398,7 @@ Thing](https://ontome.net/class/212)
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      ||
 | deplacement\_id     | | Permet de faire les liens avec les champs de la table deplacement |
-| personne\_id        | sdh:C15 sdh:P17 is location of crm:E18 Physical Thing [id prelib_personne] | |
+| personne\_id        | sdh:C15 sdh:P17 is location of **crm:E18 Physical Thing** [id prelib_personne] | |
 
 </div>
 
@@ -605,11 +605,11 @@ iso3166\_alpha\_4*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh:C13 crm:P1 is identified by crm:E41 Appellation | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
-| wikidata                             | sdh:C13 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q39 |
-| iso3166\_alpha\_2                    | sdh:C13 crm:P48 has preferred identifier crm:E42 Identifier | |
-| iso3166\_alpha\_3                    | sdh:C13 crm:P48 has preferred identifier crm:E42 Identifier | |
-| iso3166\_alpha\_4                    | sdh:C13 crm:P48 has preferred identifier crm:E42 Identifier | |
+| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q39 |
+| iso3166\_alpha\_2                    | sdh:C13 crm:P48 has preferred identifier **crm:E42 Identifier** | |
+| iso3166\_alpha\_3                    | sdh:C13 crm:P48 has preferred identifier **crm:E42 Identifier** | |
+| iso3166\_alpha\_4                    | sdh:C13 crm:P48 has preferred identifier **crm:E42 Identifier** | |
 
 </div>
 
@@ -637,36 +637,36 @@ ville\_naissance\_id*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| sexe                                 |  crm:E21 sdh-so:P23 has gender sdh-so:C11          |       |
-| nom\_usuel                           |  crm:E21 crm:P1 is identified by crm:E41 Appellation crm:P2 has type crm:E55 Type "Nom usuel"    |    ou utilisation de sdh:C11 Appellation in a Language / sdh:C39 Person Appellation in a Language Type si besoin de la langue et de la temporalité   |
-| nom\_etat\_civil                     |  crm:E21 crm:P1 is identified by crm:E41 Appellation crm:P2 has type crm:E55 Type "Nom État civil"       | ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type      |
-| prenom\_etat\_civil                  |  crm:E21 crm:P1 is identified by crm:E41 Appellation crm:P2 has type crm:E55 Type "Prénom État civil"        |  ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type     |
+| sexe                                 |  crm:E21 sdh-so:P23 has gender **sdh-so:C11**          |       |
+| nom\_usuel                           |  crm:E21 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type crm:E55 Type "Nom usuel"    |    ou utilisation de sdh:C11 Appellation in a Language / sdh:C39 Person Appellation in a Language Type si besoin de la langue et de la temporalité   |
+| nom\_etat\_civil                     |  crm:E21 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type crm:E55 Type "Nom État civil"       | ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type      |
+| prenom\_etat\_civil                  |  crm:E21 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type crm:E55 Type "Prénom État civil"        |  ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type     |
 | particule\_noblesse                  |           |   utile ? la particule signifie-t-elle systématiquement une appartenance à la noblesse ?    |
-| jour\_naissance                      |  crm:E21 crm:P98 was born crm:E67 Birth crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within "jour/mois/année"  |  Date à concaténer et à traiter d'une façon globale. Création d'une entité temporelle naissance (E67)    |
+| jour\_naissance                      |  crm:E21 crm:P98 was born crm:E67 Birth crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive**  |  Date à concaténer et à traiter d'une façon globale. Création d'une entité temporelle naissance (E67)    |
 | mois\_naissance                      |     ''    |   ''  |
 | annee\_naissance                     |     ''    |   ''  |
-| jour\_deces                          |  crm:E21 crm:P100 died in crm:E69 Death crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within "jour/mois/année"      | Date à concaténer et à traiter d'une façon globale. Création d'une entité temporelle décès (E69)       |
+| jour\_deces                          |  crm:E21 crm:P100 died in crm:E69 Death crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive**      | Date à concaténer et à traiter d'une façon globale. Création d'une entité temporelle décès (E69)       |
 | mois\_deces                          |    ''     |   ''  |
 | annee\_deces                         |    ''     |   ''  |
 | langue\_maternelle\_1                |           |  la langue n'est pas indiquée, est-ce utile ?     |
 | langue\_maternelle\_2                |           |   ''  |
 | langue\_maternelle\_3                |           |   ''  |
-| wikidata, idref                      |   crm:E21 crm-sup:P20 same as URI crm:E42 Identifier        |  Ici E42 Identifier doit être une URI, ex : https://www.idref.fr/184324335     |
-| ark\_bnf                             |     crm:E21 crm-sup:P20 same as URI crm:E42 Identifier       | Ici E42 Identifier doit être une URI, ex : ark:/12148/cb44448962h   |
+| wikidata, idref                      |   crm:E21 crm-sup:P20 same as URI **crm:E42 Identifier**        |  Ici E42 Identifier doit être une URI, ex : https://www.idref.fr/184324335     |
+| ark\_bnf                             |     crm:E21 crm-sup:P20 same as URI **crm:E42 Identifier**       | Ici E42 Identifier doit être une URI, ex : ark:/12148/cb44448962h   |
 | isni                                 |    ''     |   ''  |
 | viaf                                 |    ''     |   ''  |
-| aire\_geographique\_deces\_id        | crm:E69 Death sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Aire géographique"         |       |
-| aire\_geographique\_naissance\_id    | crm:E67 Birth sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Aire géographique"          |       |
-| confession\_religieuse\_id           | crm:E21 sdh-so:P36 has religious identity sdh-so:C13 Religious Identity         |       |
-| departement\_deces\_id               | crm:E69 Death sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Département"          |       |
-| departement\_naissance\_id           | crm:E67 Birth sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Département"          |       |
+| aire\_geographique\_deces\_id        | crm:E69 Death sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Aire géographique"         |       |
+| aire\_geographique\_naissance\_id    | crm:E67 Birth sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Aire géographique"          |       |
+| confession\_religieuse\_id           | crm:E21 sdh-so:P36 has religious identity **sdh-so:C13 Religious Identity**         |       |
+| departement\_deces\_id               | crm:E69 Death sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Département"          |       |
+| departement\_naissance\_id           | crm:E67 Birth sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Département"          |       |
 | langue\_usuelle\_1\_id               |           |  Entity Quality / Skill ?     |
 | langue\_usuelle\_2\_id               |           |   ''  |
 | langue\_usuelle\_3\_id               |           |   ''  |
-| pays\_deces\_id     | crm:E69 Death sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Pays"          |       |
-| pays\_naissance\_id | crm:E67 Birth sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Pays"          |       |
-| ville\_deces\_id                     | crm:E69 Death sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Ville"          |       |
-| ville\_naissance\_id                 | crm:E67 Birth sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Ville"          |       |
+| pays\_deces\_id     | crm:E69 Death sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Pays"          |       |
+| pays\_naissance\_id | crm:E67 Birth sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Pays"          |       |
+| ville\_deces\_id                     | crm:E69 Death sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Ville"          |       |
+| ville\_naissance\_id                 | crm:E67 Birth sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Ville"          |       |
 
 **crm:E21 Person** 
 
@@ -712,20 +712,20 @@ type\_groupe\_id*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| intitule                             | sdh-so:C8 sdh-so:P5 is about sdh-so:C7 Occupation | "intitule" et "qualite_id" sont soit tous les deux renseignés, soit l'un, soit l'autre. Il faudrait corriger les données : qualite_id deviendrait l'occupation (vocabulaire contrôlé) et intitule deviendrait l'occupation selon la source. |
-| qualite_id                           | sdh-so:C8 sdh-so:P5 is about sdh-so:C7 Occupation | |
-| employeur                            | sdh-so:C8 sdh-so:P7 on behalf of crm:E39 Actor | |
-| date\_debut                          | sdh-so:C8 crm:P4 has time-span crm:E52 Time-Span crm:P82a begin of the begin crm:E61 Time Primitive | |
-| date\_fin                            | sdh-so:C8 crm:P4 has time-span crm:E52 Time-Span crm:P82b end of the end crm:E61 Time Primitive | |
+| intitule                             | sdh-so:C8 sdh-so:P5 is about **sdh-so:C7 Occupation** | "intitule" et "qualite_id" sont soit tous les deux renseignés, soit l'un, soit l'autre. Il faudrait corriger les données : qualite_id deviendrait l'occupation (vocabulaire contrôlé) et intitule deviendrait l'occupation selon la source. |
+| qualite_id                           | sdh-so:C8 sdh-so:P5 is about **sdh-so:C7 Occupation** | |
+| employeur                            | sdh-so:C8 sdh-so:P7 on behalf of **crm:E39 Actor** | |
+| date\_debut                          | sdh-so:C8 crm:P4 has time-span crm:E52 Time-Span crm:P82a begin of the begin **crm:E61 Time Primitive** | |
+| date\_fin                            | sdh-so:C8 crm:P4 has time-span crm:E52 Time-Span crm:P82b end of the end **crm:E61 Time Primitive** | |
 | annee\_debut                         | | harmoniser avec date\_debut |
 | annee\_fin                           | | harmoniser avec date\_fin |
 | ordre                                | | ?? |
-| batiment\_id                         | sdh-so:C8 crm:P8 took place on or within crmba:B1 Built Work [id prelib_batiment] | |
-| departement\_id                      | sdh-so:C8 sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Département" [id prelib_departement] ||
-| pays\_id                             | sdh-so:C8 sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Pays" [id prelib_pays] | |
-| personne\_id                         | sdh-so:C8 sdh-so:P4 is occupation of crm:E21 Person [id prelib_personne] | |
-| ville\_id                            | sdh-so:C8 sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Ville" [id prelib_ville] | |
-| aire\_geographique\_id               | sdh-so:C8 sdh:P6 took place at sdh:C13 Geographical Place sdh:P20 has geographical place type "Aire géographique" [id prelib_airegeographique] | |
+| batiment\_id                         | sdh-so:C8 crm:P8 took place on or within **crmba:B1 Built Work** [id prelib_batiment] | |
+| departement\_id                      | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Département" [id prelib_departement] ||
+| pays\_id                             | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Pays" [id prelib_pays] | |
+| personne\_id                         | sdh-so:C8 sdh-so:P4 is occupation of **crm:E21 Person** [id prelib_personne] | |
+| ville\_id                            | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Ville" [id prelib_ville] | |
+| aire\_geographique\_id               | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Aire géographique" [id prelib_airegeographique] | |
 | groupe\_id                           |  | table correspondante non trouvée |
 | type\_groupe\_id                     | | typologie de l'établissement employeur ? | |
 
