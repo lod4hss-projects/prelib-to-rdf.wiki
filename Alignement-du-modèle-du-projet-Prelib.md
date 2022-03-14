@@ -196,10 +196,10 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| date\_ecriture                       | F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | |
-| collectif\_id                        | F28 crm:P14 carried out by **crm:E74 Group** | |
+| date\_ecriture                       | frbroo:F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | |
+| collectif\_id                        | frbroo:F28 crm:P14 carried out by **crm:E74 Group** | |
 | fonction\_id                         |           | Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon. |
-| oeuvre\_id                           | F28 frbroo:R17 created **frbroo:F2 Expression** | |
+| oeuvre\_id                           | frbroo:F28 frbroo:R17 created **frbroo:F2 Expression** | |
 
 </div>
 </div>
@@ -237,7 +237,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 **Alignement proposé**: [sdh:C15 Geographical Location of a Physical
 Thing](https://ontome.net/class/212)
 
-_Voir avec faitundeplacement_
+_Voir avec prelib_faitundeplacement_
 
 **Question**:il faudra créer les lieux
 **Réponse**: OK, c'est noté
@@ -287,6 +287,16 @@ _Voir avec faitundeplacement_
 *id, edition\_id, collectif\_id*
 
 2,406 rows
+
+**Alignement proposé** : [sdh-int:C1 Expression Publication Event | Manifestation Product Type](https://ontome.net/class/219)
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| edition\_id                          | sdh-int:C1 sdh-int:P2 created manifestation **frbroo:F3 Manifestation Product Type** | |
+| collectif\_id                        | sdh-int:C1 crm:P14 carried out by **crm:E74 Group** | "The publisher or printer (person or group) are associated using the inherited crm:P14 carried out by property. If one wishes to express more precise roles for the editors, one can use the sdh-so:C15 Participation class providing specific social qualities or roles to the actors." |
 
 </div>
 
