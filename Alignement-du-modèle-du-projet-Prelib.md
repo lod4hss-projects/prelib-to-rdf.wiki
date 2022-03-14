@@ -39,6 +39,7 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 
 # Préfixe des espaces de noms
 * crm:[CIDOC CRM 6.2](https://ontome.net/namespace/1)
+* crmba:[CRMba 1.4](https://ontome.net/namespace/114)
 * frbroo:[FRBRoo 2.4](https://ontome.net/namespace/6)
 * sdh:[SDHSS Top-level ongoing](https://ontome.net/namespace/3)
 * sdh-so:[SDHSS Social, legal and economic life ongoing](https://ontome.net/namespace/112)
