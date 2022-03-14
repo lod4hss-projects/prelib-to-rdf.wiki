@@ -189,6 +189,19 @@ wikidata, ark\_bnf, idref, isni, viaf*
 **Question VA** : est-ce que cela correspond à prelib_ecritoeuvre pour les groupes ? les "œuvres" écrites par un collectif ?
 **Réponse** : Oui, il s'agit de collectifs ayant écrit (ou plutôt contribué car les tables MySQL prelib_*ecritoeuvre auraient pu s'appeller prelib_*contribueoeuvre) à une ou plusieurs oeuvres.
 
+- **Alignement proposé** : [frbroo:F28 Expression Creation](https://ontome.net/class/244) [cf. prelib_ecritoeuvre]
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| date\_ecriture                       | F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | |
+| collectif\_id                        | F28 crm:P14 carried out by **crm:E74 Group** | |
+| fonction\_id                         |           | Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon. |
+| oeuvre\_id                           | F28 frbroo:R17 created **frbroo:F2 Expression** | |
+
+</div>
 </div>
 
 <div class="db-table">
@@ -254,15 +267,17 @@ _Voir avec faitundeplacement_
 
 **Alignement proposé** : [frbroo:F28 Expression Creation](https://ontome.net/class/244)
 
+<div class="alignment">
+
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      ||
 |date_ecriture        | F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** ||
 |fonction_id          |                                                                      |Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon.|
 |oeuvre_id            | F28 frbroo:R17 created **frbroo:F2 Expression**                      ||
-|personne_id          | F28 crm:P14 carried out by **crm:E39 Actor**                         ||
+|personne_id          | F28 crm:P14 carried out by **crm:E21 Person**                         ||
 
-
+</div>
 </div>
 
 <div class="db-table">
