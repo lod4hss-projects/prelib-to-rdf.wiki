@@ -34,6 +34,16 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 # Notes diverses
 
 * Les Uri des langues seront celles de Lexvo.org construite à partir du code ISO 639-3. Ex : http://lexvo.org/id/iso639-3/fra, [comme sur data.idref.fr](http://documentation.abes.fr/aideidrefrdf/index.html#personne).
+* Les alignements sont proposés sous forme des propriétés reliant la classe principale de la table (domain) et celle du champ (range). La classe correspondant au champ de la table est indiqué en **gras**. Pour certaines relations, il peut être nécessaire de faire appel à plusieurs étapes, chacune avec une propriété différente.
+* Les alignements sont proposés dans le cadre conceptuel du CIDOC CRM mais certains pourront être remplacés par leur équivalent rdfs comme "rdfs:label".
+
+# Préfixe des espaces de noms
+* crm:CIDOC CRM 6.2
+* frbroo:FRBRoo 2.4
+* sdh:SDHSS Top-level ongoing
+* sdh-so:SDHSS Social, legal and economic life ongoing
+* sdh-int:SDHSS Intelectual and literary life ongoing
+* crm-sup : SDHSS CRM Supplement for controlled vocabularies ongoing
 
 <div class="db-table">
 
@@ -54,7 +64,7 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh:C13 crm:P1 is identified by crm:E41 Appellation | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
 | wikidata                             | sdh:C13 crm-sup:P20 same as URI crm:E42 Identifier | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q1777764 |
 
 </div>
