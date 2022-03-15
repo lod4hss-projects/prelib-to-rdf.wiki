@@ -481,6 +481,16 @@ Thing](https://ontome.net/class/212)
 
 36 rows
 
+**Alignement proposé**: [sdh-so:C7 Occupation](https://ontome.net/class/636)
+
+<div class="alignment">
+
+| Original            | Alignement                                                           | Notes                    |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      |                          |
+| nom                 | rdfs:label ou sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation**|                          |
+
+</div>
 </div>
 
 <div class="db-table">
@@ -491,6 +501,17 @@ Thing](https://ontome.net/class/212)
 
 19 rows
 
+**Alignement proposé**: [sdh-so:C7 Occupation](https://ontome.net/class/636)
+
+<div class="alignment">
+
+| Original            | Alignement                                                           | Notes                    |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      |                          |
+| nom                 | rdfs:label ou sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation** |                          |
+| code\_idref         | sdh-so:C7 crm:P48 has preferred identifier **crm:E42 Identifier** crm:P2 has type "Code de fonction du SUDOC" | Correspond à http://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesFonctions.htm |
+
+</div>
 </div>
 
 <div class="db-table">
