@@ -38,14 +38,18 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 * Les alignements sont proposés dans le cadre conceptuel du CIDOC CRM mais certains pourront être remplacés par leur équivalent rdfs comme "rdfs:label".
 
 # Préfixe des espaces de noms
-* crm:[CIDOC CRM 6.2](https://ontome.net/namespace/1)
-* crmba:[CRMba 1.4](https://ontome.net/namespace/114)
-* frbroo:[FRBRoo 2.4](https://ontome.net/namespace/6)
-* pressoo:[PRESSoo 1.2](https://ontome.net/namespace/70)
-* sdh:[SDHSS Top-level ongoing](https://ontome.net/namespace/3)
-* sdh-so:[SDHSS Social, legal and economic life ongoing](https://ontome.net/namespace/112)
-* sdh-int:[SDHSS Intelectual and literary life ongoing](https://ontome.net/namespace/74)
-* crm-sup:[SDHSS CRM Supplement for controlled vocabularies ongoing](https://ontome.net/namespace/110)
+
+| Préfixe | Espace de noms                                                                               |
+|---------|----------------------------------------------------------------------------------------------|
+| crm     | [CIDOC CRM 6.2](https://ontome.net/namespace/1)                                              |
+| crmba   | [CRMba 1.4](https://ontome.net/namespace/114)                                                |
+| frbroo  | [FRBRoo 2.4](https://ontome.net/namespace/6)                                                 |
+| pressoo | [PRESSoo 1.2](https://ontome.net/namespace/70)                                               |
+| sdh     | [SDHSS Top-level ongoing](https://ontome.net/namespace/3)                                    |
+| sdh-so  | [SDHSS Social, legal and economic life ongoing](https://ontome.net/namespace/112)            |
+| sdh-sls | [SDHSS Social Life – Specific Aspects](https://ontome.net/namespace/160)                     |
+| sdh-int | [SDHSS Intelectual and literary life ongoing](https://ontome.net/namespace/74)               |
+| crm-sup | [SDHSS CRM Supplement for controlled vocabularies ongoing](https://ontome.net/namespace/110) |
 
 <div class="db-table">
 
@@ -400,8 +404,8 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      ||
-|oeuvre_id            | frbroo:F23 frbroo:R15 is fragment of **frbroo:F2 Expression**        ||
-|personne_id          | frbroo:F23 crm:P129 is about **crm:E21 Person**                      | Cette propriété est très générique, on pourrait aussi utiliser crm:P67 refers to ou créer une propriété spécifique. |
+|oeuvre\_id            | frbroo:F23 frbroo:R15 is fragment of **frbroo:F2 Expression**        ||
+|personne\_id          | frbroo:F23 crm:P129 is about **crm:E21 Person**                      | Cette propriété est très générique, on pourrait aussi utiliser crm:P67 refers to ou créer une propriété spécifique. |
 
 </div>
 </div>
@@ -414,6 +418,18 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 2 rows
 
+**Alignement proposé** : [frbroo:F23 Expression Fragment](https://ontome.net/class/239), probablement avec le type "Dédicace".
+
+<div class="alignment">
+
+| Original            | Alignement                                                           | Notes |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      ||
+|oeuvre\_id            | frbroo:F23 frbroo:R15 is fragment of **frbroo:F2 Expression**        ||
+|collectif\_id          | frbroo:F23 crm:P129 is about **crm:E74 Group**                      | Cette propriété est très générique, on pourrait aussi utiliser crm:P67 refers to ou créer une propriété spécifique. |
+
+</div>
+
 </div>
 
 <div class="db-table">
@@ -425,6 +441,10 @@ ordre, diplome, personne\_id, qualite\_id, groupe\_id, batiment\_id,
 ville\_id, departement\_id, pays\_id, aire\_geographique\_id*
 
 399 rows
+
+**Alignement proposé** : [sdh-sls:C2 Attending a School](https://ontome.net/class/880).
+
+**Remarque VA** : classe en cours de modélisation, voir avec FB.
 
 </div>
 
