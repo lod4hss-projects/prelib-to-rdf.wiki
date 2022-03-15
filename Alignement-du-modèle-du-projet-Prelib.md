@@ -522,6 +522,8 @@ Thing](https://ontome.net/class/212)
 
 8 rows
 
+**Remarque VA** : Pas facile de trouver la classe adéquate. Ce n'est pas une langue (crm:E56) mais l'écriture d'une langue... C'est néanmoins assez proche, je pense qu'on pourrait malgré tout utiliser cette classe.
+
 </div>
 
 <div class="db-table">
@@ -532,6 +534,18 @@ Thing](https://ontome.net/class/212)
 
 31 rows
 
+**Alignement proposé**: [crm:E56 Language](https://ontome.net/class/54)
+
+<div class="alignment">
+
+| Original            | Alignement                                                           | Notes                    |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      |                          |
+| nom                 | rdfs:label ou crm:E56 crm:P1 is identified by **crm:E41 Appellation** |                         |
+| code\_iso\_639\_3   | crm:E56 crm:P48 has preferred identifier **crm:E42 Identifier** crm:P2 has type "ISO 639-3"   | |
+| wikidata            | crm:E56 crm-sup:P20 same as URI **crm:E42 Identifier**               | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q37300 |    
+
+</div>
 </div>
 
 <div class="db-table">
@@ -542,6 +556,16 @@ Thing](https://ontome.net/class/212)
 
 4 rows
 
+**Alignement proposé**: [frbroo:F4 Manifestation Singleton](https://ontome.net/class/220)
+
+<div class="alignment">
+
+| Original            | Alignement                                                           | Notes                    |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      |                          |
+| titre               | frbroo:F4 crm:P102 has title **crm:E35 Title**                       |                          |
+
+</div>
 </div>
 
 <div class="db-table">
