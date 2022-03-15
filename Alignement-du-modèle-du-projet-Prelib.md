@@ -578,6 +578,8 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 4 rows
 
+**Remarque VA **: Manque une classe "Possession" dans SDHSS qui pourrait s'inspirer (ou reprendre) [ZE8 Ownership Status](https://ontome.net/class/746).
+
 </div>
 
 <div class="db-table">
@@ -587,6 +589,10 @@ mois\_debut\_detention, mois\_fin\_detention*
 *id, jour, mois, annee, manuscrit\_id, oeuvre\_id, original*
 
 4 rows
+
+**Alignement proposé**: Le plus simple serait d'utiliser la propriété [crm:P106 is composed of](https://ontome.net/property/94) pour relier l'expression globale du manuscrit aux expressions des différentes œuvres contenues.
+
+**Question VA** : à quoi correspond la date ? Date d'écriture ?
 
 </div>
 
@@ -617,9 +623,9 @@ mois\_debut\_detention, mois\_fin\_detention*
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      ||
-|langue_id            |crm:E56 Language                                                      ||
-|oeuvre_id            |frbroo:F2 Expression                                                  | En tant que crm:E33 Linguistic Object |
-|                     |crm:E33 crm:P72 has language crm:E56                                  ||
+| langue\_id          | **crm:E56 Language**                                                 ||
+| oeuvre\_id          | **frbroo:F2 Expression**                                             | En tant que crm:E33 Linguistic Object |
+|                     | crm:E33 **crm:P72 has language** crm:E56                             ||
 
 **Question** : Quelle différence avec la table prelib_oeuvrelangue ?
 **Réponse**: Il y a dû avoir un problème à l'export de la base car la table prelib_oeuvre_langue n'existe pas.
@@ -634,6 +640,18 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 2,791 rows
 
+**Alignement proposé**: [crm-sup:P4 has expression type](https://ontome.net/property/1214)
+
+<div class="alignment">
+
+| Original            | Alignement                                                           | Notes                    |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      |                          |
+| oeuvre\_id          | **frbroo:F2 Expression**                                             |                          |
+| typeoeuvre\_id      | **crm-sup:C6 Expression Type**                                       |                          |
+|                     | frbroo:F2 Expression crm-sup:P4 has expression type crm-sup:Expression Type |                   |
+
+</div>
 </div>
 
 <div class="db-table">
@@ -644,6 +662,19 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 2,675 rows
 
+**Alignement proposé**: [frbroo:F24 Publication Expression](https://ontome.net/property/240)
+
+**Remarque VA** : F24 correspond à l'intégralité de l'expression contenue dans la publication (y compris le paratexte). On pourrait imaginer une propriété "raccourci" associant directement la publication aux expressions des œuvres qu'elle contient.
+
+<div class="alignment">
+
+| Original            | Alignement                                                           | Notes                    |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      |                          |
+| edition\_id         | frbroo:F24 Publication Expression frbroo:CLR6 should be carried by **frbroo:F3 Manifestation Product Type**                                    |                          |
+| oeuvre\_id          | frbroo:F24 Publication Expression frbroo:R5 has component **F22 Self-Contained Expression** | On considère ici que F22 équivant au F2 de prelib_oeuvre |
+
+</div>
 </div>
 
 <div class="db-table">
@@ -656,6 +687,8 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Question** : Quelle différence avec la table prelib_oeuvre_langue ?
 **Réponse**: Il y a dû avoir un problème à l'export de la base car la table prelib_oeuvre_langue n'existe pas.
+
+_Voir prelib_oeuvrelangue_
 
 </div>
 
