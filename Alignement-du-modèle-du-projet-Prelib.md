@@ -701,18 +701,21 @@ type\_relation\_oeuvres\_id*
 
 283 rows
 
-**Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)<br>
+**Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)
+
+<div class="alignment">
 
 | Original                   | Alignement                            | Notes |
 | -------------------------- | ------------------------------------- | ------------------------ |
 | id                         |                                       ||
-|oeuvre_inspiree_id          |frbroo:F2 Expression                   ||
-|oeuvre_originale_id         |frbroo:F2 Expression                   || 
-|type_relation [traduction]  |F2 crm:P73 has translation F2          | F2 en tant que crm:E33 Linguistic Object |
-|type_relation [adaptation]  || pas de propriété directe pour relier deux F2. On pourrait imaginer une sous propriété de frbroo:R2 is derivative of|
-|type_relation [réédition]   ||**Problème conceptuel** : la réédition est celle de l'édition (prelib_edition) et non celle de l'expression (prelib_oeuvre)|
-|type_relation [réponse, critique] |F2 crm:P67 refers to F2          | Pour le type, la recommandation est d'utiliser une propriété de propriété. Sinon on pourrait imaginer des sous-propriétés.||
+| oeuvre\_inspiree\_id       | **frbroo:F2 Expression**              ||
+| oeuvre\_originale\_id      | **frbroo:F2 Expression**              || 
+| type\_relation\_oeuvres\_id [traduction] | frbroo:F2 **crm:P73 has translation** frbroo:F2 | frbroo:F2 en tant que crm:E33 Linguistic Object |
+| type\_relation\_oeuvres\_id [adaptation] || pas de propriété directe pour relier deux frbroo:F2, il faudrait passer par frbroo:F1 Work. On pourrait sinon imaginer une sous propriété de frbroo:R2 is derivative of |
+| type\_relation\_oeuvres\_id [réédition] ||**Problème conceptuel** : la réédition est celle de l'édition (prelib_edition) et non celle de l'expression (prelib_oeuvre)|
+| type\_relation\_oeuvres\_id [réponse, critique] | frbroo:F2 **crm:P67 refers to** frbroo:F2 | Pour le type, la recommandation est d'utiliser une propriété de propriété. Sinon on pourrait imaginer des sous-propriétés.|
 
+</div>
 </div>
 
 <div class="db-table">
@@ -1005,6 +1008,8 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 *id, nom*
 
 5 rows
+
+_Voir prelib_oeuvreoeuvre_
 
 </div>
 
