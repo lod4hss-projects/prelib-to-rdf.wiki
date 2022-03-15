@@ -41,6 +41,7 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 * crm:[CIDOC CRM 6.2](https://ontome.net/namespace/1)
 * crmba:[CRMba 1.4](https://ontome.net/namespace/114)
 * frbroo:[FRBRoo 2.4](https://ontome.net/namespace/6)
+* pressoo:[PRESSoo 1.2](https://ontome.net/namespace/70)
 * sdh:[SDHSS Top-level ongoing](https://ontome.net/namespace/3)
 * sdh-so:[SDHSS Social, legal and economic life ongoing](https://ontome.net/namespace/112)
 * sdh-int:[SDHSS Intelectual and literary life ongoing](https://ontome.net/namespace/74)
@@ -366,6 +367,8 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 296 rows
 
+**Remarque VA** : la graphie fait partie des caractéristiques de l'expression au même titre que la langue, elle devrait donc être reliée à _prelib_oeuvre_ et non à _edition_.
+
 </div>
 
 <div class="db-table">
@@ -390,16 +393,18 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Remarque** : on considére qu'il s'agit d'une dédicace imprimée.
 
-**Alignement proposé** : [sdh-int:C2 Expression portion](https://ontome.net/class/74)
+**Alignement proposé** : [frbroo:F23 Expression Fragment](https://ontome.net/class/239), probablement avec le type "Dédicace".
+
+<div class="alignment">
 
 [**en cours**]
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      ||
-|oeuvre_id            | frbroo:F2 Expression                                                 ||
-|personne_id          | crm:E21 Person                                                       ||
-|                     |                             ||
+|oeuvre_id            | frbroo:F23 frbroo:R15 is fragment of **frbroo:F2 Expression**        ||
+|personne_id          | frbroo:F23 crm:P129 is about **crm:E21 Person**                      | Cette propriété est très générique, on pourrait aussi utiliser crm:P67 refers to ou créer une propriété spécifique. |
 
+</div>
 </div>
 
 <div class="db-table">
