@@ -302,7 +302,7 @@ _Voir avec prelib_faitundeplacement_
 
 2,406 rows
 
-**Alignement proposé** : [sdh-int:C1 Expression Publication Event](https://ontome.net/class/676)
+**Alignement proposé** : [frbroo:C1 Expression Publication Event](https://ontome.net/class/676)
 
 **Remarque VA** : C1 Expression Publication Event est une entité temporelle cf. prelib_edition:annee\_publication.
 
@@ -326,8 +326,9 @@ _Voir avec prelib_faitundeplacement_
 29 rows
 
 **Alignement proposé** : [frbroo:F30 Publication Event](https://ontome.net/class/246)
+**Remarque VA->FB** : on pourrait utiliser sdh-int:C1 Expression Publication Event si sdh-int:C1 subClassOf frbroo:F30.
 
-**Remarque VA** : F30 est considéré ici comme étant l'entité temporelle durant laquelle une revue est publiée. Comme il est possible qu'une revue soit éditée par plusieurs éditeurs successifs, il est important d'intégrer les bornes temporelles cf. prelib_revue. Si ces bornes sont différentes des années de début et des années de fin (Z6 is a F3), prévoir d'ajouter une temporalité spécifique.
+**Remarque VA** : F30 est considéré ici comme étant l'entité temporelle durant laquelle une revue est publiée. Comme il est possible qu'une revue soit éditée par plusieurs éditeurs successifs, il est important d'intégrer les bornes temporelles cf. prelib_revue. Si ces bornes sont différentes des années de début et des années de fin (Z6 subClassOf F30), prévoir d'ajouter une temporalité spécifique.
 
 _Voir aussi prelib_editoeuvre_
 
@@ -393,6 +394,8 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 19 rows
 
 **Remarque** : raccourci d'une personne ayant reçu un prix pour une œuvre.
+
+**Remarque VA** : en effet, un grand raccourci ;-) Cela risque d'être compliqué de faire simple. Si on souhaite développer, je proposerai bien [sdh-so:C29 Legal Quality Acquisition by an Actor](https://ontome.net/class/213).
 
 </div>
 
@@ -587,7 +590,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 4 rows
 
-**Remarque VA **: Manque une classe "Possession" dans SDHSS qui pourrait s'inspirer (ou reprendre) [ZE8 Ownership Status](https://ontome.net/class/746).
+**Remarque VA** : Manque une classe "Possession" dans SDHSS qui pourrait s'inspirer (ou reprendre) [ZE8 Ownership Status](https://ontome.net/class/746).
 
 </div>
 
@@ -616,7 +619,19 @@ mois\_debut\_detention, mois\_fin\_detention*
 **Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)<br>
 **Question** : pour lier la langue à l'expression, les recommandations du FRBR sont d'instancier les objets à la fois à F2 Expression et à E33 Linguistic Object, ces deux classes étant des E73 Information Object.<br>
 **Question JBP**: Pour les personnes et les collectifs, c'est l'URI de la ressource sur IdRef qui a été retenue. Mais quid des oeuvres ?
+**Réponse VA** : l'id utilisé par le SUDOC renvoie à l'édition et non à l'œuvre (en fait expression ici). Il faudra demander à François.
 
+<div class="alignment">
+
+| Original            | Alignement                                                           | Notes                    |
+| ------------------- | -------------------------------------------------------------------- | ------------------------ |
+| id                  |                                                                      |                          |
+| titre               | frbroo:F2 crm:P102 has title **crm:E35 Title**                       |                          |
+| descriptif          | frbroo:F2 crm:P3 has note **crm:E62 String**                         | Beaucoup de descriptifs sont en fait des types. |
+| wikidata            | frbroo:F2 crm-sup:P20 same as URI **crm:E42 Identifier**             | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q7763577 |
+| ark\_bnf            | frbroo:F2 crm-sup:P20 same as URI **crm:E42 Identifier**             | E42 Identifier doit être une URI, ex : https://catalogue.bnf.fr/ark:/12148/cb12456874c |
+
+</div>
 </div>
 
 <div class="db-table">
@@ -735,6 +750,8 @@ type\_relation\_oeuvres\_id*
 
 3 rows
 
+**Remarque VA** : est-ce une scorie avant l'utilisation de prelib_editionprix ?
+
 </div>
 
 <div class="db-table">
@@ -746,6 +763,27 @@ page\_debut, page\_fin, oeuvre\_id, revue\_id*
 
 1,850 rows
 
+**Remarque VA** : Il faut distinguer la revue comme "ensemble de toutes les expressions/manifestations créées dans une démarche commune (idée d'un plan) regroupées dans une même collection" et un numéro particulier de cette revue. La table concatène ici ces deux notions. Il aurait été préférable d'utiliser prelib_edition et prelib_editionoeuvre en ajoutant les champs nécessaires manquants.
+
+**[en cours]**
+
+**Alignement proposé** : [frbroo:F3 Manifestation Product Type](https://ontome.net/class/219)
+
+<div class="alignment">
+
+| Original                   | Alignement                            | Notes |
+| -------------------------- | ------------------------------------- | ------------------------ |
+| id                         |                                       ||
+| jour\_parution             | |
+| mois\_parution             ||
+| annee\_parution            ||
+| numero\_revue              ||
+| page\_debut                ||
+| page\_fin                  ||
+| oeuvre\_id                 ||
+| revue\_id                  ||
+
+</div>
 </div>
 
 <div class="db-table">
