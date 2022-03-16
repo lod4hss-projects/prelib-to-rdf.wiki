@@ -150,6 +150,15 @@ ville\_id*
     ?
   - [sdh-so:C13 Social Actor Embodiment](https://ontome.net/class/697) ?
 
+**Remarque VA 1** : la revue est entendue ici en tant que "groupe" qui est différent du concept utilisé dans la table prelib_revue. Pour faire les choses correctement, il faudrait :
+1. créer des groupes dans la table prelib_collectifs correspondant aux revues.
+2. ajouter un champ "collectif_id" dans la table prelib_revue pour lier les deux tables ou créer une nouvelle table de jointure (prelib_collectifrevue).
+3. remplacer dans cette table le champ revue_id par collectif_id.
+
+**Remarque VA 2** : comme tu l'indiques Jean-Baptiste, il serait préférable de séparer ce qui est de la publication d'une œuvre (écrivain... à déplacer dans prelib_paraitdans), d'une activité professionnelle (traducteur, responsable des ventes... à déplacer dans prelib_profession) et d'une collaboration (fondateur, mécène... à maintenir dans cette table).
+
+**Remarque VA 3** : je serai plus d'avis d'utiliser C1 Social Quality of an Actor car si certaines collaborations sont clairement des rôles formalisés comme "administrateur", d'autres le sont moins comme "mécène".
+
 </div>
 
 <div class="db-table">
