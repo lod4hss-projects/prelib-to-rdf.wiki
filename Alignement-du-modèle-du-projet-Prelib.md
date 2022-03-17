@@ -773,6 +773,8 @@ ou si la date est celle indiquée sur la revue et non la date de l'événement d
 
 frbroo:F2 Expression (prelib_oeuvre) _crm:P106 forms part of_ frbroo:F24 Publication Expression (l'expression d'un numéro de la revue) _frbroo:R15 has fragment_ frbroo:F23 Expression Fragment _crm:P2 has type_ crm:E55 Type [par exemple "date de parution" - mais cela peut être aussi "page de début", "page de fin", etc.] puis frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type (le numéro de la revue) **sdh-int:P20 is issue of** frbroo:F18 Serial Work (la revue en tant que collection).
 
+**Remarque VA 2** : la modélisation et l'alignement proposé ici ne fonctionnent pas complètement, notamment pour les liens de pagination de l'article, je vais encore réfléchir à la meilleure façon de faire.
+
 **Alignement proposé** : [frbroo:F24 Publication Expression](https://ontome.net/class/240)
 
 <div class="alignment">
