@@ -773,7 +773,7 @@ ou si la date est celle indiquée sur la revue et non la date de l'événement d
 
 frbroo:F2 Expression (prelib_oeuvre) _crm:P106 forms part of_ frbroo:F24 Publication Expression (l'expression d'un numéro de la revue) _frbroo:R15 has fragment_ frbroo:F23 Expression Fragment _crm:P2 has type_ crm:E55 Type [par exemple "date de parution" - mais cela peut être aussi "page de début", "page de fin", etc.] puis frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type (le numéro de la revue) **sdh-int:P20 is issue of** frbroo:F18 Serial Work (la revue en tant que collection).
 
-**Remarque VA 2** : la modélisation et l'alignement proposé ici ne fonctionnent pas complètement, notamment pour les liens de pagination de l'article, je vais encore réfléchir à la meilleure façon de faire.
+**Remarque VA 2** : la modélisation et l'alignement proposé ici ne fonctionnent pas complètement, il est nécessaire de séparer les champs en deux tables : une pour le numéro de revue (F24), une autre pour les articles (F22) (**en cours de rédaction**).
 
 **Alignement proposé** : [frbroo:F24 Publication Expression](https://ontome.net/class/240)
 
@@ -786,8 +786,8 @@ frbroo:F2 Expression (prelib_oeuvre) _crm:P106 forms part of_ frbroo:F24 Publica
 | mois\_parution             | frbroo:F24 frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "mois de parution" | |
 | annee\_parution            | frbroo:F24 frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "année de parution" | Probablement plus intéressant de concaténer la date. |
 | numero\_revue              | frbroo:F24 frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "numéro" | |
-| page\_debut                | frbroo:F2 Expression [prelib_oeuvre] frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "page de début" | |
-| page\_fin                  | frbroo:F2 Expression [prelib_oeuvre] frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "page de fin" | |
+| page\_debut                | frbroo:F2 Expression [prelib_oeuvre] frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "page de début" | Ne fonctionne pas : ce champ devrait être celui d'une table "article". |
+| page\_fin                  | frbroo:F2 Expression [prelib_oeuvre] frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "page de fin" | Ne fonctionne pas : ce champ devrait être celui d'une table "article". |
 | oeuvre\_id                 | frbroo:F24 crm:P106 is composed of **frbroo:F2 Expression** | |
 | revue\_id                  | frbroo:F24 frbroo:CLR6 should be carried by frbroo:F3 Manifestation Product Type sdh-int:P20 is issue of **frbroo:F18 Serial Work** | Il n'est pas possible d'aller directement de la revue à l'œuvre sans passer par le numéro. |
 
