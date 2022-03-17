@@ -765,12 +765,15 @@ page\_debut, page\_fin, oeuvre\_id, revue\_id*
 
 **Remarque VA** : Il faut distinguer la revue comme "ensemble de toutes les expressions/manifestations créées dans une démarche commune (idée d'un plan) regroupées dans une même collection" et un numéro particulier de cette revue. La table concatène ici ces deux notions. Il aurait été préférable d'utiliser prelib_edition et prelib_editionoeuvre en ajoutant les champs nécessaires manquants.
 
-En FRBRoo, on modéliserait ainsi :<br>
-frbroo:F2 Expression (prelib_oeuvre) _crm:P106 forms part_ of frbroo:F24 Publication Expression (l'expression d'un numéro de la revue) _frbroo:R24 was created through_ frbroo:F30 Publication Event (l'événement avéré de la publication) _crm:P4 has time-span_ crm:E52 Time-Span puis frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type (le numéro de la revue) **sdh-int:P20 is issue of** frbroo:F18 Serial Work (la revue en tant que collection)<br>
-ou si la date est celle indiquée sur la revue et non la date de l'événement de publication <br>
-frbroo:F2 Expression (prelib_oeuvre) crm:P106 forms part of frbroo:F24 Publication Expression (l'expression d'un numéro de la revue) frbroo:R15 has fragment frbroo:F23 Expression Fragment crm:P2 has type crm:E55 Type [par exemple "date de parution" - mais cela peut être aussi "page de début", "page de fin", etc.] frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type (le numéro de la revue) **sdh-int:P20 is issue of** frbroo:F18 Serial Work (la revue en tant que collection)
+En FRBRoo, on modéliserait ainsi :
+ 
+frbroo:F2 Expression (prelib_oeuvre) _crm:P106 forms part_ of frbroo:F24 Publication Expression (l'expression d'un numéro de la revue) _frbroo:R24 was created through_ frbroo:F30 Publication Event (l'événement avéré de la publication) _crm:P4 has time-span_ crm:E52 Time-Span puis frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type (le numéro de la revue) _sdh-int:P20 is issue of_ frbroo:F18 Serial Work (la revue en tant que collection).
 
-**Alignement proposé** : [frbroo:F24 Publication Expression](https://ontome.net/class/219)
+ou si la date est celle indiquée sur la revue et non la date de l'événement de publication :
+
+frbroo:F2 Expression (prelib_oeuvre) _crm:P106 forms part of_ frbroo:F24 Publication Expression (l'expression d'un numéro de la revue) _frbroo:R15 has fragment_ frbroo:F23 Expression Fragment _crm:P2 has type_ crm:E55 Type [par exemple "date de parution" - mais cela peut être aussi "page de début", "page de fin", etc.] puis frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type (le numéro de la revue) **sdh-int:P20 is issue of** frbroo:F18 Serial Work (la revue en tant que collection).
+
+**Alignement proposé** : [frbroo:F24 Publication Expression](https://ontome.net/class/240)
 
 <div class="alignment">
 
