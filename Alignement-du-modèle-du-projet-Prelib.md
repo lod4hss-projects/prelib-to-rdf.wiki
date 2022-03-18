@@ -782,7 +782,7 @@ ou si la date est celle indiquée sur la revue et non la date de l'événement d
 * frbroo:F23 Expression Fragment est l'expression d'un fragment de l'expression de la revue, par exemple la date ou le numéro indiqués sur la couverture.
 
 frbroo:F24 Publication Expression  _frbroo:R15 has fragment_ frbroo:F23 Expression Fragment _crm:P2 has type_ crm:E55 Type [par exemple "date de parution"]
-frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type (le numéro de la revue) _sdh-int:P20 is issue of_ frbroo:F18 Serial Work (la revue en tant que collection).
+frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type (le numéro de la revue) _sdh-int:P20 is issue of_ frbroo:F18 Serial Work.
 
 Reste à définir les caractéristiques des articles contenus dans le numéro de la revue. On pourrait utiliser frbroo:F23 Expression Fragment ou bien préférer frbroo:F22 Self-Contained Expression :
 
