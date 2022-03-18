@@ -763,17 +763,38 @@ page\_debut, page\_fin, oeuvre\_id, revue\_id*
 
 1,850 rows
 
-**Remarque VA** : Il faut distinguer la revue comme "ensemble de toutes les expressions/manifestations créées dans une démarche commune (idée d'un plan) regroupées dans une même collection" et un numéro particulier de cette revue. La table concatène ici ces deux notions. Il aurait été préférable d'utiliser prelib_edition et prelib_editionoeuvre en ajoutant les champs nécessaires manquants.
+**Remarque VA** : Il faut distinguer la revue comme "ensemble de toutes les expressions/manifestations créées dans une démarche commune (idée d'un plan) regroupées dans une même collection" et un numéro particulier de cette revue. La table concatène ici ces deux notions. Elle mélange également les caractéristiques des articles contenus (pagination) avec les caractéristiques du numéro de la revue (date de publication, numérotation).
 
-En FRBRoo, on modéliserait ainsi :
+Une solution aurait pu être d'utiliser prelib_edition et prelib_editionoeuvre en ajoutant les champs nécessaires manquants.
+
+En FRBRoo, on modéliserait ainsi les relations entre un numéro d'une revue et la revue en tant que collection :
+
+* frbroo:F24 Publication Expression est l'expression de l'intégralité d'un numéro de la revue.
+* frbroo:F30 Publication Event est l'événement avéré de la publication.
+* frbroo:F3 Manifestation Product Type est le numéro de la revue (référence bibliographique).
+* frbroo:F18 Serial Work est la revue en tant que collection.
  
-frbroo:F2 Expression (prelib_oeuvre) _crm:P106 forms part_ of frbroo:F24 Publication Expression (l'expression d'un numéro de la revue) _frbroo:R24 was created through_ frbroo:F30 Publication Event (l'événement avéré de la publication) _crm:P4 has time-span_ crm:E52 Time-Span puis frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type (le numéro de la revue) _sdh-int:P20 is issue of_ frbroo:F18 Serial Work (la revue en tant que collection).
+frbroo:F24 Publication Expression _frbroo:R24 was created through_ frbroo:F30 Publication Event _crm:P4 has time-span_ crm:E52 Time-Span
+frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type _sdh-int:P20 is issue of_ frbroo:F18 Serial Work
 
-ou si la date est celle indiquée sur la revue et non la date de l'événement de publication :
+ou si la date est celle indiquée sur la revue et non la date de l'événement de publication, il n'est pas possible d'utiliser F30, il faut rester à la description de l'expression :
 
-frbroo:F2 Expression (prelib_oeuvre) _crm:P106 forms part of_ frbroo:F24 Publication Expression (l'expression d'un numéro de la revue) _frbroo:R15 has fragment_ frbroo:F23 Expression Fragment _crm:P2 has type_ crm:E55 Type [par exemple "date de parution" - mais cela peut être aussi "page de début", "page de fin", etc.] puis frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type (le numéro de la revue) **sdh-int:P20 is issue of** frbroo:F18 Serial Work (la revue en tant que collection).
+* frbroo:F23 Expression Fragment est l'expression d'un fragment de l'expression de la revue, par exemple la date ou le numéro indiqués sur la couverture.
 
-**Remarque VA 2** : la modélisation et l'alignement proposé ici ne fonctionnent pas complètement, il est nécessaire de séparer les champs en deux tables : une pour le numéro de revue (F24), une autre pour les articles (F22) (**en cours de rédaction**).
+frbroo:F24 Publication Expression  _frbroo:R15 has fragment_ frbroo:F23 Expression Fragment _crm:P2 has type_ crm:E55 Type [par exemple "date de parution"]
+frbroo:F24 Publication Expression _frbroo:CLR6 should be carried by_ frbroo:F3 Manifestation Product Type (le numéro de la revue) _sdh-int:P20 is issue of_ frbroo:F18 Serial Work (la revue en tant que collection).
+
+Reste à définir les caractéristiques des articles contenus dans le numéro de la revue. On pourrait utiliser frbroo:F23 Expression Fragment ou bien préférer frbroo:F22 Self-Contained Expression :
+
+"F22 Self-Contained Expression can be distinguished from F23 Expression Fragment in that an F23 Expression Fragment was not intended by its creator to make sense by itself."
+
+* frbroo:F22 Self-Contained Expression est l'expression de prelib_oeuvre telle qu'elle apparait dans le numéro de la revue (y compris la pagination).
+* frbroo:F2 Expression est l'expression de prelib_oeuvre.
+
+frbroo:F24 Publication Expression _frbroo:P106 is composed of_ frbroo:F22 Self-Contained Expression _frbroo:R15 has fragment_ frbroo:F23 Expression Fragment _crm:P2 has type_ crm:E55 Type [par exemple "page de début"]
+frbroo:F22 Self-Contained Expression _frbroo:P106 is composed of_ frbroo:F2 Expression
+
+**Remarque VA 2** : voir s'il est préférable plutôt d'utiliser _crm:P165 incorporates_ à la place de _crm:P106 is composed of_.
 
 **Alignement proposé** : [frbroo:F24 Publication Expression](https://ontome.net/class/240)
 
@@ -782,14 +803,14 @@ frbroo:F2 Expression (prelib_oeuvre) _crm:P106 forms part of_ frbroo:F24 Publica
 | Original                   | Alignement                            | Notes |
 | -------------------------- | ------------------------------------- | ------------------------ |
 | id                         |                                       ||
-| jour\_parution             | frbroo:F24 frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "jour de parution" | |
-| mois\_parution             | frbroo:F24 frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "mois de parution" | |
-| annee\_parution            | frbroo:F24 frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "année de parution" | Probablement plus intéressant de concaténer la date. |
+| jour\_parution             | frbroo:F24 frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "jour de parution" | Dans le cas où la parution réelle est différente ou non connue, sinon on peut utiliser F3/F30 (cf. note plus bas). Probablement plus intéressant de concaténer la date. |
+| mois\_parution             | frbroo:F24 frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "mois de parution" | '' |
+| annee\_parution            | frbroo:F24 frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "année de parution" | '' |
 | numero\_revue              | frbroo:F24 frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "numéro" | |
-| page\_debut                | frbroo:F2 Expression [prelib_oeuvre] frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "page de début" | Ne fonctionne pas : ce champ devrait être celui d'une table "article". |
-| page\_fin                  | frbroo:F2 Expression [prelib_oeuvre] frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type "page de fin" | Ne fonctionne pas : ce champ devrait être celui d'une table "article". |
-| oeuvre\_id                 | frbroo:F24 crm:P106 is composed of **frbroo:F2 Expression** | |
-| revue\_id                  | frbroo:F24 frbroo:CLR6 should be carried by frbroo:F3 Manifestation Product Type sdh-int:P20 is issue of **frbroo:F18 Serial Work** | Il n'est pas possible d'aller directement de la revue à l'œuvre sans passer par le numéro. |
+| page\_debut                | frbroo:F24 frbroo:P106 is composed of frbroo:F22 Self-Contained Expression frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type crm:E55 Type ["page de début"] | |
+| page\_fin                  | frbroo:F24 frbroo:P106 is composed of frbroo:F22 Self-Contained Expression frbroo:R15 has fragment **frbroo:F23 Expression Fragment** crm:P2 has type crm:E55 Type ["page de fin"] |  |
+| oeuvre\_id                 | frbroo:F22 Self-Contained Expression crm:P106 is composed of **frbroo:F2 Expression** | |
+| revue\_id                  | frbroo:F24 frbroo:CLR6 should be carried by frbroo:F3 Manifestation Product Type sdh-int:P20 is issue of **frbroo:F18 Serial Work** | Contrairement aux autres champs, il ne semble pas possible d'aller directement de la revue à l'expression (prelib_oeuvre) sans passer par le numéro publié. Il pourrait être intéressant d'avoir une table des numéros publiés ou adapter la table prelib_edition en conséquence. |
 
 </div>
 </div>
