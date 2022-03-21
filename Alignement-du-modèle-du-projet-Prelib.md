@@ -237,7 +237,6 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q3349    |
 
 </div>
-
 </div>
 
 <div class="db-table">
@@ -1128,6 +1127,21 @@ _Voir prelib_oeuvreoeuvre_
 
 766 rows
 
+**Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363) [en cours]
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q28520   |
+| idref                                | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.idref.fr/027297128 |
+| pays\_id                             | | Comme l'appartenance d'une ville à un pays peut changer dans le temps, il faudrait utiliser une entité temporelle. Ou un gazettier. |
+| latitude                             |  | Concaténer latitude et longitude en un seul objet "Space Primitive". |
+| longitude                            |  | '' |
+
+</div>
 </div>
 
 </div>
