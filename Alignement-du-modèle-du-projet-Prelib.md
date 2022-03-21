@@ -858,6 +858,8 @@ ville\_naissance\_id*
 
 2,365 rows
 
+- **Alignement proposé** : [crm:E21 Person](https://ontome.net/class/21)
+
 <div class="alignment">
 
 | Original                             | Alignment | Notes |
@@ -894,10 +896,7 @@ ville\_naissance\_id*
 | ville\_deces\_id                     | crm:E69 Death sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Ville"          |       |
 | ville\_naissance\_id                 | crm:E67 Birth sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Ville"          |       |
 
-**crm:E21 Person** 
-
 </div>
-
 </div>
 
 <div class="db-table">
@@ -908,6 +907,17 @@ ville\_naissance\_id*
 
 21 rows
 
+- **Alignement proposé** : [sdh-so:C2 Social Quality](https://ontome.net/class/444) ou mieux, sous-classe spécifique Cxx Award (pour toute distinction matérielle : prix, récompense, médaille - à voir si on y ajoute les diplômes et les distinctions non matérielles comme un titre de noblesse).
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| nom                                  | sdh-so:C2 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| wikidata                             | sdh-so:C2 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q187300 |
+
+</div>
 </div>
 
 <div class="db-table">
@@ -915,6 +925,8 @@ ville\_naissance\_id*
 ## [prelib\_prix\_institutions](https://crbc-dataset.huma-num.fr/prelib/prelib_prix_institutions)
 
 *id, prix\_id, collectif\_id*
+
+**Remarque VA** : il nous manque une classe (entité temporelle) permettant de définir cette relation. Cf. la classe "[TyIn154 Capacité à conférer une qualité](http://ontome.net/class/122)" de symogih.org. On va s'en occuper ;-)
 
 21 rows
 
@@ -955,10 +967,7 @@ type\_groupe\_id*
 | groupe\_id                           |  | table correspondante non trouvée |
 | type\_groupe\_id                     | | typologie de l'établissement employeur ? | |
 
-
-
 </div>
-
 </div>
 
 <div class="db-table">
@@ -969,6 +978,18 @@ type\_groupe\_id*
 
 108 rows
 
+**Remarque VA** : cette table semble être celle appelée par qualite\_id.
+
+**Alignement proposé** : [sdh-so:C7 Occupation](https://ontome.net/class/636)
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| nom                                  | sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+
+</div>
 </div>
 
 <div class="db-table">
