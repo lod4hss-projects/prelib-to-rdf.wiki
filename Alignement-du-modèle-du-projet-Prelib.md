@@ -157,7 +157,8 @@ ville\_id*
 
 **Remarque VA 2** : comme tu l'indiques Jean-Baptiste, il serait préférable de séparer ce qui est de la publication d'une œuvre (écrivain... à déplacer dans prelib_paraitdans), d'une activité professionnelle (traducteur, responsable des ventes... à déplacer dans prelib_profession) et d'une collaboration (fondateur, mécène... à maintenir dans cette table).
 
-**Remarque VA 3** : je serai plus d'avis d'utiliser C1 Social Quality of an Actor car si certaines collaborations sont clairement des rôles formalisés comme "administrateur", d'autres le sont moins comme "mécène".
+**Remarque VA & FB ** : il parait plus pertinent d'utiliser C13 Social Role Embodiment en lui ajoutant une propriété "in relation to" liant l'embodiment au groupe auprès duquel ce rôle est exercé. Cela permettra de définir à la fois les collaborations formelles comme "administrateur" et celles moins formelles comme "mécène" qui devra être définie en relation avec le groupe. Un C12 Social Role est une fonction institutionnelle clairement définie comme "évêque de Milan".
+Dans C13 Social Role Embodiment, dans les cas où on utilise une Social quality, avec la propriété héritée sdh-so:P14, c'est le fait d'associer un groupe avec la relation "in relation to" qui transforme la temporalité en social role [NB : à ajouter à la scope note de C13].
 
 </div>
 
