@@ -1000,7 +1000,7 @@ type\_groupe\_id*
 
 53 rows
 
-**Remarque VA** : cette table comprend à la fois des types de relation symétriques tel "ami" que des relations asymétriques tel "directeur de thèse / doctorant". Mais rien ne les distingue vraiment dans les données malgré la présence d'un champ "inverse" dans la table. Il faudrait corriger les données pour permettre l'identification des deux types de relations. Je propose que les relations symétriques n'aient aucune valeur renseignée dans le champ "inverse" et que les relations symétriques aient la valeur "source -> cible" dans le champ "nom" et la valeur "cible -> source" dans le champ "inverse".
+**Remarque VA** : cette table comprend à la fois des types de relations symétriques comme "ami" que des relations asymétriques comme "directeur de thèse / doctorant". Mais rien ne les distingue vraiment dans les données malgré la présence d'un champ "inverse" dans la table. Il faudrait corriger les données pour permettre l'identification des deux types de relations. Je propose que les relations symétriques n'aient aucune valeur renseignée dans le champ "inverse" et que les relations symétriques aient la valeur "source -> cible" dans le champ "nom" et la valeur "cible -> source" dans le champ "inverse".
 
 **Alignement proposé** : [sdh-so:C4 Social Relation Type](https://ontome.net/class/112)
 
@@ -1023,6 +1023,18 @@ type\_groupe\_id*
 
 36 rows
 
+**Alignement proposé** : sdh-so:C1 Social Quality of an Actor ou mieux, sous-classe spécifique Cxx Award Holder (pour tout détenteur d'une distinction matérielle : prix, récompense, médaille - à voir si on y ajoute les diplômes et les distinctions non matérielles comme un titre de noblesse), cf. prelib_prix.
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| annee                                | sdh-so:C1 crm:P4 has time span crm:E52 Time Span crm:P82 at some time within **crm:E61 Time Primitive** | |
+| personne\_id                         | sdh-so:C1 sdh-so:P13 pertains to **crm:E21 Person** | |
+| prix\_id                             | sdh-so:C1 sdh-so:P14 has social quality **sdh-so:C2 Social Quality** | |
+
+</div>
 </div>
 
 <div class="db-table">
