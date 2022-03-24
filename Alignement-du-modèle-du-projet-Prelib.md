@@ -70,7 +70,7 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q1777764 |
 
 </div>
@@ -123,7 +123,7 @@ ville\_id*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh:C17 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| nom                                  | sdh:C17 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | wikidata                             | sdh:C17 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q2371597 |
 | aire\_geographique\_id               | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to **sdh:C13 Geographical Place** [id prelib_airegeographique] sdh:P20 has geographical place type "Aire géographique" | |
 | departement\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to **sdh:C13 Geographical Place** [id prelib_departement] sdh:P20 has geographical place type "Département" | |
@@ -178,7 +178,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | Original            | Alignment                                                            | Notes                                                                                                     |
 | ------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
 | id                  |                                                                      |                                                                                                           |
-| nom                 | rdfs:label ou crm:E74 crm:P1 is identified by **crm:E41 Appellation**    | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| nom                 | crm:E74 crm:P1 is identified by **crm:E41 Appellation**    | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | annee\_creation     | crm:E74 crm:P95 was formed by crm:E66 Formation crm:P4 has time span crm:E52 Time Span crm:P82 at some time within **crm:E61 Time Primitive** ||
 | annee\_dissolution  | crm:E74 crm:P99 was dissolved by crm:E68 Dissolution crm:P4 has time span crm:E52 Time Span crm:P82 at some time within **crm:E61 Time Primitive** ||
 | type\_collectif\_id | crm:E74 crm-sup:P7 has group type (is group type of) **crm-sup:C9 Group Type** | Cf. le vocabulaire dans [OntoME-Opentheso](https://ontomeopentheso.mom.fr) \> SDHSS Generic \> Group Type |
@@ -234,7 +234,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q3349    |
 
 </div>
@@ -500,7 +500,7 @@ Thing](https://ontome.net/class/212)
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      |                          |
-| nom                 | rdfs:label ou sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation**|                          |
+| nom                 | sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation**| ou simplement rdfs:label |
 
 </div>
 </div>
@@ -520,7 +520,7 @@ Thing](https://ontome.net/class/212)
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      |                          |
-| nom                 | rdfs:label ou sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation** |                          |
+| nom                 | sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation** | ou simplement rdfs:label |
 | code\_idref         | sdh-so:C7 crm:P48 has preferred identifier **crm:E42 Identifier** crm:P2 has type "Code de fonction du SUDOC" | Correspond à http://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesFonctions.htm |
 
 </div>
@@ -553,7 +553,7 @@ Thing](https://ontome.net/class/212)
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      |                          |
-| nom                 | rdfs:label ou crm:E56 crm:P1 is identified by **crm:E41 Appellation** |                         |
+| nom                 | crm:E56 crm:P1 is identified by **crm:E41 Appellation** | ou simplement rdfs:label |
 | code\_iso\_639\_3   | crm:E56 crm:P48 has preferred identifier **crm:E42 Identifier** crm:P2 has type "ISO 639-3"   | |
 | wikidata            | crm:E56 crm-sup:P20 same as URI **crm:E42 Identifier**               | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q37300 |    
 
@@ -831,7 +831,7 @@ iso3166\_alpha\_4*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q39 |
 | iso3166\_alpha\_2                    | sdh:C13 crm:P48 has preferred identifier **crm:E42 Identifier** | |
 | iso3166\_alpha\_3                    | sdh:C13 crm:P48 has preferred identifier **crm:E42 Identifier** | |
@@ -914,7 +914,7 @@ ville\_naissance\_id*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh-so:C2 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| nom                                  | sdh-so:C2 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | wikidata                             | sdh-so:C2 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q187300 |
 
 </div>
@@ -987,7 +987,7 @@ type\_groupe\_id*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| nom                                  | sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 
 </div>
 </div>
@@ -1135,12 +1135,12 @@ _Voir prelib_oeuvreoeuvre_
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité |
+| nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q28520   |
 | idref                                | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.idref.fr/027297128 |
 | pays\_id                             | | Comme l'appartenance d'une ville à un pays peut changer dans le temps, il faudrait utiliser une entité temporelle. Ou un gazettier. |
-| latitude                             |  | Concaténer latitude et longitude en un seul objet "Space Primitive". |
-| longitude                            |  | '' |
+| latitude                             | sdh:C13 crm:P161 has spatial projection crm:E53 Place crm:P168 place is defined by **crm:E94 Space Primitive** crm:P2 has type "latitude" | On pourrait aussi concaténer latitude et longitude en un seul objet "Space Primitive". |
+| longitude                            | sdh:C13 crm:P161 has spatial projection crm:E53 Place crm:P168 place is defined by **crm:E94 Space Primitive** crm:P2 has type "longitude" | '' |
 
 </div>
 </div>
