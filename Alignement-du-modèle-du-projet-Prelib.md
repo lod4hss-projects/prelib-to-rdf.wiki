@@ -1138,7 +1138,7 @@ _Voir prelib_oeuvreoeuvre_
 | nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q28520   |
 | idref                                | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.idref.fr/027297128 |
-| pays\_id                             | | Comme l'appartenance d'une ville à un pays peut changer dans le temps, il faudrait utiliser une entité temporelle. Ou un gazettier. |
+| pays\_id                             | sdh:C13 crm:P46 forms part of **sdh:C13 Geographical Place** | L'alignement proposé fonctionne d'un point de vue purement physique et sans notion de temporalité. Mais dans le cas d'une notion de géographie humaine, il serait préférable d'utiliser une entité temporelle à la manière du [TyIn133 Rattachement de territoire](http://www.symogih.org/?q=type-of-information-record/133). |
 | latitude                             | sdh:C13 crm:P161 has spatial projection crm:E53 Place crm:P168 place is defined by **crm:E94 Space Primitive** crm:P2 has type "latitude" | On pourrait aussi concaténer latitude et longitude en un seul objet "Space Primitive". |
 | longitude                            | sdh:C13 crm:P161 has spatial projection crm:E53 Place crm:P168 place is defined by **crm:E94 Space Primitive** crm:P2 has type "longitude" | '' |
 
