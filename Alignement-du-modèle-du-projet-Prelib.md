@@ -1023,7 +1023,7 @@ type\_groupe\_id*
 
 36 rows
 
-**Alignement proposé** : sdh-so:C1 Social Quality of an Actor ou mieux, sous-classe spécifique Cxx Award Holder (pour tout détenteur d'une distinction matérielle : prix, récompense, médaille - à voir si on y ajoute les diplômes et les distinctions non matérielles comme un titre de noblesse), cf. prelib_prix.
+**Alignement proposé** : [sdh-so:C1 Social Quality of an Actor](https://ontome.net/class/213) ou mieux, sous-classe spécifique Cxx Award Holder (pour tout détenteur d'une distinction matérielle : prix, récompense, médaille - à voir si on y ajoute les diplômes et les distinctions non matérielles comme un titre de noblesse), cf. prelib_prix.
 
 <div class="alignment">
 
@@ -1118,6 +1118,10 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 *id, page\_debut, page\_fin, concerne, edition\_id, personne\_id*
 
 8 rows
+
+**Question VA** : est-il prévu de renseigner plus cette table ?
+
+**Remarque VA** : le CIDOC CRM comprend la propriété P70 documents qui pourrait convenir mais il n'est pas possible de l'utiliser pour frbroo:F2 Expression (branche parallèle).
 
 </div>
 
