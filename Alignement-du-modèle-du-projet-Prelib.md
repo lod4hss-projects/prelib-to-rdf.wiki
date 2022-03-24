@@ -1000,7 +1000,20 @@ type\_groupe\_id*
 
 53 rows
 
-</div>
+**Remarque VA** : cette table comprend à la fois des types de relation symétriques tel "ami" que des relations asymétriques tel "directeur de thèse / doctorant". Mais rien ne les distingue vraiment dans les données malgré la présence d'un champ "inverse" dans la table. Il faudrait corriger les données pour permettre l'identification des deux types de relations. Je propose que les relations symétriques n'aient aucune valeur renseignée dans le champ "inverse" et que les relations symétriques aient la valeur "source -> cible" dans le champ "nom" et la valeur "cible -> source" dans le champ "inverse".
+
+**Alignement proposé** : [sdh-so:C4 Social Relation Type](https://ontome.net/class/112)
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| nom                                  | sdh-so:C4 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type "Nom source -> cible" | ou simplement rdfs:label bien que moins adapté ici, l'utilisation de crm:E41 Appellation permettant de typer le nom. |
+| relation\_inverse                    | sdh-so:C4 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type "Nom cible -> source" | ou simplement rdfs:label bien que moins adapté ici, l'utilisation de crm:E41 Appellation permettant de typer le nom. |
+| wikidata                             | sdh-so:C4 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q2914212 |
+
+</div></div>
 
 <div class="db-table">
 
@@ -1022,6 +1035,26 @@ annee\_fin\_relation, personne\_id, qualite\_relation\_id, relation\_id*
 
 1,312 rows
 
+**Remarque VA** : il faut veiller à ce que les données reflètent bien le type de relation, notamment pour les relations asymétriques. D'après une analyse rapide, personne\_id semble être la cible de la relation tandis que relation\_id est la source.
+
+**Alignement proposé** : [sdh-so:C3 Social Relationship](https://ontome.net/class/334)
+
+<div class="alignment">
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| jour\_debut\_relation                | sdh-so:C3 crm:P4 has time span crm:E52 Time-Span crm:P82a begin of the begin **crm:E61 Time Primitive** | Date à concaténer et à traiter d'une façon globale. |
+| mois\_debut\_relation                | ''        | ''    |
+| annee\_debut\_relation               | ''        | ''    |
+| jour\_fin\_relation                  | sdh-so:C3 crm:P4 has time span crm:E52 Time-Span crm:P82b end of the end **crm:E61 Time Primitive** | Date à concaténer et à traiter d'une façon globale. | 
+| mois\_fin\_relation                  | ''        | ''    |
+| annee\_fin\_relation                 | ''        | ''    |
+| personne\_id                         | sdh-so:C3 sdh-so:P18 has relationship target **crm:E21 Person** | cf. remarque ci-dessus |
+| qualite\_relation                    | sdh-so:C3 sdh-so:has relationship type **sdh-so:C4 Social Relationship Type** | cf. prelib_qualite_relation |
+| relation\_id                         | sdh-so:C3 sdh-so:P17 has relationship source **crm:E21 Person** | |
+
+</div>
 </div>
 
 <div class="db-table">
@@ -1128,7 +1161,7 @@ _Voir prelib_oeuvreoeuvre_
 
 766 rows
 
-**Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363) [en cours]
+**Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
 
 <div class="alignment">
 
@@ -1150,3 +1183,4 @@ _Voir prelib_oeuvreoeuvre_
 Powered by [Datasette](https://datasette.io/ "Datasette v0.57.1")· Query
 took 99.364ms · Data license: [Licence Ouverte
 version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf)
+
