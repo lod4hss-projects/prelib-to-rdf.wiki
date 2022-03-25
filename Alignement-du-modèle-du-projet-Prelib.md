@@ -157,7 +157,7 @@ ville\_id*
 
 **Remarque VA 2** : comme tu l'indiques Jean-Baptiste, il serait préférable de séparer ce qui est de la publication d'une œuvre (écrivain... à déplacer dans prelib_paraitdans), d'une activité professionnelle (traducteur, responsable des ventes... à déplacer dans prelib_profession) et d'une collaboration (fondateur, mécène... à maintenir dans cette table).
 
-**Remarque VA & FB ** : il parait plus pertinent d'utiliser C13 Social Role Embodiment en lui ajoutant une propriété "in relation to" liant l'embodiment au groupe auprès duquel ce rôle est exercé. Cela permettra de définir à la fois les collaborations formelles comme "administrateur" et celles moins formelles comme "mécène" qui devra être définie en relation avec le groupe. Un C12 Social Role est une fonction institutionnelle clairement définie comme "évêque de Milan".
+**Remarque VA & FB** : il parait plus pertinent d'utiliser C13 Social Role Embodiment en lui ajoutant une propriété "in relation to" liant l'embodiment au groupe auprès duquel ce rôle est exercé. Cela permettra de définir à la fois les collaborations formelles comme "administrateur" et celles moins formelles comme "mécène" qui devra être définie en relation avec le groupe. Un C12 Social Role est une fonction institutionnelle clairement définie comme "évêque de Milan".
 Dans C13 Social Role Embodiment, dans les cas où on utilise une Social quality, avec la propriété héritée sdh-so:P14, c'est le fait d'associer un groupe avec la relation "in relation to" qui transforme la temporalité en social role [NB : à ajouter à la scope note de C13].
 
 </div>
@@ -1133,6 +1133,14 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 91 rows
 
+**Alignement proposé** : [crm-sup:C9 Group Type](http://ontome.net/class/451)
+
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| nom                                  | crm-sup:C9 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
+
+</div>
 </div>
 
 <div class="db-table">
@@ -1143,8 +1151,15 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 32 rows
 
-**Alignement proposé** : [sdh-type:C6 Expression Type](https://ontome.net/class/454)
+**Alignement proposé** : [crm-sup:C6 Expression Type](https://ontome.net/class/454)
 
+| Original                             | Alignment | Notes |
+| ------------------------------------ | --------- | ----- |
+| id                                   |           |       |
+| intitule                             | crm-sup:C6 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
+| commentaire                          |           | Aucune donnée dans la base. |
+
+</div>
 </div>
 
 <div class="db-table">
@@ -1155,7 +1170,7 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 5 rows
 
-_Voir prelib_oeuvreoeuvre_
+**Remarque VA** : Les valeurs de cette table définissent en fait la propriété qui relie deux expressions entre elles. Voir prelib_oeuvreoeuvre.
 
 </div>
 
@@ -1166,6 +1181,8 @@ _Voir prelib_oeuvreoeuvre_
 *id, nom, abbreviation, relation\_inverse\_id*
 
 8 rows
+
+**Remarque VA** : ces relations sont modélisables en utilisant PRESSoo. Mais **question** : la table prelib_revuerevue qui appelle ces valeurs n'apparait pas dans la liste présente ; est-elle toujours utilisée dans la base ?
 
 </div>
 
