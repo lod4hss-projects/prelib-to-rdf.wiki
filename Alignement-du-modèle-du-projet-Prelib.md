@@ -90,6 +90,8 @@ Language](https://ontome.net/class/365)
 
 **Question VA** : À quoi correspond le champ "forme" ?
 
+**Réponse JBP** : forme rejetée = 1, forme retenue = 2
+
 </div>
 
 <div class="db-table">
@@ -104,6 +106,8 @@ Language](https://ontome.net/class/365)
 Language](https://ontome.net/class/365)
 
 **Question VA** : Idem, à quoi correspond le champ "forme" ?
+
+**Réponse JBP** : forme rejetée = 1, forme retenue = 2
 
 </div>
 
@@ -202,7 +206,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 **Question** : pas clair le sens au vu des données.
 **Question VA** : est-ce que cela correspond à prelib_ecritoeuvre pour les groupes ? les "œuvres" écrites par un collectif ?
-**Réponse** : Oui, il s'agit de collectifs ayant écrit (ou plutôt contribué car les tables MySQL prelib_*ecritoeuvre auraient pu s'appeller prelib_*contribueoeuvre) à une ou plusieurs oeuvres.
+**Réponse JBP** : Oui, il s'agit de collectifs ayant écrit (ou plutôt contribué car les tables MySQL prelib_ecritoeuvre auraient pu s'appeller prelib_contribueoeuvre) à une ou plusieurs oeuvres.
 
 - **Alignement proposé** : [frbroo:F28 Expression Creation](https://ontome.net/class/244) [cf. prelib_ecritoeuvre]
 
@@ -605,6 +609,8 @@ mois\_debut\_detention, mois\_fin\_detention*
 **Alignement proposé**: Le plus simple serait d'utiliser la propriété [crm:P106 is composed of](https://ontome.net/property/94) pour relier l'expression globale du manuscrit aux expressions des différentes œuvres contenues.
 
 **Question VA** : à quoi correspond la date ? Date d'écriture ?
+
+**Réponse JBP** : jour, mois, année correspondent au jour, mois année d'écriture indiquée sur le manuscrit (par exemple, la date du jour dans un journal intime)
 
 </div>
 
@@ -1120,6 +1126,18 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 8 rows
 
 **Question VA** : est-il prévu de renseigner plus cette table ?
+
+**Réponse JBP** : cette table est très peu utilisée, elle devait servir à saisir la source en fonction du type d'information:
+
+    NOM_USUEL = 'NU'
+    LANGUE_USUELLE = 'LU'
+    LANGUE_MATERNELLE = 'LM'
+    NOBLESSE = 'NO'
+    ETAT_CIVIL = 'EC'
+    PSEUDONYME = 'PS'
+    CONFESSION = 'CO'
+    NAISSANCE = 'NA'
+    DECES = 'DC'
 
 **Remarque VA** : le CIDOC CRM comprend la propriété P70 documents qui pourrait convenir mais il n'est pas possible de l'utiliser pour frbroo:F2 Expression (branche parallèle).
 
