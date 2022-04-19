@@ -963,15 +963,15 @@ type\_groupe\_id*
 | date\_fin                            | sdh-so:C8 crm:P4 has time-span crm:E52 Time-Span crm:P82b end of the end **crm:E61 Time Primitive** | |
 | annee\_debut                         | | harmoniser avec date\_debut |
 | annee\_fin                           | | harmoniser avec date\_fin |
-| ordre                                | | ?? |
+| ordre                                | | Servait à préciser l'ordre de la profession dans la succession des professions d'un individu. Ne pas tenir compte de cette colonne. |
 | batiment\_id                         | sdh-so:C8 crm:P8 took place on or within **crmba:B1 Built Work** [id prelib_batiment] | |
 | departement\_id                      | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Département" [id prelib_departement] ||
 | pays\_id                             | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Pays" [id prelib_pays] | |
 | personne\_id                         | sdh-so:C8 sdh-so:P4 is occupation of **crm:E21 Person** [id prelib_personne] | |
 | ville\_id                            | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Ville" [id prelib_ville] | |
 | aire\_geographique\_id               | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Aire géographique" [id prelib_airegeographique] | |
-| groupe\_id                           |  | table correspondante non trouvée |
-| type\_groupe\_id                     | | typologie de l'établissement employeur ? | |
+| groupe\_id                           | sdh-so:C8 sdh-so:P7 on behalf of **crm:E39 Actor** | Note JBP: Le nom de ce champs est un relicat de l'ancienne structure de la table où les noms des "groupes" (c.a.d. groupes d'individus) étaient saisis en toutes lettres au lieu de pointer vers prelib_collectif |
+| type\_groupe\_id                     | | typologie de l'établissement employeur ? Réponse JBP: Relicat de l'ancienne structure de la table où les noms des "groupes" (c.a.d. groupes d'individus) étaient saisis en toutes lettres au lieu de pointer vers prelib_collectif | |
 
 </div>
 </div>
