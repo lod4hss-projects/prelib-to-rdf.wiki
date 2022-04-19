@@ -964,12 +964,12 @@ type\_groupe\_id*
 | annee\_debut                         | | harmoniser avec date\_debut |
 | annee\_fin                           | | harmoniser avec date\_fin |
 | ordre                                | | Servait à préciser l'ordre de la profession dans la succession des professions d'un individu. Ne pas tenir compte de cette colonne. |
-| batiment\_id                         | sdh-so:C8 crm:P8 took place on or within **crmba:B1 Built Work** [id prelib_batiment] | |
-| departement\_id                      | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Département" [id prelib_departement] ||
-| pays\_id                             | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Pays" [id prelib_pays] | |
+| batiment\_id                         | sdh-so:C8 crm:P8 took place on or within **crmba:B1 Built Work** [id prelib_batiment] | Correspond la plupart du temps à la localisation du collectif |
+| departement\_id                      | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Département" [id prelib_departement] | Correspond la plupart du temps à la localisation du collectif |
+| pays\_id                             | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Pays" [id prelib_pays] | Correspond la plupart du temps à la localisation du collectif |
 | personne\_id                         | sdh-so:C8 sdh-so:P4 is occupation of **crm:E21 Person** [id prelib_personne] | |
-| ville\_id                            | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Ville" [id prelib_ville] | |
-| aire\_geographique\_id               | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Aire géographique" [id prelib_airegeographique] | |
+| ville\_id                            | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Ville" [id prelib_ville] | Correspond la plupart du temps à la localisation du collectif |
+| aire\_geographique\_id               | sdh-so:C8 sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Aire géographique" [id prelib_airegeographique] | Correspond la plupart du temps à la localisation du collectif |
 | groupe\_id                           | sdh-so:C8 sdh-so:P7 on behalf of **crm:E39 Actor** | Note JBP: Le nom de ce champs est un relicat de l'ancienne structure de la table où les noms des "groupes" (c.a.d. groupes d'individus) étaient saisis en toutes lettres au lieu de pointer vers prelib_collectif |
 | type\_groupe\_id                     | | typologie de l'établissement employeur ? Réponse JBP: Relicat de l'ancienne structure de la table où les noms des "groupes" (c.a.d. groupes d'individus) étaient saisis en toutes lettres au lieu de pointer vers prelib_collectif | |
 
