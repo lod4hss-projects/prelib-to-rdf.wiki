@@ -871,11 +871,11 @@ ville\_naissance\_id*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| sexe                                 |  crm:E21 sdh-so:P23 has gender **sdh-so:C11**          | Question JBP: Quelle URI donner uax instances de la classe sdh-so:C11 ?      |
+| sexe                                 |  crm:E21 sdh-so:P23 has gender **sdh-so:C11**          | Question JBP: Quelle URI donner aux instances de la classe sdh-so:C11 ?      |
 | nom\_usuel                           |  crm:E21 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type crm:E55 Type "Nom usuel"    |    ou utilisation de sdh:C11 Appellation in a Language / sdh:C39 Person Appellation in a Language Type si besoin de la langue et de la temporalité   |
 | nom\_etat\_civil                     |  crm:E21 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type crm:E55 Type "Nom État civil"       | ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type      |
 | prenom\_etat\_civil                  |  crm:E21 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type crm:E55 Type "Prénom État civil"        |  ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type     |
-| particule\_noblesse                  |           |   utile ? la particule signifie-t-elle systématiquement une appartenance à la noblesse ?    |
+| particule\_noblesse                  |           |   utile ? la particule signifie-t-elle systématiquement une appartenance à la noblesse ? Réponse JBP: ce champ permettait justement de préciser si la particule était un signe de noblesse mais information non indispensable.   |
 | jour\_naissance                      |  crm:E21 crm:P98 was born crm:E67 Birth crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive**  |  Date à concaténer et à traiter d'une façon globale. Création d'une entité temporelle naissance (E67)    |
 | mois\_naissance                      |     ''    |   ''  |
 | annee\_naissance                     |     ''    |   ''  |
