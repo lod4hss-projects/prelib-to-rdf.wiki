@@ -39,17 +39,17 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 
 # Préfixe des espaces de noms
 
-| Préfixe | Espace de noms                                                                               |
-|---------|----------------------------------------------------------------------------------------------|
-| crm     | [CIDOC CRM 6.2](https://ontome.net/namespace/1)                                              |
-| crmba   | [CRMba 1.4](https://ontome.net/namespace/114)                                                |
-| frbroo  | [FRBRoo 2.4](https://ontome.net/namespace/6)                                                 |
-| pressoo | [PRESSoo 1.2](https://ontome.net/namespace/70)                                               |
-| sdh     | [SDHSS Top-level ongoing](https://ontome.net/namespace/3)                                    |
-| sdh-so  | [SDHSS Social, legal and economic life ongoing](https://ontome.net/namespace/112)            |
-| sdh-sls | [SDHSS Social Life – Specific Aspects](https://ontome.net/namespace/160)                     |
-| sdh-int | [SDHSS Intelectual and literary life ongoing](https://ontome.net/namespace/74)               |
-| crm-sup | [SDHSS CRM Supplement for controlled vocabularies ongoing](https://ontome.net/namespace/110) |
+| Préfixe | Espace de noms                                                                               | Référence |
+|---------|----------------------------------------------------------------------------------------------|----------- |
+| crm     | [CIDOC CRM 6.2](https://ontome.net/namespace/1)                                              | https://www.cidoc-crm.org/html/cidoc_crm_v7.1.1.html|
+| crmba   | [CRMba 1.4](https://ontome.net/namespace/114)                                                | |
+| frbroo  | [FRBRoo 2.4](https://ontome.net/namespace/6)                                                 | |
+| pressoo | [PRESSoo 1.2](https://ontome.net/namespace/70)                                               | |
+| sdh     | [SDHSS Top-level ongoing](https://ontome.net/namespace/3)                                    | |
+| sdh-so  | [SDHSS Social, legal and economic life ongoing](https://ontome.net/namespace/112)            | |
+| sdh-sls | [SDHSS Social Life – Specific Aspects](https://ontome.net/namespace/160)                     | |
+| sdh-int | [SDHSS Intelectual and literary life ongoing](https://ontome.net/namespace/74)               | |
+| crm-sup | [SDHSS CRM Supplement for controlled vocabularies ongoing](https://ontome.net/namespace/110) | |
 
 <div class="db-table">
 
