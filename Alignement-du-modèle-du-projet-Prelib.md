@@ -871,7 +871,7 @@ ville\_naissance\_id*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| sexe                                 |  crm:E21 sdh-so:P23 has gender **sdh-so:C11**          |       |
+| sexe                                 |  crm:E21 sdh-so:P23 has gender **sdh-so:C11**          | Question JBP: Quelle URI donner uax instances de la classe sdh-so:C11 ?      |
 | nom\_usuel                           |  crm:E21 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type crm:E55 Type "Nom usuel"    |    ou utilisation de sdh:C11 Appellation in a Language / sdh:C39 Person Appellation in a Language Type si besoin de la langue et de la temporalité   |
 | nom\_etat\_civil                     |  crm:E21 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type crm:E55 Type "Nom État civil"       | ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type      |
 | prenom\_etat\_civil                  |  crm:E21 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type crm:E55 Type "Prénom État civil"        |  ou utilisation de sdh:C11 Appellation / sdh:C39 Person Appellation in a Language Type     |
