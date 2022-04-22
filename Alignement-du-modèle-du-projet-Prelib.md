@@ -291,7 +291,7 @@ _Voir avec prelib_faitundeplacement_
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      ||
 |date_ecriture        | F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | Note JBP: Ce champ est de type VARCHAR (je sais, ce n'est pas très malin). Je ne traiterai donc que les saisies qui sont de type YYYY. Cependant, la saisie de la date d'écriture est anecdotique (seules 6,7 % d'oeuvres ont des "dates d'écriture") |
-|fonction_id          |                                                                      |Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon.|
+|fonction_id          |                                                                      | Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon. Remarque JBP: Pour utiliser P14.1 il faudrait réifier le triplet de prédicat P14 carried out by (performed), ce qui risque de complexifier les requêtes SPARQL. Les ontologies de data.bnf.fr seraient plus adaptées pour exprimer ces informations. |
 |oeuvre_id            | F28 frbroo:R17 created **frbroo:F2 Expression**                      ||
 |personne_id          | F28 crm:P14 carried out by **crm:E21 Person**                         ||
 
