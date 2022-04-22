@@ -215,7 +215,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| date\_ecriture                       | frbroo:F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | |
+| date\_ecriture                       | frbroo:F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | Voir notes de prelib\_ecritoeuvre |
 | collectif\_id                        | frbroo:F28 crm:P14 carried out by **crm:E74 Group** | |
 | fonction\_id                         |           | Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon. |
 | oeuvre\_id                           | frbroo:F28 frbroo:R17 created **frbroo:F2 Expression** | |
