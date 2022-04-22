@@ -290,7 +290,7 @@ _Voir avec prelib_faitundeplacement_
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      ||
-|date_ecriture        | F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** ||
+|date_ecriture        | F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | Note JBP: Ce champ est de type VARCHAR (je sais, ce n'est pas très malin). Je ne traiterai donc que les saisies qui sont de type YYYY. Cependant, la saisie de la date d'écriture est anecdotique (seules 6,7 % d'oeuvres ont des "dates d'écriture") |
 |fonction_id          |                                                                      |Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon.|
 |oeuvre_id            | F28 frbroo:R17 created **frbroo:F2 Expression**                      ||
 |personne_id          | F28 crm:P14 carried out by **crm:E21 Person**                         ||
