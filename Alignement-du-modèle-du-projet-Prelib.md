@@ -1111,8 +1111,8 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 | sudoc                                | frbroo:F18 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.sudoc.fr/039224929 |
 | ark\_bnf                             | frbroo:F18 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://catalogue.bnf.fr/ark:/12148/cb34348825r. Remarque JBP: Le lien donné en exemple est celui de la notice de la revue. D'après data.bnf.fr, l'URI de la revue est plutôt http://data.bnf.fr/ark:/12148/cb34348825r |
 | oclc                                 | frbroo:F18 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : http://www.worldcat.org/search?q=no%3A1064506366. Remarque JBP: les URI OCLC sont plutôt de la forme http://www.worldcat.org/oclc/82671871, d'après https://www.oclc.org/developer/news/2016/making-sense-of-linked-data-with-python.en.html |
-| annee\_debut                         | frbroo:F18 pressoo:Y17 was launched through pressoo:Z6 Starting of Publication crm:P4 has time-span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | |
-| annee\_fin                           | frbroo:F18 pressoo:Y18 was ended through pressoo:Z7 Ending of Publication crm:P4 has time-span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | |
+| annee\_debut                         | frbroo:F18 pressoo:Y17 was launched through pressoo:Z6 Starting of Publication crm:P4 has time-span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | Remarque JBP: Saisie annecdotique dans PRELIB (8%). On ira chercher l'information par requête SPARQL fédérée sur data.bnf.fr ou data.idref.fr |
+| annee\_fin                           | frbroo:F18 pressoo:Y18 was ended through pressoo:Z7 Ending of Publication crm:P4 has time-span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | Remarque JBP: Saisie annecdotique dans PRELIB (5,7%). On ira chercher l'information par requête SPARQL fédérée sur data.bnf.fr ou data.idref.fr |
 
 </div>
 </div>
