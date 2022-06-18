@@ -626,7 +626,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)<br>
 **Question** : pour lier la langue à l'expression, les recommandations du FRBR sont d'instancier les objets à la fois à F2 Expression et à E33 Linguistic Object, ces deux classes étant des E73 Information Object.<br>
-**Question JBP**: Pour les personnes et les collectifs, c'est l'URI de la ressource sur IdRef qui a été retenue. Mais quid des oeuvres ?
+**Question JBP**: Pour les personnes et les collectifs, c'est l'URI de la ressource sur IdRef qui a été retenue. Mais quid des oeuvres ?<br>
 **Réponse VA** : l'id utilisé par le SUDOC renvoie à l'édition et non à l'œuvre (en fait expression ici). Il faudra demander à François.
 
 <div class="alignment">
