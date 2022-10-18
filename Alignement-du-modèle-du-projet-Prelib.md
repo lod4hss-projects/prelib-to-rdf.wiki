@@ -53,7 +53,6 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 | sdh-int | [SDHSS Intelectual and literary life ongoing](https://ontome.net/namespace/74)               | |
 | crm-sup | [SDHSS CRM Supplement for controlled vocabularies ongoing](https://ontome.net/namespace/110) | |
 
-<div class="db-table">
 
 # Tables de la base de données relationnelle de PRELIB
 
@@ -66,18 +65,12 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 - **Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
 - **Remarque JBP**: A vrai dire, les aires géographiques ne sont plus vraiment utilisées. Elles servaient notamment pour apporter des informations complémentaires à la ville de naissance et de décès des individus, les villes d'établissement des collectifs, mais ces informations peuvent être récupérées depuis Wikidata (département, région, pays dans lesquels la ville est située).**
 
-
-<div class="alignment">
-
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
 | nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q1777764 |
 
-</div>
-
-</div>
 
 <div class="db-table">
 
@@ -112,6 +105,24 @@ Language](https://ontome.net/class/365)
 **Réponse JBP** : forme rejetée = 1, forme retenue = 2
 
 **Remarque JBP** : Les appellations de PRELIB sont forcément liées à une personne ou un collectif. Il n'y a pas de table où serait stockées les appellations puis des tables de jointure entre les appellations et les personnes (ou les collectifs).
+
+**Question JBP** : Les triplets d'exemple suivant sont-ils corrects ?
+
+```
+# Remarque : Les URI de l'appellation et de la langue ne sont pas déréférençables.
+
+@prefix prelib: <http://mshb.huma-num.fr/prelib/>.
+@prefix sdh: <https://ontome.net/ns/sdhss/>.
+@prelix crm-sup : <https://ontome.net/ns/sdh-crm-supplement/>.
+
+<http://mshb.huma-num.fr/prelib/appellationpersonne/1847/> a <https://ontome.net/ns/sdhss/C11> ;
+  <https://ontome.net/ns/sdhss/P12> <http://mshb.huma-num.fr/prelib/langue/1/> ;
+  <https://ontome.net/ns/sdhss/P13> [a <http://www.cidoc-crm.org/cidoc-crm/E41>; <https://ontome.net/ns/sdh-crm-supplement/P21> "Théodore Hersart de la Villemarqué"]
+  <https://ontome.net/ns/sdhss/P11> <http://mshb.huma-num.fr/prelib/personne/80/> .
+
+# Comment exprimer le fait que <http://mshb.huma-num.fr/prelib/langue/1/> correspond au français, dans PRELIB ?
+<http://mshb.huma-num.fr/prelib/langue/1/> a <http://www.cidoc-crm.org/cidoc-crm/E56> .
+ ```
 
 </div>
 
