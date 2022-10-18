@@ -111,6 +111,8 @@ Language](https://ontome.net/class/365)
 
 **Réponse JBP** : forme rejetée = 1, forme retenue = 2
 
+**Remarque JBP** : Les appellations de PRELIB sont forcément liées à une personne ou un collectif. Il n'y a pas de table où serait stockées les appellations puis des tables de jointure entre les appellations et les personnes (ou les collectifs).
+
 </div>
 
 <div class="db-table">
