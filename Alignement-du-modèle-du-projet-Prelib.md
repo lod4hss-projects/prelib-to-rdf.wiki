@@ -1,12 +1,4 @@
-<div class="section content">
-
-<div class="page-header" style="border-color: #ff0000">
-
 # Alignement du modèle du projet de recherche en littérature de langue bretonne
-
-</div>
-
-<div class="metadata-description">
 
 Base de données permettant la consultation et le traitement de données
 concernant les acteurs du domaine de la littérature de langue bretonne
@@ -26,7 +18,6 @@ l’accès aux données déjà exploitables.
 Responsables de la base de données : Nelly Blanchard, Jean-Baptiste
 Pressac, Mannaig Thomas (CRBC)
 
-</div>
 
 Data license: [Licence Ouverte
 version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf)
@@ -72,8 +63,6 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 | wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q1777764 |
 
 
-<div class="db-table">
-
 ## [prelib\_appellationcollectif](https://crbc-dataset.huma-num.fr/prelib/prelib_appellationcollectif)
 
 *id, appellation, forme, collectif\_id, langue\_id*
@@ -86,10 +75,6 @@ Language](https://ontome.net/class/365)
 **Question VA** : À quoi correspond le champ "forme" ?
 
 **Réponse JBP** : forme rejetée = 1, forme retenue = 2
-
-</div>
-
-<div class="db-table">
 
 ## [prelib\_appellationpersonne](https://crbc-dataset.huma-num.fr/prelib/prelib_appellationpersonne)
 
@@ -124,9 +109,9 @@ Language](https://ontome.net/class/365)
 <http://mshb.huma-num.fr/prelib/langue/1/> a <http://www.cidoc-crm.org/cidoc-crm/E56> .
  ```
 
-</div>
 
-<div class="db-table">
+
+
 
 ## [prelib\_batiment](https://crbc-dataset.huma-num.fr/prelib/prelib_batiment)
 
@@ -137,7 +122,7 @@ ville\_id*
 
 **Alignement proposé** : [sdh:C17 Construction](https://ontome.net/class/441)
 
-<div class="alignment">
+
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -149,9 +134,9 @@ ville\_id*
 | pays\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to **sdh:C13 Geographical Place** [id prelib_pays] sdh:P20 has geographical place type "Pays" | |
 | ville\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to **sdh:C13 Geographical Place** [id prelib_ville] sdh:P20 has geographical place type "Ville" | |
 
-</div>
 
-<div class="db-table">
+
+
 
 ## [prelib\_collaborerevue](https://crbc-dataset.huma-num.fr/prelib/prelib_collaborerevue)
 
@@ -179,9 +164,9 @@ ville\_id*
 **Remarque VA & FB** : il parait plus pertinent d'utiliser C13 Social Role Embodiment en lui ajoutant une propriété "in relation to" liant l'embodiment au groupe auprès duquel ce rôle est exercé. Cela permettra de définir à la fois les collaborations formelles comme "administrateur" et celles moins formelles comme "mécène" qui devra être définie en relation avec le groupe. Un C12 Social Role est une fonction institutionnelle clairement définie comme "évêque de Milan".
 Dans C13 Social Role Embodiment, dans les cas où on utilise une Social quality, avec la propriété héritée sdh-so:P14, c'est le fait d'associer un groupe avec la relation "in relation to" qui transforme la temporalité en social role [NB : à ajouter à la scope note de C13].
 
-</div>
 
-<div class="db-table">
+
+
 
 ## [prelib\_collectif](https://crbc-dataset.huma-num.fr/prelib/prelib_collectif)
 
@@ -192,7 +177,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 - **Alignement proposé** : [crm:E74 Group](https://ontome.net/class/68)
 
-<div class="alignment">
+
 
 | Original            | Alignment                                                            | Notes                                                                                                     |
 | ------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
@@ -207,11 +192,11 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | isni                | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI **crm:E42 Identifier** | ex : ISN:0000000121752525 |
 | viaf                | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI **crm:E42 Identifier** | ex : https://viaf.org/viaf/143987753/ |
 
-</div>
 
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_collectifecritoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_collectifecritoeuvre)
 
@@ -225,7 +210,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 - **Alignement proposé** : [frbroo:F28 Expression Creation](https://ontome.net/class/244) [cf. prelib_ecritoeuvre]
 
-<div class="alignment">
+
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -235,10 +220,10 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | fonction\_id                         |           | Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon. |
 | oeuvre\_id                           | frbroo:F28 frbroo:R17 created **frbroo:F2 Expression** | |
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_departement](https://crbc-dataset.huma-num.fr/prelib/prelib_departement)
 
@@ -248,7 +233,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 **Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
 
-<div class="alignment">
+
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -256,10 +241,10 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q3349    |
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_deplacement](https://crbc-dataset.huma-num.fr/prelib/prelib_deplacement)
 
@@ -275,7 +260,7 @@ _Voir avec prelib_faitundeplacement_
 **Question**:il faudra créer les lieux
 **Réponse**: OK, c'est noté
 
-<div class="alignment">
+
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -286,11 +271,11 @@ _Voir avec prelib_faitundeplacement_
 | mois\_fin                            | sdh:C15 crm:P4 has time span crm:E52 Time-Span crm:P82b end of the end **crm:E61 Time Primitive** | Date à concaténer et à traiter d'une façon globale. |
 | annee\_fin                           | ' ' | ' ' |
 
-</div>
 
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_ecritoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_ecritoeuvre)
 
@@ -300,7 +285,7 @@ _Voir avec prelib_faitundeplacement_
 
 **Alignement proposé** : [frbroo:F28 Expression Creation](https://ontome.net/class/244)
 
-<div class="alignment">
+
 
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -310,10 +295,10 @@ _Voir avec prelib_faitundeplacement_
 |oeuvre_id            | F28 frbroo:R17 created **frbroo:F2 Expression**                      ||
 |personne_id          | F28 crm:P14 carried out by **crm:E21 Person**                         ||
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_editeoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_editeoeuvre)
 
@@ -325,7 +310,7 @@ _Voir avec prelib_faitundeplacement_
 
 **Remarque VA** : C1 Expression Publication Event est une entité temporelle cf. prelib_edition:annee\_publication.
 
-<div class="alignment">
+
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -333,10 +318,10 @@ _Voir avec prelib_faitundeplacement_
 | edition\_id                          | sdh-int:C1 sdh-int:P2 created manifestation **frbroo:F3 Manifestation Product Type** | |
 | collectif\_id                        | sdh-int:C1 crm:P14 carried out by **crm:E74 Group** | "The publisher or printer (person or group) are associated using the inherited crm:P14 carried out by property. If one wishes to express more precise roles for the editors, one can use the sdh-so:C15 Participation class providing specific social qualities or roles to the actors." | |
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_editerevue](https://crbc-dataset.huma-num.fr/prelib/prelib_editerevue)
 
@@ -351,7 +336,7 @@ _Voir avec prelib_faitundeplacement_
 
 _Voir aussi prelib_editoeuvre_
 
-<div class="alignment">
+
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -360,10 +345,10 @@ _Voir aussi prelib_editoeuvre_
 | collectif\_id                        | frbroo:F30 crm:P14 carried out by **crm:E74 Group** | |
 
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_edition](https://crbc-dataset.huma-num.fr/prelib/prelib_edition)
 
@@ -374,7 +359,7 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Alignement proposé** : [frbroo:F3 Manifestation Product Type](https://ontome.net/class/219)
 
-<div class="alignment">
+
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -388,11 +373,11 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 | wikidata                             | frbroo:F3 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q7891907 | |
 | ark\_bnf                             | frbroo:F3 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : ark:/12148/cb342970464                 | |
 
-</div>
 
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_editiongraphie](https://crbc-dataset.huma-num.fr/prelib/prelib_editiongraphie)
 
@@ -402,9 +387,9 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Remarque VA** : la graphie fait partie des caractéristiques de l'expression au même titre que la langue, elle devrait donc être reliée à _prelib_oeuvre_ et non à _edition_.
 
-</div>
 
-<div class="db-table">
+
+
 
 ## [prelib\_editionprix](https://crbc-dataset.huma-num.fr/prelib/prelib_editionprix)
 
@@ -416,9 +401,9 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Remarque VA** : en effet, un grand raccourci ;-) Cela risque d'être compliqué de faire simple. Si on souhaite développer, je proposerai bien [sdh-so:C29 Legal Quality Acquisition by an Actor](https://ontome.net/class/213).
 
-</div>
 
-<div class="db-table">
+
+
 
 ## [prelib\_estdedicacea](https://crbc-dataset.huma-num.fr/prelib/prelib_estdedicacea)
 
@@ -430,7 +415,7 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Alignement proposé** : [frbroo:F23 Expression Fragment](https://ontome.net/class/239), probablement avec le type "Dédicace".
 
-<div class="alignment">
+
 
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -438,10 +423,10 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 |oeuvre\_id            | frbroo:F23 frbroo:R15 is fragment of **frbroo:F2 Expression**        ||
 |personne\_id          | frbroo:F23 crm:P129 is about **crm:E21 Person**                      | Cette propriété est très générique, on pourrait aussi utiliser crm:P67 refers to ou créer une propriété spécifique. |
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_estdedicaceacollectif](https://crbc-dataset.huma-num.fr/prelib/prelib_estdedicaceacollectif)
 
@@ -451,7 +436,7 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Alignement proposé** : [frbroo:F23 Expression Fragment](https://ontome.net/class/239), probablement avec le type "Dédicace".
 
-<div class="alignment">
+
 
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -459,11 +444,11 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 |oeuvre\_id            | frbroo:F23 frbroo:R15 is fragment of **frbroo:F2 Expression**        ||
 |collectif\_id          | frbroo:F23 crm:P129 is about **crm:E74 Group**                      | Cette propriété est très générique, on pourrait aussi utiliser crm:P67 refers to ou créer une propriété spécifique. |
 
-</div>
 
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_etudes](https://crbc-dataset.huma-num.fr/prelib/prelib_etudes)
 
@@ -477,9 +462,9 @@ ville\_id, departement\_id, pays\_id, aire\_geographique\_id*
 
 **Remarque VA** : classe en cours de modélisation, voir avec FB.
 
-</div>
 
-<div class="db-table">
+
+
 
 ## [prelib\_faitundeplacement](https://crbc-dataset.huma-num.fr/prelib/prelib_faitundeplacement)
 
@@ -492,7 +477,7 @@ Thing](https://ontome.net/class/212)
 
 **Proposition VA** : fusionner faitundeplacement et deplacement
 
-<div class="alignment">
+
 
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -500,11 +485,11 @@ Thing](https://ontome.net/class/212)
 | deplacement\_id     | | Permet de faire les liens avec les champs de la table deplacement |
 | personne\_id        | sdh:C15 sdh:P17 is location of **crm:E18 Physical Thing** [id prelib_personne] | |
 
-</div>
 
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_fonctioncollaborerevue](https://crbc-dataset.huma-num.fr/prelib/prelib_fonctioncollaborerevue)
 
@@ -514,17 +499,17 @@ Thing](https://ontome.net/class/212)
 
 **Alignement proposé**: [sdh-so:C7 Occupation](https://ontome.net/class/636)
 
-<div class="alignment">
+
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      |                          |
 | nom                 | sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation**| ou simplement rdfs:label |
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_fonctionecritoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_fonctionecritoeuvre)
 
@@ -534,7 +519,7 @@ Thing](https://ontome.net/class/212)
 
 **Alignement proposé**: [sdh-so:C7 Occupation](https://ontome.net/class/636)
 
-<div class="alignment">
+
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -542,10 +527,10 @@ Thing](https://ontome.net/class/212)
 | nom                 | sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation** | ou simplement rdfs:label |
 | code\_idref         | sdh-so:C7 crm:P48 has preferred identifier **crm:E42 Identifier** crm:P2 has type "Code de fonction du SUDOC" | Correspond à http://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesFonctions.htm |
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_graphie](https://crbc-dataset.huma-num.fr/prelib/prelib_graphie)
 
@@ -555,9 +540,9 @@ Thing](https://ontome.net/class/212)
 
 **Remarque VA** : Pas facile de trouver la classe adéquate. Ce n'est pas une langue (crm:E56) mais l'écriture d'une langue... C'est néanmoins assez proche, je pense qu'on pourrait malgré tout utiliser cette classe.
 
-</div>
 
-<div class="db-table">
+
+
 
 ## [prelib\_langue](https://crbc-dataset.huma-num.fr/prelib/prelib_langue)
 
@@ -567,7 +552,7 @@ Thing](https://ontome.net/class/212)
 
 **Alignement proposé**: [crm:E56 Language](https://ontome.net/class/54)
 
-<div class="alignment">
+
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -576,10 +561,10 @@ Thing](https://ontome.net/class/212)
 | code\_iso\_639\_3   | crm:E56 crm:P48 has preferred identifier **crm:E42 Identifier** crm:P2 has type "ISO 639-3"   | |
 | wikidata            | crm:E56 crm-sup:P20 same as URI **crm:E42 Identifier**               | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q37300 |    
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_manuscrit](https://crbc-dataset.huma-num.fr/prelib/prelib_manuscrit)
 
@@ -589,17 +574,17 @@ Thing](https://ontome.net/class/212)
 
 **Alignement proposé**: [frbroo:F4 Manifestation Singleton](https://ontome.net/class/220)
 
-<div class="alignment">
+
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      |                          |
 | titre               | frbroo:F4 crm:P102 has title **crm:E35 Title**                       |                          |
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_manuscritcollectif](https://crbc-dataset.huma-num.fr/prelib/prelib_manuscritcollectif)
 
@@ -611,9 +596,9 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Remarque VA** : Manque une classe "Possession" dans SDHSS qui pourrait s'inspirer (ou reprendre) [ZE8 Ownership Status](https://ontome.net/class/746).
 
-</div>
 
-<div class="db-table">
+
+
 
 ## [prelib\_manuscritoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_manuscritoeuvre)
 
@@ -627,9 +612,9 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Réponse JBP** : jour, mois, année correspondent au jour, mois année d'écriture indiquée sur le manuscrit (par exemple, la date du jour dans un journal intime)
 
-</div>
 
-<div class="db-table">
+
+
 
 ## [prelib\_oeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvre)
 
@@ -642,7 +627,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 **Question JBP**: Pour les personnes et les collectifs, c'est l'URI de la ressource sur IdRef qui a été retenue. Mais quid des oeuvres ?<br>
 **Réponse VA** : l'id utilisé par le SUDOC renvoie à l'édition et non à l'œuvre (en fait expression ici). Il faudra demander à François.
 
-<div class="alignment">
+
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -652,10 +637,10 @@ mois\_debut\_detention, mois\_fin\_detention*
 | wikidata            | frbroo:F2 crm-sup:P20 same as URI **crm:E42 Identifier**             | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q7763577 |
 | ark\_bnf            | frbroo:F2 crm-sup:P20 same as URI **crm:E42 Identifier**             | E42 Identifier doit être une URI, ex : https://catalogue.bnf.fr/ark:/12148/cb12456874c |
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_oeuvre\_langue](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvre_langue)
 
@@ -675,9 +660,9 @@ mois\_debut\_detention, mois\_fin\_detention*
 **Question** : Quelle différence avec la table prelib_oeuvrelangue ?
 **Réponse**: Il y a dû avoir un problème à l'export de la base car la table prelib_oeuvre_langue n'existe pas.
 
-</div>
 
-<div class="db-table">
+
+
 
 ## [prelib\_oeuvre\_types](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvre_types)
 
@@ -687,7 +672,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Alignement proposé**: [crm-sup:P4 has expression type](https://ontome.net/property/1214)
 
-<div class="alignment">
+
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -696,10 +681,10 @@ mois\_debut\_detention, mois\_fin\_detention*
 | typeoeuvre\_id      | **crm-sup:C6 Expression Type**                                       |                          |
 |                     | frbroo:F2 Expression crm-sup:P4 has expression type crm-sup:Expression Type |                   |
 
-</div>
-</div>
 
-<div class="db-table">
+
+
+
 
 ## [prelib\_oeuvreedition](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvreedition)
 
@@ -711,7 +696,6 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Remarque VA** : F24 correspond à l'intégralité de l'expression contenue dans la publication (y compris le paratexte). On pourrait imaginer une propriété "raccourci" associant directement la publication aux expressions des œuvres qu'elle contient.
 
-<div class="alignment">
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -719,10 +703,6 @@ mois\_debut\_detention, mois\_fin\_detention*
 | edition\_id         | frbroo:F24 Publication Expression frbroo:CLR6 should be carried by **frbroo:F3 Manifestation Product Type**                                    |                          |
 | oeuvre\_id          | frbroo:F24 Publication Expression frbroo:R5 has component **F22 Self-Contained Expression** | On considère ici que F22 équivant au F2 de prelib_oeuvre |
 
-</div>
-</div>
-
-<div class="db-table">
 
 ## [prelib\_oeuvrelangue](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvrelangue)
 
@@ -735,9 +715,6 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 _Voir prelib_oeuvrelangue_
 
-</div>
-
-<div class="db-table">
 
 ## [prelib\_oeuvreoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvreoeuvre)
 
@@ -748,7 +725,6 @@ type\_relation\_oeuvres\_id*
 
 **Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)
 
-<div class="alignment">
 
 | Original                   | Alignement                            | Notes |
 | -------------------------- | ------------------------------------- | ------------------------ |
@@ -760,11 +736,6 @@ type\_relation\_oeuvres\_id*
 | type\_relation\_oeuvres\_id [réédition] ||**Problème conceptuel** : la réédition est celle de l'édition (prelib_edition) et non celle de l'expression (prelib_oeuvre)|
 | type\_relation\_oeuvres\_id [réponse, critique] | frbroo:F2 **crm:P67 refers to** frbroo:F2 | Pour le type, la recommandation est d'utiliser une propriété de propriété. Sinon on pourrait imaginer des sous-propriétés.|
 
-</div>
-</div>
-
-<div class="db-table">
-
 ## [prelib\_oeuvreprix](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvreprix)
 
 *id, annee, oeuvre\_id, prix\_id*
@@ -772,10 +743,6 @@ type\_relation\_oeuvres\_id*
 3 rows
 
 **Remarque VA** : est-ce une scorie avant l'utilisation de prelib_editionprix ?
-
-</div>
-
-<div class="db-table">
 
 ## [prelib\_paraitdans](https://crbc-dataset.huma-num.fr/prelib/prelib_paraitdans)
 
@@ -819,7 +786,6 @@ frbroo:F22 Self-Contained Expression _frbroo:P106 is composed of_ frbroo:F2 Expr
 
 **Alignement proposé** : [frbroo:F24 Publication Expression](https://ontome.net/class/240)
 
-<div class="alignment">
 
 | Original                   | Alignement                            | Notes |
 | -------------------------- | ------------------------------------- | ------------------------ |
@@ -833,11 +799,6 @@ frbroo:F22 Self-Contained Expression _frbroo:P106 is composed of_ frbroo:F2 Expr
 | oeuvre\_id                 | frbroo:F22 Self-Contained Expression crm:P106 is composed of **frbroo:F2 Expression** | |
 | revue\_id                  | frbroo:F24 frbroo:CLR6 should be carried by frbroo:F3 Manifestation Product Type sdh-int:P20 is issue of **frbroo:F18 Serial Work** | Contrairement aux autres champs, il ne semble pas possible d'aller directement de la revue à l'expression (prelib_oeuvre) sans passer par le numéro publié. Il pourrait être intéressant d'avoir une table des numéros publiés ou adapter la table prelib_edition en conséquence. |
 
-</div>
-</div>
-
-<div class="db-table">
-
 ## [prelib\_pays](https://crbc-dataset.huma-num.fr/prelib/prelib_pays)
 
 *id, nom, wikidata, iso3166\_alpha\_2, iso3166\_alpha\_3,
@@ -847,7 +808,6 @@ iso3166\_alpha\_4*
 
 - **Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
 
-<div class="alignment">
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -857,12 +817,6 @@ iso3166\_alpha\_4*
 | iso3166\_alpha\_2                    | sdh:C13 crm:P48 has preferred identifier **crm:E42 Identifier** | |
 | iso3166\_alpha\_3                    | sdh:C13 crm:P48 has preferred identifier **crm:E42 Identifier** | |
 | iso3166\_alpha\_4                    | sdh:C13 crm:P48 has preferred identifier **crm:E42 Identifier** | |
-
-</div>
-
-</div>
-
-<div class="db-table">
 
 ## [prelib\_personne](https://crbc-dataset.huma-num.fr/prelib/prelib_personne)
 
@@ -881,7 +835,6 @@ ville\_naissance\_id*
 
 - **Alignement proposé** : [crm:E21 Person](https://ontome.net/class/21)
 
-<div class="alignment">
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -917,10 +870,6 @@ ville\_naissance\_id*
 | ville\_deces\_id                     | crm:E69 Death sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Ville"          |       |
 | ville\_naissance\_id                 | crm:E67 Birth sdh:P6 took place at **sdh:C13 Geographical Place** sdh:P20 has geographical place type "Ville"          |       |
 
-</div>
-</div>
-
-<div class="db-table">
 
 ## [prelib\_prix](https://crbc-dataset.huma-num.fr/prelib/prelib_prix)
 
@@ -930,7 +879,7 @@ ville\_naissance\_id*
 
 - **Alignement proposé** : [sdh-so:C2 Social Quality](https://ontome.net/class/444) ou mieux, sous-classe spécifique Cxx Award (pour toute distinction matérielle : prix, récompense, médaille - à voir si on y ajoute les diplômes et les distinctions non matérielles comme un titre de noblesse).
 
-<div class="alignment">
+
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -938,10 +887,6 @@ ville\_naissance\_id*
 | nom                                  | sdh-so:C2 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | wikidata                             | sdh-so:C2 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q187300 |
 
-</div>
-</div>
-
-<div class="db-table">
 
 ## [prelib\_prix\_institutions](https://crbc-dataset.huma-num.fr/prelib/prelib_prix_institutions)
 
@@ -951,9 +896,6 @@ ville\_naissance\_id*
 
 21 rows
 
-</div>
-
-<div class="db-table">
 
 ## [prelib\_profession](https://crbc-dataset.huma-num.fr/prelib/prelib_profession)
 
@@ -966,7 +908,7 @@ type\_groupe\_id*
 
 **Alignement proposé** : [sdh-so:C8 Occupation (Temporal Entity)](https://ontome.net/class/637)
 
-<div class="alignment">
+
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -988,10 +930,6 @@ type\_groupe\_id*
 | groupe\_id                           | sdh-so:C8 sdh-so:P7 on behalf of **crm:E39 Actor** | Note JBP: Le nom de ce champs est un relicat de l'ancienne structure de la table où les noms des "groupes" (c.a.d. groupes d'individus) étaient saisis en toutes lettres au lieu de pointer vers prelib_collectif |
 | type\_groupe\_id                     | | typologie de l'établissement employeur ? Réponse JBP: Relicat de l'ancienne structure de la table où les noms des "groupes" (c.a.d. groupes d'individus) étaient saisis en toutes lettres au lieu de pointer vers prelib_collectif | |
 
-</div>
-</div>
-
-<div class="db-table">
 
 ## [prelib\_qualiteparticipecollectif](https://crbc-dataset.huma-num.fr/prelib/prelib_qualiteparticipecollectif)
 
@@ -1003,17 +941,13 @@ type\_groupe\_id*
 
 **Alignement proposé** : [sdh-so:C7 Occupation](https://ontome.net/class/636)
 
-<div class="alignment">
+
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
 | nom                                  | sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 
-</div>
-</div>
-
-<div class="db-table">
 
 ## [prelib\_qualiterelation](https://crbc-dataset.huma-num.fr/prelib/prelib_qualiterelation)
 
@@ -1025,7 +959,6 @@ type\_groupe\_id*
 
 **Alignement proposé** : [sdh-so:C4 Social Relation Type](https://ontome.net/class/112)
 
-<div class="alignment">
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -1034,9 +967,6 @@ type\_groupe\_id*
 | relation\_inverse                    | sdh-so:C4 crm:P1 is identified by **crm:E41 Appellation** crm:P2 has type "Nom cible -> source" | ou simplement rdfs:label bien que moins adapté ici, l'utilisation de crm:E41 Appellation permettant de typer le nom. |
 | wikidata                             | sdh-so:C4 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q2914212 |
 
-</div></div>
-
-<div class="db-table">
 
 ## [prelib\_recipiendaireprix](https://crbc-dataset.huma-num.fr/prelib/prelib_recipiendaireprix)
 
@@ -1046,7 +976,6 @@ type\_groupe\_id*
 
 **Alignement proposé** : [sdh-so:C1 Social Quality of an Actor](https://ontome.net/class/213) ou mieux, sous-classe spécifique Cxx Award Holder (pour tout détenteur d'une distinction matérielle : prix, récompense, médaille - à voir si on y ajoute les diplômes et les distinctions non matérielles comme un titre de noblesse), cf. prelib_prix.
 
-<div class="alignment">
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -1055,10 +984,6 @@ type\_groupe\_id*
 | personne\_id                         | sdh-so:C1 sdh-so:P13 pertains to **crm:E21 Person** | |
 | prix\_id                             | sdh-so:C1 sdh-so:P14 has social quality **sdh-so:C2 Social Quality** | |
 
-</div>
-</div>
-
-<div class="db-table">
 
 ## [prelib\_relationinterpersonnelle](https://crbc-dataset.huma-num.fr/prelib/prelib_relationinterpersonnelle)
 
@@ -1072,7 +997,6 @@ annee\_fin\_relation, personne\_id, qualite\_relation\_id, relation\_id*
 
 **Alignement proposé** : [sdh-so:C3 Social Relationship](https://ontome.net/class/334)
 
-<div class="alignment">
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -1087,10 +1011,6 @@ annee\_fin\_relation, personne\_id, qualite\_relation\_id, relation\_id*
 | qualite\_relation                    | sdh-so:C3 sdh-so:has relationship type **sdh-so:C4 Social Relationship Type** | cf. prelib_qualite_relation |
 | relation\_id                         | sdh-so:C3 sdh-so:P17 has relationship source **crm:E21 Person** | |
 
-</div>
-</div>
-
-<div class="db-table">
 
 ## [prelib\_revue](https://crbc-dataset.huma-num.fr/prelib/prelib_revue)
 
@@ -1103,7 +1023,6 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Alignement proposé** : [frbroo:F18 Serial Work](https://ontome.net/class/676)
 
-<div class="alignment">
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -1129,10 +1048,6 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 | annee\_debut                         | frbroo:F18 pressoo:Y17 was launched through pressoo:Z6 Starting of Publication crm:P4 has time-span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | Remarque JBP: Saisie annecdotique dans PRELIB (8%). On ira chercher l'information par requête SPARQL fédérée sur data.bnf.fr ou data.idref.fr |
 | annee\_fin                           | frbroo:F18 pressoo:Y18 was ended through pressoo:Z7 Ending of Publication crm:P4 has time-span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | Remarque JBP: Saisie annecdotique dans PRELIB (5,7%). On ira chercher l'information par requête SPARQL fédérée sur data.bnf.fr ou data.idref.fr |
 
-</div>
-</div>
-
-<div class="db-table">
 
 ## [prelib\_sourcepersonne](https://crbc-dataset.huma-num.fr/prelib/prelib_sourcepersonne)
 
@@ -1156,9 +1071,6 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Remarque VA** : le CIDOC CRM comprend la propriété P70 documents qui pourrait convenir mais il n'est pas possible de l'utiliser pour frbroo:F2 Expression (branche parallèle).
 
-</div>
-
-<div class="db-table">
 
 ## [prelib\_typecollectif](https://crbc-dataset.huma-num.fr/prelib/prelib_typecollectif)
 
@@ -1173,10 +1085,6 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 | id                                   |           |       |
 | nom                                  | crm-sup:C9 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 
-</div>
-</div>
-
-<div class="db-table">
 
 ## [prelib\_typeoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_typeoeuvre)
 
@@ -1192,10 +1100,6 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 | intitule                             | crm-sup:C6 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | commentaire                          |           | Aucune donnée dans la base. |
 
-</div>
-</div>
-
-<div class="db-table">
 
 ## [prelib\_typerelationoeuvres](https://crbc-dataset.huma-num.fr/prelib/prelib_typerelationoeuvres)
 
@@ -1205,9 +1109,6 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Remarque VA** : Les valeurs de cette table définissent en fait la propriété qui relie deux expressions entre elles. Voir prelib_oeuvreoeuvre.
 
-</div>
-
-<div class="db-table">
 
 ## [prelib\_typerelationrevues](https://crbc-dataset.huma-num.fr/prelib/prelib_typerelationrevues)
 
@@ -1217,10 +1118,6 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Remarque VA** : ces relations sont modélisables en utilisant PRESSoo. Mais **question** : la table prelib_revuerevue qui appelle ces valeurs n'apparait pas dans la liste présente ; est-elle toujours utilisée dans la base ?
 
-</div>
-
-<div class="db-table">
-
 ## [prelib\_ville](https://crbc-dataset.huma-num.fr/prelib/prelib_ville)
 
 *id, nom, wikidata, idref, pays\_id, latitude, longitude*
@@ -1229,7 +1126,6 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
 
-<div class="alignment">
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -1240,13 +1136,4 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 | pays\_id                             | sdh:C13 crm:P46 forms part of **sdh:C13 Geographical Place** | L'alignement proposé fonctionne d'un point de vue purement physique et sans notion de temporalité. Mais dans le cas d'une notion de géographie humaine, il serait préférable d'utiliser une entité temporelle à la manière du [TyIn133 Rattachement de territoire](http://www.symogih.org/?q=type-of-information-record/133). |
 | latitude                             | sdh:C13 crm:P161 has spatial projection crm:E53 Place crm:P168 place is defined by **crm:E94 Space Primitive** crm:P2 has type "latitude" | On pourrait aussi concaténer latitude et longitude en un seul objet "Space Primitive". |
 | longitude                            | sdh:C13 crm:P161 has spatial projection crm:E53 Place crm:P168 place is defined by **crm:E94 Space Primitive** crm:P2 has type "longitude" | '' |
-
-</div>
-</div>
-
-</div>
-
-Powered by [Datasette](https://datasette.io/ "Datasette v0.57.1")· Query
-took 99.364ms · Data license: [Licence Ouverte
-version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf)
 
