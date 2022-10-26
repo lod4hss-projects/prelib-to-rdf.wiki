@@ -76,6 +76,8 @@ Language](https://ontome.net/class/365)
 
 **Réponse JBP** : forme rejetée = 1, forme retenue = 2
 
+**Remarque JBP** : Implémenté en RDF avec skos:prefLabel (forme retenue) et skos:altLabel (forme rejetée) et des language tags
+
 ## [prelib\_appellationpersonne](https://crbc-dataset.huma-num.fr/prelib/prelib_appellationpersonne)
 
 *id, appellation, alias, forme, langue\_id, personne\_id*
@@ -109,8 +111,7 @@ Language](https://ontome.net/class/365)
 <http://mshb.huma-num.fr/prelib/langue/1/> a <http://www.cidoc-crm.org/cidoc-crm/E56> .
  ```
 
-
-
+**Remarque JBP** : Implémenté en RDF avec skos:prefLabel (forme retenue) et skos:altLabel (forme rejetée) et des language tags
 
 
 ## [prelib\_batiment](https://crbc-dataset.huma-num.fr/prelib/prelib_batiment)
