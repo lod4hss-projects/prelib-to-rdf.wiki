@@ -1,12 +1,14 @@
-# Graphe créé ...
+# Graphe
+
+Créé le 2 novembre 2022, URI: https://dataforhumanities.org/sparql-endpoint/prelib-v1 
 
 
 # Requêtes SPARQL
 
 
 ```  sparql
-select ?class (count(*) as ?eff) 
-where {graph <https://dataforhumanities.org/sparql-endpoint/prelib-v1> {?s a ?class}}
-group by ?class
-order by desc(?eff)
+SELECT ?class (COUNT(*) AS ?eff) 
+WHERE {GRAPH <https://dataforhumanities.org/sparql-endpoint/prelib-v1> {?s a ?class}}
+GROUP BY ?class
+ORDER BY DESC(?eff)
 ´´´
