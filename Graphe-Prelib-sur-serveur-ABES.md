@@ -11,7 +11,7 @@ SELECT ?class (COUNT(*) AS ?eff)
 WHERE {GRAPH <https://dataforhumanities.org/sparql-endpoint/prelib-v1> {?s a ?class}}
 GROUP BY ?class
 ORDER BY DESC(?eff)
-´´´
+```
 
 
 
