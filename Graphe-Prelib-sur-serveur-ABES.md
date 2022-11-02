@@ -12,3 +12,6 @@ WHERE {GRAPH <https://dataforhumanities.org/sparql-endpoint/prelib-v1> {?s a ?cl
 GROUP BY ?class
 ORDER BY DESC(?eff)
 ´´´
+
+
+
