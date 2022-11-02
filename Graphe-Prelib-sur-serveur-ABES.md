@@ -1,6 +1,6 @@
 # Graphe
 
-Créé le 2 novembre 2022, URI: https://dataforhumanities.org/sparql-endpoint/prelib-v1 
+Version 1, créé le 2 novembre 2022, URI: https://dataforhumanities.org/sparql-endpoint/prelib-v1 à partir du fichier: 
 
 
 # Requêtes SPARQL
