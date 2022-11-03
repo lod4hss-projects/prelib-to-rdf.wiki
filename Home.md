@@ -1,2 +1,3 @@
 - [Alignement du modèle du projet Prelib](https://github.com/Semantic-Data-for-Humanities/prelib-to-rdf/wiki/Alignement-du-mod%C3%A8le-du-projet-Prelib)
 - [Tâches annexes](https://github.com/Semantic-Data-for-Humanities/prelib-to-rdf/wiki/T%C3%A2ches-annexes)
+- [Graphe Prelib sur le serveur ABES — Requêtes SPARQL](https://github.com/Semantic-Data-for-Humanities/prelib-to-rdf/wiki/Graphe-Prelib-sur-serveur-ABES)
