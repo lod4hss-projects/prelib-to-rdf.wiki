@@ -18,7 +18,6 @@ l’accès aux données déjà exploitables.
 Responsables de la base de données : Nelly Blanchard, Jean-Baptiste
 Pressac, Mannaig Thomas (CRBC)
 
-
 Data license: [Licence Ouverte
 version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf)
 
@@ -53,8 +52,11 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 
 39 rows
 
-- **Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
-- **Remarque JBP**: A vrai dire, les aires géographiques ne sont plus vraiment utilisées. Elles servaient notamment pour apporter des informations complémentaires à la ville de naissance et de décès des individus, les villes d'établissement des collectifs, mais ces informations peuvent être récupérées depuis Wikidata (département, région, pays dans lesquels la ville est située).**
+**Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
+
+**Remarque JBP**: A vrai dire, les aires géographiques ne sont plus vraiment utilisées. Elles servaient notamment pour apporter des informations complémentaires à la ville de naissance et de décès des individus, les villes d'établissement des collectifs, mais ces informations peuvent être récupérées depuis Wikidata (département, région, pays dans lesquels la ville est située).**
+
+**Mapping RDF** : ne sera pas implémenté car peu utilisé
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -78,14 +80,15 @@ Language](https://ontome.net/class/365)
 
 **Remarque JBP** : Implémenté en RDF avec skos:prefLabel (forme retenue) et skos:altLabel (forme rejetée) et des language tags
 
+**Mapping RDF** : à faire
+
 ## [prelib\_appellationpersonne](https://crbc-dataset.huma-num.fr/prelib/prelib_appellationpersonne)
 
 *id, appellation, alias, forme, langue\_id, personne\_id*
 
 3,425 rows
 
-**Alignement proposé** : [sdh:C11 Appellation in a
-Language](https://ontome.net/class/365)
+**Alignement proposé** : [sdh:C11 Appellation in a Language](https://ontome.net/class/365)
 
 **Question VA** : Idem, à quoi correspond le champ "forme" ?
 
@@ -113,6 +116,7 @@ Language](https://ontome.net/class/365)
 
 **Remarque JBP** : Implémenté en RDF avec skos:prefLabel (forme retenue) et skos:altLabel (forme rejetée) et des language tags
 
+**Mapping RDF** : fait
 
 ## [prelib\_batiment](https://crbc-dataset.huma-num.fr/prelib/prelib_batiment)
 
@@ -122,6 +126,8 @@ ville\_id*
 15 rows
 
 **Alignement proposé** : [sdh:C17 Construction](https://ontome.net/class/441)
+
+**Mapping RDF** : à faire
 
 
 
@@ -136,24 +142,23 @@ ville\_id*
 | ville\_id                      | sdh:C17 sdh:P17 has location sdh:C15 Geographical Location of a Physical Thing [entité temporelle] sdh:P15 is relative to **sdh:C13 Geographical Place** [id prelib_ville] sdh:P20 has geographical place type "Ville" | |
 
 
-
-
-
 ## [prelib\_collaborerevue](https://crbc-dataset.huma-num.fr/prelib/prelib_collaborerevue)
 
 *id, fonction\_id, personne\_id, revue\_id*
 
 1,339 rows
 
-  - Une revue est un collectif de personnes (crm:E74 Group) éditant une
-    revue entendue au sens de collection de livraisons (ou numéros)
-    – frbr:F18 Serial Work
-  - **Question**: faut-il entendre cette collaboration comme une
+  Une revue est un collectif de personnes (crm:E74 Group) éditant une revue entendue au sens de collection de livraisons (ou numéros) (frbr:F18 Serial Work)
+  
+  **Question** : faut-il entendre cette collaboration comme une
     appartenance, avec un rôle, ou comme une activité (phase) ? 
-  - **Réponse**: Quand on affiche [le contenu de la table avec une facette sur les fonctions](https://crbc-dataset.huma-num.fr/prelib/prelib_collaborerevue?_facet=fonction_id), on obtient 72% de *contributeurs* (auquel on aurait pu rajouter *écrivain*, *traducteur*, *illustrateur*). Dans ce cas, c'est plus une activité. PRELIB a été confronté ici à la difficulté de la saisie de collaborations ponctuelles par des "écrivains" dont une ou plusieurs œuvres "littéraires" ou non sont publiées dans une revue. "écrivains" qui ne font pas forcément partie de la revue (il ne font pas forcément partie du comité de rédaction, par exemple). Dans ce cas, la saisie de cette "collaboration" aurait dû idéalement passer par la saisie des œuvres publiées par la personne dans la revue puis par des saisies dans prelib_paraitdans pour lier les œuvres aux revues. Parmi les 28% de cas restants, *directeur*, *membre du comité de rédaction*, *journaliste*, etc. on peut peut-être plus parler d'une "appartenance" avec un rôle et surtout, un début et une fin. Et là encore, on aurait dû/pu saisir l'information dans prelib_profession (dont le nom aurait pu être renommé en prelib_activites) qui permet de lier des individus à des collectifs. Petite remarque sur les noms des tables et leurs attributs : au fur et à mesure de l'évolution du projet, le contenu des tables a pu évoluer. Mais le nom des tables SQL étant transparentes pour les visiteurs de l'interface publique de PRELIB et le renommage des tables SQL supposant des modifications du code Python de l'application Django, les tables n'ont pas été encore renommées.
-  - [sdh-so:C1 Social Quality of an Actor](https://ontome.net/class/213)
+  
+  **Réponse** : Quand on affiche [le contenu de la table avec une facette sur les fonctions](https://crbc-dataset.huma-num.fr/prelib/prelib_collaborerevue?_facet=fonction_id), on obtient 72% de *contributeurs* (auquel on aurait pu rajouter *écrivain*, *traducteur*, *illustrateur*). Dans ce cas, c'est plus une activité. PRELIB a été confronté ici à la difficulté de la saisie de collaborations ponctuelles par des "écrivains" dont une ou plusieurs œuvres "littéraires" ou non sont publiées dans une revue. "écrivains" qui ne font pas forcément partie de la revue (il ne font pas forcément partie du comité de rédaction, par exemple). Dans ce cas, la saisie de cette "collaboration" aurait dû idéalement passer par la saisie des œuvres publiées par la personne dans la revue puis par des saisies dans prelib_paraitdans pour lier les œuvres aux revues. Parmi les 28% de cas restants, *directeur*, *membre du comité de rédaction*, *journaliste*, etc. on peut peut-être plus parler d'une "appartenance" avec un rôle et surtout, un début et une fin. Et là encore, on aurait dû/pu saisir l'information dans prelib_profession (dont le nom aurait pu être renommé en prelib_activites) qui permet de lier des individus à des collectifs. Petite remarque sur les noms des tables et leurs attributs : au fur et à mesure de l'évolution du projet, le contenu des tables a pu évoluer. Mais le nom des tables SQL étant transparentes pour les visiteurs de l'interface publique de PRELIB et le renommage des tables SQL supposant des modifications du code Python de l'application Django, les tables n'ont pas été encore renommées.
+  
+  [sdh-so:C1 Social Quality of an Actor](https://ontome.net/class/213)
     ?
-  - [sdh-so:C13 Social Actor Embodiment](https://ontome.net/class/697) ?
+  
+  [sdh-so:C13 Social Actor Embodiment](https://ontome.net/class/697) ?
 
 **Remarque VA 1** : la revue est entendue ici en tant que "groupe" qui est différent du concept utilisé dans la table prelib_revue. Pour faire les choses correctement, il faudrait :
 1. créer des groupes dans la table prelib_collectifs correspondant aux revues.
@@ -162,12 +167,9 @@ ville\_id*
 
 **Remarque VA 2** : comme tu l'indiques Jean-Baptiste, il serait préférable de séparer ce qui est de la publication d'une œuvre (écrivain... à déplacer dans prelib_paraitdans), d'une activité professionnelle (traducteur, responsable des ventes... à déplacer dans prelib_profession) et d'une collaboration (fondateur, mécène... à maintenir dans cette table).
 
-**Remarque VA & FB** : il parait plus pertinent d'utiliser C13 Social Role Embodiment en lui ajoutant une propriété "in relation to" liant l'embodiment au groupe auprès duquel ce rôle est exercé. Cela permettra de définir à la fois les collaborations formelles comme "administrateur" et celles moins formelles comme "mécène" qui devra être définie en relation avec le groupe. Un C12 Social Role est une fonction institutionnelle clairement définie comme "évêque de Milan".
-Dans C13 Social Role Embodiment, dans les cas où on utilise une Social quality, avec la propriété héritée sdh-so:P14, c'est le fait d'associer un groupe avec la relation "in relation to" qui transforme la temporalité en social role [NB : à ajouter à la scope note de C13].
+**Remarque VA & FB** : il parait plus pertinent d'utiliser C13 Social Role Embodiment en lui ajoutant une propriété "in relation to" liant l'embodiment au groupe auprès duquel ce rôle est exercé. Cela permettra de définir à la fois les collaborations formelles comme "administrateur" et celles moins formelles comme "mécène" qui devra être définie en relation avec le groupe. Un C12 Social Role est une fonction institutionnelle clairement définie comme "évêque de Milan". Dans C13 Social Role Embodiment, dans les cas où on utilise une Social quality, avec la propriété héritée sdh-so:P14, c'est le fait d'associer un groupe avec la relation "in relation to" qui transforme la temporalité en social role [NB : à ajouter à la scope note de C13]. 
 
-
-
-
+**Mapping RDF** : à faire (vir les propositions d'alignement de prelib_fonctioncollaborerevue). Cependant, pourquoi créer deux ressources distinctes pour chaque revue : une ressource instance de crm:E74 Group et une autre instance de frbr:F18 Serial Work ?
 
 ## [prelib\_collectif](https://crbc-dataset.huma-num.fr/prelib/prelib_collectif)
 
@@ -176,9 +178,9 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 800 rows
 
-- **Alignement proposé** : [crm:E74 Group](https://ontome.net/class/68)
+**Alignement proposé** : [crm:E74 Group](https://ontome.net/class/68)
 
-
+**Mapping RDF** : fait
 
 | Original            | Alignment                                                            | Notes                                                                                                     |
 | ------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
@@ -193,12 +195,6 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | isni                | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI **crm:E42 Identifier** | ex : ISN:0000000121752525 |
 | viaf                | owl:sameAs ou sdh:E74 crm-sup:P20 same as URI **crm:E42 Identifier** | ex : https://viaf.org/viaf/143987753/ |
 
-
-
-
-
-
-
 ## [prelib\_collectifecritoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_collectifecritoeuvre)
 
 *id, date\_ecriture, collectif\_id, fonction\_id, oeuvre\_id*
@@ -206,11 +202,14 @@ wikidata, ark\_bnf, idref, isni, viaf*
 7 rows
 
 **Question** : pas clair le sens au vu des données.
+
 **Question VA** : est-ce que cela correspond à prelib_ecritoeuvre pour les groupes ? les "œuvres" écrites par un collectif ?
+
 **Réponse JBP** : Oui, il s'agit de collectifs ayant écrit (ou plutôt contribué car les tables MySQL prelib_ecritoeuvre auraient pu s'appeller prelib_contribueoeuvre) à une ou plusieurs oeuvres.
 
-- **Alignement proposé** : [frbroo:F28 Expression Creation](https://ontome.net/class/244) [cf. prelib_ecritoeuvre]
+**Alignement proposé** : [frbroo:F28 Expression Creation](https://ontome.net/class/244) [cf. prelib_ecritoeuvre]
 
+**Mapping RDF** : à faire (la source a déjà été écrite dans le fichier YARRRML)
 
 
 | Original                             | Alignment | Notes |
@@ -221,11 +220,6 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | fonction\_id                         |           | Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon. |
 | oeuvre\_id                           | frbroo:F28 frbroo:R17 created **frbroo:F2 Expression** | |
 
-
-
-
-
-
 ## [prelib\_departement](https://crbc-dataset.huma-num.fr/prelib/prelib_departement)
 
 *id, nom, wikidata*
@@ -234,6 +228,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 **Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
 
+**Mapping RDF**: ne sera pas implémenté car peu utilisé
 
 
 | Original                             | Alignment | Notes |
@@ -241,10 +236,6 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | id                                   |           |       |
 | nom                                  | sdh:C13 crm:P1 is identified by **crm:E41 Appellation** | ou utilisation de sdh:C11 Appellation in a Language si besoin de la langue et de la temporalité ou simplement rdfs:label |
 | wikidata                             | sdh:C13 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q3349    |
-
-
-
-
 
 
 ## [prelib\_deplacement](https://crbc-dataset.huma-num.fr/prelib/prelib_deplacement)
@@ -258,10 +249,9 @@ Thing](https://ontome.net/class/212)
 
 _Voir avec prelib_faitundeplacement_
 
-**Question**:il faudra créer les lieux
-**Réponse**: OK, c'est noté
+**Question**: il faudra créer les lieux
 
-
+**Mapping RDF** : ne sera pas implémenté car suppose de modifier la base de données relationnelle et parce que peu utilisé (90 déplacements saisis)
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -273,11 +263,6 @@ _Voir avec prelib_faitundeplacement_
 | annee\_fin                           | ' ' | ' ' |
 
 
-
-
-
-
-
 ## [prelib\_ecritoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_ecritoeuvre)
 
 *id, date\_ecriture, fonction\_id, oeuvre\_id, personne\_id*
@@ -286,6 +271,7 @@ _Voir avec prelib_faitundeplacement_
 
 **Alignement proposé** : [frbroo:F28 Expression Creation](https://ontome.net/class/244)
 
+**Mapping RDF** : fait
 
 
 | Original            | Alignement                                                           | Notes |
@@ -295,9 +281,6 @@ _Voir avec prelib_faitundeplacement_
 |fonction_id          |                                                                      | Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon. Remarque JBP: Pour utiliser P14.1 (une [propriété de propriété](https://cidoc-crm.org/html/cidoc_crm_v7.1.1.html#tableOfPropertiesOfProperties)), il faudrait réifier le triplet de prédicat crm:P14 carried out by (suggéré dans la ligne en dessous), ce qui va avoir pour effet de risque de complexifier les requêtes SPARQL (voir le principe de la réification dans la recommandation du W3C [RDF 1.1 Semantics](https://www.w3.org/TR/rdf11-mt/#reification) et cet exemple sur stckoverflow *[Simple example of reification in RDF](https://stackoverflow.com/questions/1312741/simple-example-of-reification-in-rdf)*). FRBRoo est peut-être adapté si tout ce qui constitue une édition (ex. pour une bande dessinée, les illustrations et le scénario) est exprimé sous forme de de F2 Work, auquel cas il n'y a pas pour la bande dessinée une personne ayant le rôle d'illustrateur et une autre ayant le rôle de scénariste mais l'auteur de l'oeuvre que constitue les illustrations et l'auteur de l'oeuvre que constitue le scénario. Dans le cas de PRELIB, les ontologies de data.bnf.fr seraient peut-être mieux adaptées. En attendant que cette question soit tranchée, je propose de suivre l'exemple proposé dans le document *[How to model Roles in the CIDOC‐CRM RDF encoding](https://cidoc-crm.org/sites/default/files/Roles.pdf)* et de saisir le rôle dans une simple [P3 has note](https://ontome.net/ontology/p3) de [frbroo:F28 Expression Creation](https://ontome.net/class/244).|
 |oeuvre_id            | F28 frbroo:R17 created **frbroo:F2 Expression**                      ||
 |personne_id          | F28 crm:P14 carried out by **crm:E21 Person**                         ||
-
-
-
 
 
 ## [prelib\_editeoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_editeoeuvre)
@@ -310,6 +293,7 @@ _Voir avec prelib_faitundeplacement_
 
 **Remarque VA** : C1 Expression Publication Event est une entité temporelle cf. prelib_edition:annee\_publication.
 
+**Mapping RDF** : à faire (la source a été écrite dans le fichier YARRRML)
 
 
 | Original                             | Alignment | Notes |
@@ -318,11 +302,6 @@ _Voir avec prelib_faitundeplacement_
 | edition\_id                          | sdh-int:C1 sdh-int:P2 created manifestation **frbroo:F3 Manifestation Product Type** | |
 | collectif\_id                        | sdh-int:C1 crm:P14 carried out by **crm:E74 Group** | "The publisher or printer (person or group) are associated using the inherited crm:P14 carried out by property. If one wishes to express more precise roles for the editors, one can use the sdh-so:C15 Participation class providing specific social qualities or roles to the actors." | |
 
-
-
-
-
-
 ## [prelib\_editerevue](https://crbc-dataset.huma-num.fr/prelib/prelib_editerevue)
 
 *id, revue\_id, collectif\_id*
@@ -330,25 +309,20 @@ _Voir avec prelib_faitundeplacement_
 29 rows
 
 **Alignement proposé** : [frbroo:F30 Publication Event](https://ontome.net/class/246)
+
 **Remarque VA->FB** : on pourrait utiliser sdh-int:C1 Expression Publication Event si sdh-int:C1 subClassOf frbroo:F30.
 
 **Remarque VA** : F30 est considéré ici comme étant l'entité temporelle durant laquelle une revue est publiée. Comme il est possible qu'une revue soit éditée par plusieurs éditeurs successifs, il est important d'intégrer les bornes temporelles cf. prelib_revue. Si ces bornes sont différentes des années de début et des années de fin (Z6 subClassOf F30), prévoir d'ajouter une temporalité spécifique.
 
-_Voir aussi prelib_editoeuvre_
+**Mapping RDF** : fait (mais sans implémenter des informations temporelles car la table prelib_editerevue n'en comtient pas. Seule la table prelib_revue a des colonnes *annee_debut* et *annee_fin* et comme le fait remarquer Vincent, ces dates ne peuvent être utilisées pour exprimer la période durant laquelle un éditeur a édité la revue car celle-ci a pu connaitre plusieurs éditeurs).
 
-
+frbr:F18 Serial Work
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
 | revue\_id                            | frbroo:F30 frbroo:R23 created a realisation of **frbroo:F28 Serial Work** | |
 | collectif\_id                        | frbroo:F30 crm:P14 carried out by **crm:E74 Group** | |
-
-
-
-
-
-
 
 ## [prelib\_edition](https://crbc-dataset.huma-num.fr/prelib/prelib_edition)
 
@@ -359,7 +333,7 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Alignement proposé** : [frbroo:F3 Manifestation Product Type](https://ontome.net/class/219)
 
-
+**Mapping RDF** : fait
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -374,11 +348,6 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 | ark\_bnf                             | frbroo:F3 crm-sup:P20 same as URI **crm:E42 Identifier** | E42 Identifier doit être une URI, ex : ark:/12148/cb342970464                 | |
 
 
-
-
-
-
-
 ## [prelib\_editiongraphie](https://crbc-dataset.huma-num.fr/prelib/prelib_editiongraphie)
 
 *id, edition\_id, graphie\_id*
@@ -387,9 +356,9 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Remarque VA** : la graphie fait partie des caractéristiques de l'expression au même titre que la langue, elle devrait donc être reliée à _prelib_oeuvre_ et non à _edition_.
 
+**Remarque JBP** : Dans le cas du breton, une oeuvre peut avoir été écrite dans une graphie et être publiée dans une autre. Ce choix peut donc relever de l'éditeur.
 
-
-
+**Mapping RDF** : on met de côté pour l'instant
 
 ## [prelib\_editionprix](https://crbc-dataset.huma-num.fr/prelib/prelib_editionprix)
 
@@ -401,9 +370,9 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Remarque VA** : en effet, un grand raccourci ;-) Cela risque d'être compliqué de faire simple. Si on souhaite développer, je proposerai bien [sdh-so:C29 Legal Quality Acquisition by an Actor](https://ontome.net/class/213).
 
+**Remarque JBP** : Il ne s'agit pas d'un raccourci. Un prix littéraire est attribué à une personne, certes, mais pour une oeuvre donnée.
 
-
-
+**Mapping RDF** : on met de côté pour l'instant
 
 ## [prelib\_estdedicacea](https://crbc-dataset.huma-num.fr/prelib/prelib_estdedicacea)
 
@@ -415,6 +384,7 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Alignement proposé** : [frbroo:F23 Expression Fragment](https://ontome.net/class/239), probablement avec le type "Dédicace".
 
+**Mapping RDF** : à faire
 
 
 | Original            | Alignement                                                           | Notes |
@@ -422,11 +392,6 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 | id                  |                                                                      ||
 |oeuvre\_id            | frbroo:F23 frbroo:R15 is fragment of **frbroo:F2 Expression**        ||
 |personne\_id          | frbroo:F23 crm:P129 is about **crm:E21 Person**                      | Cette propriété est très générique, on pourrait aussi utiliser crm:P67 refers to ou créer une propriété spécifique. |
-
-
-
-
-
 
 ## [prelib\_estdedicaceacollectif](https://crbc-dataset.huma-num.fr/prelib/prelib_estdedicaceacollectif)
 
@@ -436,6 +401,7 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Alignement proposé** : [frbroo:F23 Expression Fragment](https://ontome.net/class/239), probablement avec le type "Dédicace".
 
+**Mapping RDF** : à faire
 
 
 | Original            | Alignement                                                           | Notes |
@@ -443,11 +409,6 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 | id                  |                                                                      ||
 |oeuvre\_id            | frbroo:F23 frbroo:R15 is fragment of **frbroo:F2 Expression**        ||
 |collectif\_id          | frbroo:F23 crm:P129 is about **crm:E74 Group**                      | Cette propriété est très générique, on pourrait aussi utiliser crm:P67 refers to ou créer une propriété spécifique. |
-
-
-
-
-
 
 
 ## [prelib\_etudes](https://crbc-dataset.huma-num.fr/prelib/prelib_etudes)
@@ -462,9 +423,7 @@ ville\_id, departement\_id, pays\_id, aire\_geographique\_id*
 
 **Remarque VA** : classe en cours de modélisation, voir avec FB.
 
-
-
-
+**Mapping RDF** : à faire
 
 ## [prelib\_faitundeplacement](https://crbc-dataset.huma-num.fr/prelib/prelib_faitundeplacement)
 
@@ -477,6 +436,7 @@ Thing](https://ontome.net/class/212)
 
 **Proposition VA** : fusionner faitundeplacement et deplacement
 
+**Mapping RDF** : ne sera pas implémenté car suppose de modifier la base de données relationnelle (voir prelib_deplacement) et parce que peu utilisé (90 déplacements saisis)
 
 
 | Original            | Alignement                                                           | Notes |
@@ -484,12 +444,6 @@ Thing](https://ontome.net/class/212)
 | id                  |                                                                      ||
 | deplacement\_id     | | Permet de faire les liens avec les champs de la table deplacement |
 | personne\_id        | sdh:C15 sdh:P17 is location of **crm:E18 Physical Thing** [id prelib_personne] | |
-
-
-
-
-
-
 
 ## [prelib\_fonctioncollaborerevue](https://crbc-dataset.huma-num.fr/prelib/prelib_fonctioncollaborerevue)
 
@@ -499,16 +453,13 @@ Thing](https://ontome.net/class/212)
 
 **Alignement proposé**: [sdh-so:C7 Occupation](https://ontome.net/class/636)
 
+**Mapping RDF** : à faire, à travers le mapping de prelib_collaborerevue
 
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      |                          |
 | nom                 | sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation**| ou simplement rdfs:label |
-
-
-
-
 
 
 ## [prelib\_fonctionecritoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_fonctionecritoeuvre)
@@ -519,6 +470,7 @@ Thing](https://ontome.net/class/212)
 
 **Alignement proposé**: [sdh-so:C7 Occupation](https://ontome.net/class/636)
 
+**Mapping RDF** : à faire, à travers le mapping de prelib_ecritoeuvre et prelib_collectifecritoeuvre
 
 
 | Original            | Alignement                                                           | Notes                    |
@@ -526,10 +478,6 @@ Thing](https://ontome.net/class/212)
 | id                  |                                                                      |                          |
 | nom                 | sdh-so:C7 crm:P1 is identified by **crm:E41 Appellation** | ou simplement rdfs:label |
 | code\_idref         | sdh-so:C7 crm:P48 has preferred identifier **crm:E42 Identifier** crm:P2 has type "Code de fonction du SUDOC" | Correspond à http://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesFonctions.htm |
-
-
-
-
 
 
 ## [prelib\_graphie](https://crbc-dataset.huma-num.fr/prelib/prelib_graphie)
@@ -540,9 +488,7 @@ Thing](https://ontome.net/class/212)
 
 **Remarque VA** : Pas facile de trouver la classe adéquate. Ce n'est pas une langue (crm:E56) mais l'écriture d'une langue... C'est néanmoins assez proche, je pense qu'on pourrait malgré tout utiliser cette classe.
 
-
-
-
+**Mapping RDF** : voir prelib_editiongraphie
 
 ## [prelib\_langue](https://crbc-dataset.huma-num.fr/prelib/prelib_langue)
 
@@ -551,6 +497,8 @@ Thing](https://ontome.net/class/212)
 31 rows
 
 **Alignement proposé**: [crm:E56 Language](https://ontome.net/class/54)
+
+**Mapping RDF** : Cette table ne sera pas mappée telle quelle mais le code ISO sera utilisé pour les language tags de littéraux (ex. crm:P72_has_language pour la langue d'une oeuvre, crm-sup:P21_has_value pour l'appellatio d'une personne ou d'un collectif)
 
 
 
@@ -562,10 +510,6 @@ Thing](https://ontome.net/class/212)
 | wikidata            | crm:E56 crm-sup:P20 same as URI **crm:E42 Identifier**               | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q37300 |    
 
 
-
-
-
-
 ## [prelib\_manuscrit](https://crbc-dataset.huma-num.fr/prelib/prelib_manuscrit)
 
 *id, titre*
@@ -574,16 +518,12 @@ Thing](https://ontome.net/class/212)
 
 **Alignement proposé**: [frbroo:F4 Manifestation Singleton](https://ontome.net/class/220)
 
-
+**Mapping RDF** : Il n'y a que 4 manuscrits enregistrés dans PRELIB, trop peu pour que cela vaille la peine d'être implémenté.
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      |                          |
 | titre               | frbroo:F4 crm:P102 has title **crm:E35 Title**                       |                          |
-
-
-
-
 
 
 ## [prelib\_manuscritcollectif](https://crbc-dataset.huma-num.fr/prelib/prelib_manuscritcollectif)
@@ -596,9 +536,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Remarque VA** : Manque une classe "Possession" dans SDHSS qui pourrait s'inspirer (ou reprendre) [ZE8 Ownership Status](https://ontome.net/class/746).
 
-
-
-
+**Mapping RDF** : Voir prelib_manuscrit
 
 ## [prelib\_manuscritoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_manuscritoeuvre)
 
@@ -612,8 +550,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Réponse JBP** : jour, mois, année correspondent au jour, mois année d'écriture indiquée sur le manuscrit (par exemple, la date du jour dans un journal intime)
 
-
-
+**Mapping RDF** : Voir prelib_manuscrit
 
 
 ## [prelib\_oeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvre)
@@ -622,12 +559,15 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 4,157 rows
 
-**Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)<br>
-**Question** : pour lier la langue à l'expression, les recommandations du FRBR sont d'instancier les objets à la fois à F2 Expression et à E33 Linguistic Object, ces deux classes étant des E73 Information Object.<br>
-**Question JBP**: Pour les personnes et les collectifs, c'est l'URI de la ressource sur IdRef qui a été retenue. Mais quid des oeuvres ?<br>
+**Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)
+
+**Question** : pour lier la langue à l'expression, les recommandations du FRBR sont d'instancier les objets à la fois à F2 Expression et à E33 Linguistic Object, ces deux classes étant des E73 Information Object.
+
+**Question JBP**: Pour les personnes et les collectifs, c'est l'URI de la ressource sur IdRef qui a été retenue. Mais quid des oeuvres ?
+
 **Réponse VA** : l'id utilisé par le SUDOC renvoie à l'édition et non à l'œuvre (en fait expression ici). Il faudra demander à François.
 
-
+**Mapping RDF** : fait
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -636,10 +576,6 @@ mois\_debut\_detention, mois\_fin\_detention*
 | descriptif          | frbroo:F2 crm:P3 has note **crm:E62 String**                         | Beaucoup de descriptifs sont en fait des types. |
 | wikidata            | frbroo:F2 crm-sup:P20 same as URI **crm:E42 Identifier**             | E42 Identifier doit être une URI, ex : https://www.wikidata.org/wiki/Q7763577 |
 | ark\_bnf            | frbroo:F2 crm-sup:P20 same as URI **crm:E42 Identifier**             | E42 Identifier doit être une URI, ex : https://catalogue.bnf.fr/ark:/12148/cb12456874c |
-
-
-
-
 
 
 ## [prelib\_oeuvre\_langue](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvre_langue)
@@ -658,11 +594,8 @@ mois\_debut\_detention, mois\_fin\_detention*
 |                     | crm:E33 **crm:P72 has language** crm:E56                             ||
 
 **Question** : Quelle différence avec la table prelib_oeuvrelangue ?
-**Réponse**: Il y a dû avoir un problème à l'export de la base car la table prelib_oeuvre_langue n'existe pas.
 
-
-
-
+**Réponse JBP**: Il y a dû avoir un problème à l'export de la base car la table prelib_oeuvre_langue n'existe pas.
 
 ## [prelib\_oeuvre\_types](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvre_types)
 
@@ -672,7 +605,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Alignement proposé**: [crm-sup:P4 has expression type](https://ontome.net/property/1214)
 
-
+**Mapping RDF** : à faire
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -680,11 +613,6 @@ mois\_debut\_detention, mois\_fin\_detention*
 | oeuvre\_id          | **frbroo:F2 Expression**                                             |                          |
 | typeoeuvre\_id      | **crm-sup:C6 Expression Type**                                       |                          |
 |                     | frbroo:F2 Expression crm-sup:P4 has expression type crm-sup:Expression Type |                   |
-
-
-
-
-
 
 ## [prelib\_oeuvreedition](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvreedition)
 
@@ -711,10 +639,12 @@ mois\_debut\_detention, mois\_fin\_detention*
 4,367 rows
 
 **Question** : Quelle différence avec la table prelib_oeuvre_langue ?
-**Réponse**: Il y a dû avoir un problème à l'export de la base car la table prelib_oeuvre_langue n'existe pas.
+
+**Réponse JBP**: Il y a dû avoir un problème à l'export de la base car la table prelib_oeuvre_langue n'existe pas.
 
 _Voir prelib_oeuvrelangue_
 
+**Mapping RDF** : fait
 
 ## [prelib\_oeuvreoeuvre](https://crbc-dataset.huma-num.fr/prelib/prelib_oeuvreoeuvre)
 
