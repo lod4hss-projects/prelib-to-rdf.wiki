@@ -356,7 +356,7 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Remarque VA** : la graphie fait partie des caractéristiques de l'expression au même titre que la langue, elle devrait donc être reliée à _prelib_oeuvre_ et non à _edition_.
 
-**Remarque JBP** : Dans le cas du breton, une oeuvre peut avoir été écrite dans une graphie et être publiée dans une autre. Ce choix peut donc relever de l'éditeur.
+**Remarque JBP** : Dans le cas du breton, une oeuvre peut avoir été écrite dans une graphie et être publiée dans une autre. Ce choix peut donc relever de l'éditeur. La graphie est peut-être donc à associer avec frbroo:F24 Publication Expression de prelib_oeuvreedition.
 
 **Mapping RDF** : on met de côté pour l'instant
 
@@ -620,9 +620,11 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 2,675 rows
 
-**Alignement proposé**: [frbroo:F24 Publication Expression](https://ontome.net/property/240)
+**Alignement proposé**: [frbroo:F24 Publication Expression](https://ontome.net/ontology/c240)
 
 **Remarque VA** : F24 correspond à l'intégralité de l'expression contenue dans la publication (y compris le paratexte). On pourrait imaginer une propriété "raccourci" associant directement la publication aux expressions des œuvres qu'elle contient.
+
+**Mapping RDF** : fait
 
 
 | Original            | Alignement                                                           | Notes                    |
@@ -655,6 +657,8 @@ type\_relation\_oeuvres\_id*
 
 **Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)
 
+**Mapping RDF** : à faire en se limitant aux traductions
+
 
 | Original                   | Alignement                            | Notes |
 | -------------------------- | ------------------------------------- | ------------------------ |
@@ -673,6 +677,10 @@ type\_relation\_oeuvres\_id*
 3 rows
 
 **Remarque VA** : est-ce une scorie avant l'utilisation de prelib_editionprix ?
+
+**Réponse JBP** : Je ne sais plus pourquoi on avait considéré qu'un prix pouvait être attribué soit à une édition (prelib_editionprix), soit à une oeuvre (prelib_oeuvreprix)...
+
+**Mapping RDF** : on met de côté pour l'instant
 
 ## [prelib\_paraitdans](https://crbc-dataset.huma-num.fr/prelib/prelib_paraitdans)
 
@@ -716,6 +724,8 @@ frbroo:F22 Self-Contained Expression _frbroo:P106 is composed of_ frbroo:F2 Expr
 
 **Alignement proposé** : [frbroo:F24 Publication Expression](https://ontome.net/class/240)
 
+**Mapping RDF** : à faire en utilisant crm:P3 has note pour les valeurs des frbroo:F23 Expression Fragment (date de parution, numéro de la revue, etc.)
+
 
 | Original                   | Alignement                            | Notes |
 | -------------------------- | ------------------------------------- | ------------------------ |
@@ -736,7 +746,9 @@ iso3166\_alpha\_4*
 
 36 rows
 
-- **Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
+**Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
+
+**Mapping RDF** : le pays peut se déduire de la ville à partir des données de Geonames, cette information ne sera pas traduite en RDF
 
 
 | Original                             | Alignment | Notes |
@@ -763,7 +775,9 @@ ville\_naissance\_id*
 
 2,365 rows
 
-- **Alignement proposé** : [crm:E21 Person](https://ontome.net/class/21)
+**Alignement proposé** : [crm:E21 Person](https://ontome.net/class/21)
+
+**Mapping RDF** : fait pour l'essentiel
 
 
 | Original                             | Alignment | Notes |
@@ -807,7 +821,9 @@ ville\_naissance\_id*
 
 21 rows
 
-- **Alignement proposé** : [sdh-so:C2 Social Quality](https://ontome.net/class/444) ou mieux, sous-classe spécifique Cxx Award (pour toute distinction matérielle : prix, récompense, médaille - à voir si on y ajoute les diplômes et les distinctions non matérielles comme un titre de noblesse).
+**Alignement proposé** : [sdh-so:C2 Social Quality](https://ontome.net/class/444) ou mieux, sous-classe spécifique Cxx Award (pour toute distinction matérielle : prix, récompense, médaille - à voir si on y ajoute les diplômes et les distinctions non matérielles comme un titre de noblesse).
+
+**Mapping RDF** : voir remarque pour prelib_editionprix
 
 
 
@@ -824,8 +840,9 @@ ville\_naissance\_id*
 
 **Remarque VA** : il nous manque une classe (entité temporelle) permettant de définir cette relation. Cf. la classe "[TyIn154 Capacité à conférer une qualité](http://ontome.net/class/122)" de symogih.org. On va s'en occuper ;-)
 
-21 rows
+**Mapping RDF** : voir remarque pour prelib_editionprix
 
+21 rows
 
 ## [prelib\_profession](https://crbc-dataset.huma-num.fr/prelib/prelib_profession)
 
@@ -838,12 +855,12 @@ type\_groupe\_id*
 
 **Alignement proposé** : [sdh-so:C8 Occupation (Temporal Entity)](https://ontome.net/class/637)
 
-
+**Mapping RDF** : en cours
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
 | id                                   |           |       |
-| intitule                             | sdh-so:C8 sdh-so:P5 is about **sdh-so:C7 Occupation** | "intitule" et "qualite_id" sont soit tous les deux renseignés, soit l'un, soit l'autre. Il faudrait corriger les données : qualite_id deviendrait l'occupation (vocabulaire contrôlé) et intitule deviendrait l'occupation selon la source. |
+| intitule                             | sdh-so:C8 sdh-so:P5 is about **sdh-so:C7 Occupation** | "intitule" et "qualite_id" sont soit tous les deux renseignés, soit l'un, soit l'autre. Il faudrait corriger les données : qualite_id deviendrait l'occupation (vocabulaire contrôlé) et intitule deviendrait l'occupation selon la source. **Remarque JBP** : Saisi le 10 mai 2022 les qualite_id manquants. |
 | qualite_id                           | sdh-so:C8 sdh-so:P5 is about **sdh-so:C7 Occupation** | |
 | employeur                            | sdh-so:C8 sdh-so:P7 on behalf of **crm:E39 Actor** | |
 | date\_debut                          | sdh-so:C8 crm:P4 has time-span crm:E52 Time-Span crm:P82a begin of the begin **crm:E61 Time Primitive** | |
@@ -871,6 +888,7 @@ type\_groupe\_id*
 
 **Alignement proposé** : [sdh-so:C7 Occupation](https://ontome.net/class/636)
 
+**Mapping RDF** : en cours
 
 
 | Original                             | Alignment | Notes |
