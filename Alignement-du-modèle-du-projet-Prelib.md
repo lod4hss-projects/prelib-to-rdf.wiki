@@ -823,9 +823,7 @@ ville\_naissance\_id*
 
 **Alignement proposé** : [sdh-so:C2 Social Quality](https://ontome.net/class/444) ou mieux, sous-classe spécifique Cxx Award (pour toute distinction matérielle : prix, récompense, médaille - à voir si on y ajoute les diplômes et les distinctions non matérielles comme un titre de noblesse).
 
-**Mapping RDF** : voir remarque pour prelib_editionprix
-
-
+**Mapping RDF** : à faire (pour utilisation avec prelib_recipiendaireprix)
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -905,7 +903,11 @@ type\_groupe\_id*
 
 **Remarque VA** : cette table comprend à la fois des types de relations symétriques comme "ami" que des relations asymétriques comme "directeur de thèse / doctorant". Mais rien ne les distingue vraiment dans les données malgré la présence d'un champ "inverse" dans la table. Il faudrait corriger les données pour permettre l'identification des deux types de relations. Je propose que les relations symétriques n'aient aucune valeur renseignée dans le champ "inverse" et que les relations symétriques aient la valeur "source -> cible" dans le champ "nom" et la valeur "cible -> source" dans le champ "inverse".
 
+**Remarque JBP** : Je n'arrive pas à comprendre l'intérêt pour la création des triplets de la modification de la base que tu proposes, Vincent. Pour info, j'ai prévu de modifier PRELIB pour fusionner les relations genrées (fils et fille -> fils/fille, père et mère -> père/mère) puis de créer avec des requêtes SQL les relations inverses (qu'elles soient symétriques ou asymétriques). 
+
 **Alignement proposé** : [sdh-so:C4 Social Relation Type](https://ontome.net/class/112)
+
+**Mapping RDF** : à faire (avec prelib_relationinterpersonnelle)
 
 
 | Original                             | Alignment | Notes |
@@ -924,6 +926,8 @@ type\_groupe\_id*
 
 **Alignement proposé** : [sdh-so:C1 Social Quality of an Actor](https://ontome.net/class/213) ou mieux, sous-classe spécifique Cxx Award Holder (pour tout détenteur d'une distinction matérielle : prix, récompense, médaille - à voir si on y ajoute les diplômes et les distinctions non matérielles comme un titre de noblesse), cf. prelib_prix.
 
+**Mapping RDF** : à faire (avec prelib_prix)
+
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -931,7 +935,6 @@ type\_groupe\_id*
 | annee                                | sdh-so:C1 crm:P4 has time span crm:E52 Time Span crm:P82 at some time within **crm:E61 Time Primitive** | |
 | personne\_id                         | sdh-so:C1 sdh-so:P13 pertains to **crm:E21 Person** | |
 | prix\_id                             | sdh-so:C1 sdh-so:P14 has social quality **sdh-so:C2 Social Quality** | |
-
 
 ## [prelib\_relationinterpersonnelle](https://crbc-dataset.huma-num.fr/prelib/prelib_relationinterpersonnelle)
 
@@ -945,6 +948,7 @@ annee\_fin\_relation, personne\_id, qualite\_relation\_id, relation\_id*
 
 **Alignement proposé** : [sdh-so:C3 Social Relationship](https://ontome.net/class/334)
 
+**Mapping RDF** : à faire (avec prelib_qualiterelation)
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -959,7 +963,6 @@ annee\_fin\_relation, personne\_id, qualite\_relation\_id, relation\_id*
 | qualite\_relation                    | sdh-so:C3 sdh-so:has relationship type **sdh-so:C4 Social Relationship Type** | cf. prelib_qualite_relation |
 | relation\_id                         | sdh-so:C3 sdh-so:P17 has relationship source **crm:E21 Person** | |
 
-
 ## [prelib\_revue](https://crbc-dataset.huma-num.fr/prelib/prelib_revue)
 
 *id, titre, titre\_alt\_1, titre\_alt\_2, titre\_alt\_3, titre\_alt\_4,
@@ -971,6 +974,7 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Alignement proposé** : [frbroo:F18 Serial Work](https://ontome.net/class/676)
 
+**Mapping RDF** : fait en majeure partie, reste les titres alternatifs, sous-titres et slogans
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -1019,6 +1023,8 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Remarque VA** : le CIDOC CRM comprend la propriété P70 documents qui pourrait convenir mais il n'est pas possible de l'utiliser pour frbroo:F2 Expression (branche parallèle).
 
+**Mapping RDF** : ne sera pas implémenté
+
 
 ## [prelib\_typecollectif](https://crbc-dataset.huma-num.fr/prelib/prelib_typecollectif)
 
@@ -1027,6 +1033,8 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 91 rows
 
 **Alignement proposé** : [crm-sup:C9 Group Type](http://ontome.net/class/451)
+
+**Mapping RDF** : à faire
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -1041,6 +1049,8 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 32 rows
 
 **Alignement proposé** : [crm-sup:C6 Expression Type](https://ontome.net/class/454)
+
+**Mapping RDF** : à faire
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -1057,6 +1067,7 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Remarque VA** : Les valeurs de cette table définissent en fait la propriété qui relie deux expressions entre elles. Voir prelib_oeuvreoeuvre.
 
+**Mapping RDF** : données traitées indirectement par le mapping de prelib_oeuvreoeuvre
 
 ## [prelib\_typerelationrevues](https://crbc-dataset.huma-num.fr/prelib/prelib_typerelationrevues)
 
@@ -1066,6 +1077,10 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Remarque VA** : ces relations sont modélisables en utilisant PRESSoo. Mais **question** : la table prelib_revuerevue qui appelle ces valeurs n'apparait pas dans la liste présente ; est-elle toujours utilisée dans la base ?
 
+**Réponse JBP** : la table prelib_revuerevue est effectivement absente de l'export sur CRBC Dataste, il faut que je corrige cela, merci. Par contre, cette table ne contient de deux entrées. Il ne sera donc pas utiles de les traduire en RDF.
+
+**Mapping RDF** : ne sera pas implémenté car seuls deux relations entre revues ont été saisies dans PRELIB (au 9 novembre 2022)
+
 ## [prelib\_ville](https://crbc-dataset.huma-num.fr/prelib/prelib_ville)
 
 *id, nom, wikidata, idref, pays\_id, latitude, longitude*
@@ -1073,6 +1088,8 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 766 rows
 
 **Alignement proposé** : [sdh:C13 Geographical Place](https://ontome.net/class/363)
+
+**Mapping RDF** : fait en partie (rajouter le lien vers IdRef). Le pays et les coordonnées spatiales ne seront pas implémentées car elles n'ont pas été saisies de manière exhaustive et parce qu'une requête fédérée sur Wikidata permettra de les obtenir.
 
 
 | Original                             | Alignment | Notes |
