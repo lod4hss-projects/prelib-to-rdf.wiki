@@ -165,7 +165,7 @@ ville\_id*
 
 **Remarque VA & FB** : il parait plus pertinent d'utiliser C13 Social Role Embodiment en lui ajoutant une propriété "in relation to" liant l'embodiment au groupe auprès duquel ce rôle est exercé. Cela permettra de définir à la fois les collaborations formelles comme "administrateur" et celles moins formelles comme "mécène" qui devra être définie en relation avec le groupe. Un C12 Social Role est une fonction institutionnelle clairement définie comme "évêque de Milan". Dans C13 Social Role Embodiment, dans les cas où on utilise une Social quality, avec la propriété héritée sdh-so:P14, c'est le fait d'associer un groupe avec la relation "in relation to" qui transforme la temporalité en social role [NB : à ajouter à la scope note de C13]. 
 
-**Mapping RDF** : à faire (voir les propositions d'alignement de prelib_fonctioncollaborerevue). Cependant, pourquoi créer deux ressources distinctes pour chaque revue : une ressource instance de crm:E74 Group et une autre instance de frbr:F18 Serial Work ?
+**Mapping RDF** : Cependant, pourquoi créer deux ressources distinctes pour chaque revue comme suggéré plus haut : une ressource instance de crm:E74 Group et une autre instance de frbr:F18 Serial Work ? La classe correspondant à cette information n'a pas été encore définie. On met de côté pour l'instant.
 
 ## [prelib\_collectif](https://crbc-dataset.huma-num.fr/prelib/prelib_collectif)
 
