@@ -165,7 +165,7 @@ ville\_id*
 
 **Remarque VA & FB** : il parait plus pertinent d'utiliser C13 Social Role Embodiment en lui ajoutant une propriété "in relation to" liant l'embodiment au groupe auprès duquel ce rôle est exercé. Cela permettra de définir à la fois les collaborations formelles comme "administrateur" et celles moins formelles comme "mécène" qui devra être définie en relation avec le groupe. Un C12 Social Role est une fonction institutionnelle clairement définie comme "évêque de Milan". Dans C13 Social Role Embodiment, dans les cas où on utilise une Social quality, avec la propriété héritée sdh-so:P14, c'est le fait d'associer un groupe avec la relation "in relation to" qui transforme la temporalité en social role [NB : à ajouter à la scope note de C13]. 
 
-**Mapping RDF** : à faire (vir les propositions d'alignement de prelib_fonctioncollaborerevue). Cependant, pourquoi créer deux ressources distinctes pour chaque revue : une ressource instance de crm:E74 Group et une autre instance de frbr:F18 Serial Work ?
+**Mapping RDF** : à faire (voir les propositions d'alignement de prelib_fonctioncollaborerevue). Cependant, pourquoi créer deux ressources distinctes pour chaque revue : une ressource instance de crm:E74 Group et une autre instance de frbr:F18 Serial Work ?
 
 ## [prelib\_collectif](https://crbc-dataset.huma-num.fr/prelib/prelib_collectif)
 
@@ -213,7 +213,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 | id                                   |           |       |
 | date\_ecriture                       | frbroo:F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | Voir notes de prelib\_ecritoeuvre |
 | collectif\_id                        | frbroo:F28 crm:P14 carried out by **crm:E74 Group** | |
-| fonction\_id                         |           | Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon. |
+| fonction\_id                         |           | Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon. **Remarque JBP** : Trop compliqué, la fonction sera saisie dans une simple P3 has note de frbroo:F28 Expression Creation|
 | oeuvre\_id                           | frbroo:F28 frbroo:R17 created **frbroo:F2 Expression** | |
 
 ## [prelib\_departement](https://crbc-dataset.huma-num.fr/prelib/prelib_departement)
@@ -269,12 +269,14 @@ _Voir avec prelib_faitundeplacement_
 
 **Mapping RDF** : fait
 
+_voir aussi prelib_collectifecritoeuvre_
+
 
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
 | id                  |                                                                      ||
 |date_ecriture        | F28 crm:P4 has time span crm:E52 Time-Span crm:P82 at some time within **crm:E61 Time Primitive** | Note JBP: Ce champ est de type VARCHAR (je sais, ce n'est pas très malin). Je ne traiterai donc que les saisies qui sont de type YYYY. Cependant, la saisie de la date d'écriture est anecdotique (seules 6,7 % d'oeuvres ont des "dates d'écriture") |
-|fonction_id          |                                                                      | Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon. Remarque JBP: Pour utiliser P14.1 (une [propriété de propriété](https://cidoc-crm.org/html/cidoc_crm_v7.1.1.html#tableOfPropertiesOfProperties)), il faudrait réifier le triplet de prédicat crm:P14 carried out by (suggéré dans la ligne en dessous), ce qui va avoir pour effet de risque de complexifier les requêtes SPARQL (voir le principe de la réification dans la recommandation du W3C [RDF 1.1 Semantics](https://www.w3.org/TR/rdf11-mt/#reification) et cet exemple sur stckoverflow *[Simple example of reification in RDF](https://stackoverflow.com/questions/1312741/simple-example-of-reification-in-rdf)*). FRBRoo est peut-être adapté si tout ce qui constitue une édition (ex. pour une bande dessinée, les illustrations et le scénario) est exprimé sous forme de de F2 Work, auquel cas il n'y a pas pour la bande dessinée une personne ayant le rôle d'illustrateur et une autre ayant le rôle de scénariste mais l'auteur de l'oeuvre que constitue les illustrations et l'auteur de l'oeuvre que constitue le scénario. Dans le cas de PRELIB, les ontologies de data.bnf.fr seraient peut-être mieux adaptées. En attendant que cette question soit tranchée, je propose de suivre l'exemple proposé dans le document *[How to model Roles in the CIDOC‐CRM RDF encoding](https://cidoc-crm.org/sites/default/files/Roles.pdf)* et de saisir le rôle dans une simple [P3 has note](https://ontome.net/ontology/p3) de [frbroo:F28 Expression Creation](https://ontome.net/class/244).|
+|fonction_id          |                                                                      | Le CRM recommande la propriété P14.1 has role. Voir comment faire sinon. Remarque JBP: Pour utiliser P14.1 (une [propriété de propriété](https://cidoc-crm.org/html/cidoc_crm_v7.1.1.html#tableOfPropertiesOfProperties)), il faudrait réifier le triplet de prédicat crm:P14 carried out by (suggéré dans la ligne en dessous), ce qui va avoir pour effet de risque de complexifier les requêtes SPARQL (voir le principe de la réification dans la recommandation du W3C [RDF 1.1 Semantics](https://www.w3.org/TR/rdf11-mt/#reification) et cet exemple sur stckoverflow *[Simple example of reification in RDF](https://stackoverflow.com/questions/1312741/simple-example-of-reification-in-rdf)*). FRBRoo est peut-être adapté si tout ce qui constitue une édition (ex. pour une bande dessinée, les illustrations et le scénario) est exprimé sous forme de de F2 Work, auquel cas il n'y a pas pour la bande dessinée une personne ayant le rôle d'illustrateur et une autre ayant le rôle de scénariste mais l'auteur de l'oeuvre que constitue les illustrations et l'auteur de l'oeuvre que constitue le scénario. Dans le cas de PRELIB, les ontologies de data.bnf.fr seraient peut-être mieux adaptées. En attendant que cette question soit tranchée, je propose de suivre l'exemple proposé dans le document *[How to model Roles in the CIDOC‐CRM RDF encoding](https://cidoc-crm.org/sites/default/files/Roles.pdf)* et de saisir la fonction dans une simple [P3 has note](https://ontome.net/ontology/p3) de [frbroo:F28 Expression Creation](https://ontome.net/class/244).|
 |oeuvre_id            | F28 frbroo:R17 created **frbroo:F2 Expression**                      ||
 |personne_id          | F28 crm:P14 carried out by **crm:E21 Person**                         ||
 
@@ -449,8 +451,7 @@ Thing](https://ontome.net/class/212)
 
 **Alignement proposé**: [sdh-so:C7 Occupation](https://ontome.net/class/636)
 
-**Mapping RDF** : à faire, à travers le mapping de prelib_collaborerevue
-
+**Mapping RDF** : Ne sera pas implémenté en tant que ressource à part entière. *prelib_fonctioncollaborerevue.nom* pourrait être utilisé dans le mapping de *prelib_collaborerevue.fonction_id* avec un simple P3 has note mais le mapping de *prelib_collaborerevue* n'a pas été tranchée.
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -466,8 +467,7 @@ Thing](https://ontome.net/class/212)
 
 **Alignement proposé**: [sdh-so:C7 Occupation](https://ontome.net/class/636)
 
-**Mapping RDF** : à faire, à travers le mapping de prelib_ecritoeuvre et prelib_collectifecritoeuvre
-
+**Mapping RDF** : Ne sera pas implémenté en tant que ressource à part entière. *prelib_fonctionecritoeuvre.nom* est utilisé dans le mapping de *prelib_ecritoeuvre.fonction_id* et *prelib_collectifecritoeuvre.fonction_id* avec un simple P3 has note.
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
