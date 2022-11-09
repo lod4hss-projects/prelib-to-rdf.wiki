@@ -848,7 +848,7 @@ type\_groupe\_id*
 
 **Alignement proposé** : [sdh-so:C8 Occupation (Temporal Entity)](https://ontome.net/class/637)
 
-**Mapping RDF** : en cours
+**Mapping RDF** : fait pour l'essentiel (revoir TimeSpanOccupationMapping pour tenir compte des date_debut et date_fin non saisis)
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
