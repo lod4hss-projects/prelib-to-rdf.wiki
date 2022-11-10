@@ -33,7 +33,7 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 
 * Terminer les ows:sameAs vers Wikidata, FactGrid, etc. (ex. pour les collectifs)
 
-^## Préfixe des espaces de noms
+## Préfixe des espaces de noms
 
 | Préfixe | Espace de noms                                                                               | Référence |
 |---------|----------------------------------------------------------------------------------------------|----------- |
@@ -283,7 +283,7 @@ _voir aussi prelib_collectifecritoeuvre_
 
 **Remarque VA** : C1 Expression Publication Event est une entité temporelle cf. prelib_edition:annee\_publication.
 
-**Mapping RDF** : à faire (la source a été écrite dans le fichier YARRRML)
+**Mapping RDF** : fait
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -696,7 +696,7 @@ frbroo:F22 Self-Contained Expression _frbroo:P106 is composed of_ frbroo:F2 Expr
 
 **Alignement proposé** : [frbroo:F24 Publication Expression](https://ontome.net/class/240)
 
-**Mapping RDF** : à faire en utilisant crm:P3 has note pour les valeurs des frbroo:F23 Expression Fragment (date de parution, numéro de la revue, etc.)
+**Mapping RDF** : à faire en poursuivant le mapping de PublicationExpressionMapping et en utilisant crm:P3 has note pour les valeurs des frbroo:F23 Expression Fragment (date de parution, numéro de la revue, etc.).
 
 | Original                   | Alignement                            | Notes |
 | -------------------------- | ------------------------------------- | ------------------------ |
