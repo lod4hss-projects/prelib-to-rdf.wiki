@@ -204,8 +204,7 @@ wikidata, ark\_bnf, idref, isni, viaf*
 
 **Alignement proposé** : [frbroo:F28 Expression Creation](https://ontome.net/class/244) [cf. prelib_ecritoeuvre]
 
-**Mapping RDF** : à faire (la source a déjà été écrite dans le fichier YARRRML)
-
+**Mapping RDF** : fait
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
