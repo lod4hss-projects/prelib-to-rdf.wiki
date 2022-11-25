@@ -31,12 +31,11 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 
 ## A faire
 
-* Corriger un problème d'encodage des \ en %2F dans les ARK BnF (voir les owl:sameAs)
-* Supprimer les espaces dans le code ISNI pour que l'URI soit valide.
-
 ## Fait
 
 * Terminer les ows:sameAs vers Wikidata, FactGrid, etc. (ex. pour les collectifs)
+* Corriger un problème d'encodage des \ en %2F dans les ARK BnF (voir les owl:sameAs)
+* Supprimer les espaces dans le code ISNI pour que l'URI soit valide.
 
 ## Préfixe des espaces de noms
 
