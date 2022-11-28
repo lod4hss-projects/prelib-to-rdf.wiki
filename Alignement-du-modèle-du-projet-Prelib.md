@@ -130,7 +130,9 @@ ville\_id*
 
 **Alignement proposé** : [sdh:C17 Construction](https://ontome.net/class/441)
 
-**Mapping RDF** : à faire (Note : clé étrangère de prelib_etudes (0 études), prelib_profession (18 professions))
+**Note JBP**: Dans prelib_profession, l'alignement proposé est **crmba:B1 Built Work**.
+
+**Mapping RDF** : Fait (Note : clé étrangère de prelib_etudes (0 études), prelib_profession (18 professions))
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
