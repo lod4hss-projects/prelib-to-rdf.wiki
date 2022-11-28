@@ -31,6 +31,9 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 
 ## A faire
 
+* Revoir en détail si les dates (notamment de début et de fin) ont été exprimées partout de la même manière.
+* TimeSpanRelationInterpersonnelleMapping crée des ressources où seul le type est déclaré mais sans date de début et de fin. Il faudrait peut-être faire un test sur la présence d'une année de début et de fin pour savoir si l'on doit créer le triplet `[a, crm:E52]`. Idem pour TimeSpanOccupationMapping.
+
 ## Fait
 
 * Terminer les ows:sameAs vers Wikidata, FactGrid, etc. (ex. pour les collectifs)
@@ -878,7 +881,7 @@ type\_groupe\_id*
 
 **Alignement proposé** : [sdh-so:C4 Social Relation Type](https://ontome.net/class/112)
 
-**Mapping RDF** : à faire (avec prelib_relationinterpersonnelle)
+**Mapping RDF** : Fait (avec prelib_relationinterpersonnelle)
 
 
 | Original                             | Alignment | Notes |
@@ -917,7 +920,7 @@ annee\_fin\_relation, personne\_id, qualite\_relation\_id, relation\_id*
 
 **Alignement proposé** : [sdh-so:C3 Social Relationship](https://ontome.net/class/334)
 
-**Mapping RDF** : à faire (avec prelib_qualiterelation)
+**Mapping RDF** : Fait (avec prelib_qualiterelation)
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
