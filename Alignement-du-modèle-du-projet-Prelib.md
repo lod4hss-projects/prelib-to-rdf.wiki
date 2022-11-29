@@ -1005,7 +1005,7 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Alignement proposé** : [crm-sup:C9 Group Type](http://ontome.net/class/451)
 
-**Mapping RDF** : à faire
+**Mapping RDF** : Fait (*prelib_collectif.type_collectif_id* est une clé étrangère vers cette table)
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
