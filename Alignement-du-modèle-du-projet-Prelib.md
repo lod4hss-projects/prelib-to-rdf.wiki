@@ -590,7 +590,7 @@ mois\_debut\_detention, mois\_fin\_detention*
 
 **Alignement proposé**: [crm-sup:P4 has expression type](https://ontome.net/property/1214)
 
-**Mapping RDF** : à faire
+**Mapping RDF** : Fait (avec *prelib_typeoeuvre*)
 
 | Original            | Alignement                                                           | Notes                    |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
@@ -1021,7 +1021,7 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Alignement proposé** : [crm-sup:C6 Expression Type](https://ontome.net/class/454)
 
-**Mapping RDF** : à faire
+**Mapping RDF** : Fait (avec *prelib_oeuvre_types*)
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -1072,4 +1072,3 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 | pays\_id                             | sdh:C13 crm:P46 forms part of **sdh:C13 Geographical Place** | L'alignement proposé fonctionne d'un point de vue purement physique et sans notion de temporalité. Mais dans le cas d'une notion de géographie humaine, il serait préférable d'utiliser une entité temporelle à la manière du [TyIn133 Rattachement de territoire](http://www.symogih.org/?q=type-of-information-record/133). |
 | latitude                             | sdh:C13 crm:P161 has spatial projection crm:E53 Place crm:P168 place is defined by **crm:E94 Space Primitive** crm:P2 has type "latitude" | On pourrait aussi concaténer latitude et longitude en un seul objet "Space Primitive". |
 | longitude                            | sdh:C13 crm:P161 has spatial projection crm:E53 Place crm:P168 place is defined by **crm:E94 Space Primitive** crm:P2 has type "longitude" | '' |
-
