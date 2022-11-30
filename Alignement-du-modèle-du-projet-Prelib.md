@@ -33,10 +33,11 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 
 * Revoir en détail si les dates (notamment de début et de fin) ont été exprimées partout de la même manière.
 * TimeSpanRelationInterpersonnelleMapping crée des ressources où seul le type est déclaré mais sans date de début et de fin. Il faudrait peut-être faire un test sur la présence d'une année de début et de fin pour savoir si l'on doit créer le triplet `[a, crm:E52]`. Idem pour TimeSpanOccupationMapping.
+* Convertir `prelib_paraitdans.annee_parution` de VARCHAR vers INT.
 
 ## Fait
 
-* Terminer les ows:sameAs vers Wikidata, FactGrid, etc. (ex. pour les collectifs)
+* Terminer les owl:sameAs vers Wikidata, FactGrid, etc. (ex. pour les collectifs)
 * Corriger un problème d'encodage des \ en %2F dans les ARK BnF (voir les owl:sameAs)
 * Supprimer les espaces dans le code ISNI pour que l'URI soit valide.
 
@@ -706,7 +707,7 @@ frbroo:F22 Self-Contained Expression _frbroo:P106 is composed of_ frbroo:F2 Expr
 
 **Alignement proposé** : [frbroo:F24 Publication Expression](https://ontome.net/class/240)
 
-**Mapping RDF** : à faire en poursuivant le mapping de PublicationExpressionMapping et en utilisant crm:P3 has note pour les valeurs des frbroo:F23 Expression Fragment (date de parution, numéro de la revue, etc.).
+**Mapping RDF** : Fait en poursuivant le mapping de ParaitDansMapping et en utilisant crm:P3 has note pour les valeurs des frbroo:F23 Expression Fragment (date de parution, numéro de la revue, etc.).
 
 | Original                   | Alignement                            | Notes |
 | -------------------------- | ------------------------------------- | ------------------------ |
