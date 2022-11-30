@@ -1,4 +1,10 @@
-# Saisie dans PRELIB des PPN manquants
+# Tâches annexes
+
+## Modifications de la base de données
+
+- prelib_paraitdans.annne_parution est un VARCHAR au lieu d'être un INT comme prelib_paraitdans.jour_parution et prelib_paraitdans.mois_parution
+
+## Saisie dans PRELIB des PPN manquants
 
 Au 25 janvier 2022, sur PRELIB, 1033 personnes sur 2467 (42%) ont été alignées avec IdRef (le PPN a été saisi). Par contre, 1979 (80%) ont été alignées avec Wikidata où les PPN ont parfois été saisis. Un script en Python a été écrit pour comparer les PPN des personnes saisis dans PRELIB et les PPN des notices équivalentes saisis dans Wikidata. 149 notices de personnes PRELIB alignées avec Wikidata (les notices PRELIB non-alignées avec Wikidata n'ont pas été traitées mais certaines d'entre elles n'ont certainement pas encore de PPN) n'ont soit pas de PPN, soit un PPN différent de celui saisi dans Wikidata (voir le résultat de la comparaison du script Python ci-dessous). Chaque proposition de Wikidata doit être étudiée car Wikidata n'est pas exempt d'erreurs.
 
