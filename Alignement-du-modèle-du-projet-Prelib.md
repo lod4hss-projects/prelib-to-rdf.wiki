@@ -1049,9 +1049,9 @@ ark\_bnf, oclc, annee\_debut, annee\_fin*
 
 **Remarque VA** : ces relations sont modélisables en utilisant PRESSoo. Mais **question** : la table prelib_revuerevue qui appelle ces valeurs n'apparait pas dans la liste présente ; est-elle toujours utilisée dans la base ?
 
-**Réponse JBP** : la table prelib_revuerevue est effectivement absente de l'export sur CRBC Dataste, il faut que je corrige cela, merci. Par contre, cette table ne contient de deux entrées. Il ne sera donc pas utiles de les traduire en RDF.
+**Réponse JBP** : La table prelib_revuerevue était effectivement absente de l'export sur CRBC Dataset car elle ne contenait rien au moment où Vincent a fait ce constat (le script qui transfère les données de MySQL vers CRBC Dataset ne crée pas de tables SQLite vides). Depuis, la table ne contient que de deux entrées. Il ne sera donc pas utile de la traduire en RDF.
 
-**Mapping RDF** : ne sera pas implémenté car seuls deux relations entre revues ont été saisies dans PRELIB (au 9 novembre 2022)
+**Mapping RDF** : Ne sera pas implémenté car seules deux relations entre revues ont été saisies dans PRELIB (au 9 novembre 2022)
 
 ### [prelib\_ville](https://crbc-dataset.huma-num.fr/prelib/prelib_ville)
 
