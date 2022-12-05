@@ -383,7 +383,7 @@ isbn\_10, isbn\_13, wikidata, ark\_bnf*
 
 **Alignement proposé** : [frbroo:F23 Expression Fragment](https://ontome.net/class/239), probablement avec le type "Dédicace".
 
-**Mapping RDF** : à faire
+**Mapping RDF** : Fait
 
 | Original            | Alignement                                                           | Notes |
 | ------------------- | -------------------------------------------------------------------- | ------------------------ |
