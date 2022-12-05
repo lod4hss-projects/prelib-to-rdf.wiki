@@ -32,8 +32,10 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 ## A faire
 
 * Revoir en détail si les dates (notamment de début et de fin) ont été exprimées partout de la même manière.
-* TimeSpanRelationInterpersonnelleMapping crée des ressources où seul le type est déclaré mais sans date de début et de fin. Il faudrait peut-être faire un test sur la présence d'une année de début et de fin pour savoir si l'on doit créer le triplet `[a, crm:E52]`. Idem pour TimeSpanOccupationMapping.
+* TimeSpanRelationInterpersonnelleMapping crée des ressources où seul le type est déclaré mais sans date de début et de fin. Il faudrait peut-être faire un test sur la présence d'une année de début et de fin pour savoir si l'on doit créer le triplet `[a, crm:E52]`. Idem pour TimeSpanOccupationMapping, TimeSpanBirthMapping, TimeSpanDeathMapping...
 * Convertir `prelib_paraitdans.annee_parution` de VARCHAR vers INT.
+* Modifier prelib_etudes pour remplacer tous les noms d'établissements par des collectifs dans prelib_collectif.
+* Ecrire des contraintes en [SHACL](https://www.w3.org/TR/shacl/) et valider les triplets.
 
 ## Fait
 
@@ -641,7 +643,7 @@ type\_relation\_oeuvres\_id*
 
 **Alignement proposé** : [frbroo:F2 Expression](https://ontome.net/class/218)
 
-**Mapping RDF** : à faire en se limitant aux traductions
+**Mapping RDF** : Fait en se limitant aux traductions
 
 | Original                   | Alignement                            | Notes |
 | -------------------------- | ------------------------------------- | ------------------------ |
@@ -802,7 +804,7 @@ ville\_naissance\_id*
 
 **Alignement proposé** : [sdh-so:C2 Social Quality](https://ontome.net/class/444) ou mieux, sous-classe spécifique Cxx Award (pour toute distinction matérielle : prix, récompense, médaille - à voir si on y ajoute les diplômes et les distinctions non matérielles comme un titre de noblesse).
 
-**Mapping RDF** : à faire (pour utilisation avec prelib_recipiendaireprix)
+**Mapping RDF** : à faire quand la classe spécifique Cxx Award sera implémentée (pour utilisation avec prelib_recipiendaireprix)
 
 | Original                             | Alignment | Notes |
 | ------------------------------------ | --------- | ----- |
@@ -816,7 +818,7 @@ ville\_naissance\_id*
 
 **Remarque VA** : il nous manque une classe (entité temporelle) permettant de définir cette relation. Cf. la classe "[TyIn154 Capacité à conférer une qualité](http://ontome.net/class/122)" de symogih.org. On va s'en occuper ;-)
 
-**Mapping RDF** : voir remarque pour prelib_editionprix
+**Mapping RDF** : à faire. En attente de la création de la classe nécessaire.
 
 21 rows
 
