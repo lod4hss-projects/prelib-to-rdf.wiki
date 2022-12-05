@@ -420,7 +420,7 @@ ville\_id, departement\_id, pays\_id, aire\_geographique\_id*
 
 **Remarque VA** : classe en cours de modélisation, voir avec FB.
 
-**Mapping RDF** : à faire
+**Mapping RDF** : Fait en utilisant les propriétés `sdh-sls:P3 "concerned person (attending a school)"` (`groupe_id`), `sdh-sls:P2 "concerned school (is attended by)"` (`personne_id`) et un `crm:E52` avec `crm:P82a` (`annee_debut_etudes`) et `crm:P82b` (`annee_fin_etudes`)
 
 ### [prelib\_faitundeplacement](https://crbc-dataset.huma-num.fr/prelib/prelib_faitundeplacement)
 
