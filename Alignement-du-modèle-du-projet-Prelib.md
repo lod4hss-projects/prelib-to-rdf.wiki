@@ -21,6 +21,8 @@ Pressac, Mannaig Thomas (CRBC)
 Data license: [Licence Ouverte
 version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf)
 
+[Site de Prelib](https://crbc-dataset.huma-num.fr/prelib)
+
 [Schéma de la base de données PRELIB (version du 19 mai 2022)](https://github.com/Semantic-Data-for-Humanities/prelib-to-rdf/blob/main/CRBC%20-%20Schema%20Prelib%2019%20mai%202022.png)
 
 ## Notes diverses
