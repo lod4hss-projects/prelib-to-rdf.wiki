@@ -30,6 +30,8 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 * Les Uri des langues seront celles de Lexvo.org construite à partir du code ISO 639-3. Ex : http://lexvo.org/id/iso639-3/fra, [comme sur data.idref.fr](http://documentation.abes.fr/aideidrefrdf/index.html#personne).
 * Les alignements sont proposés sous forme des propriétés reliant la classe principale de la table (domain) et celle du champ (range). La classe correspondant au champ de la table est indiqué en **gras**. Pour certaines relations, il peut être nécessaire de faire appel à plusieurs étapes, chacune avec une propriété différente.
 * Les alignements sont proposés dans le cadre conceptuel du CIDOC CRM mais certains pourront être remplacés par leur équivalent rdfs comme "rdfs:label".
+* P82a, P82b sont des implémentations RDF de P82 [Voir Implementing the CIDOC Conceptual
+Reference Model in RDF](https://www.cidoc-crm.org/sites/default/files/issue%20443%20-%20Implementing%20CIDOC%20CRM%20in%20RDF%20v1.1.pdf)
 
 ## A faire
 
@@ -44,6 +46,7 @@ version 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licenc
 * Terminer les owl:sameAs vers Wikidata, FactGrid, etc. (ex. pour les collectifs)
 * Corriger un problème d'encodage des \ en %2F dans les ARK BnF (voir les owl:sameAs)
 * Supprimer les espaces dans le code ISNI pour que l'URI soit valide.
+* Revu le 14 mars 2023 l'intergralité des URI de l'ontologie CIDOC-CRM.
 
 ## Préfixe des espaces de noms
 
